@@ -1,0 +1,122 @@
+import Link from "next/link";
+import { Layers, ArrowUpRight } from "lucide-react";
+
+const priceFormatter = new Intl.NumberFormat("en-IN", {
+  style: "currency",
+  currency: "INR",
+  maximumFractionDigits: 0,
+});
+
+export default function RecentBuilds({
+  builds = [],
+  showViewAll = true,
+  title = "Recent builds",
+}) {
+  return (
+    <section>
+
+      <div className="flex items-center justify-between mb-5">
+        <h2 className="text-lg font-medium">
+          {title}
+        </h2>
+
+        {showViewAll && builds.length > 0 && (
+          <Link
+            href="/builds"
+            className="inline-flex items-center gap-2
+                       text-sm text-secondary
+                       hover:text-foreground transition-colors"
+          >
+            View all
+            <ArrowUpRight size={15} />
+          </Link>
+        )}
+      </div>
+
+      {builds.length === 0 ? (
+
+        /* Empty state */
+        <div className="
+          flex flex-col items-center justify-center
+          border border-border rounded-lg
+          py-14 px-4 text-center
+        ">
+          <Layers
+            size={30}
+            strokeWidth={1.4}
+            className="text-muted mb-4"
+          />
+
+          <h3 className="text-sm font-medium">
+            No saved builds yet
+          </h3>
+
+          <p className="mt-2 text-sm text-secondary">
+            Your saved configurations will appear here.
+          </p>
+
+          <Link
+            href="/builder"
+            className="mt-5 text-sm text-accent hover:underline"
+          >
+            Create your first build
+          </Link>
+        </div>
+
+      ) : (
+
+        /* Saved builds list */
+        <div className="border border-border rounded-lg">
+
+          {builds.map((build) => (
+            <div
+              key={build.id}
+              className="
+                flex items-center justify-between gap-4
+                px-4 py-5
+                border-b border-border last:border-b-0
+              "
+            >
+              <div className="flex items-center gap-4 min-w-0">
+
+                <Layers
+                  size={20}
+                  strokeWidth={1.5}
+                  className="text-muted shrink-0"
+                />
+
+                <div className="min-w-0">
+                  <h3 className="text-sm font-medium truncate">
+                    {build.name}
+                  </h3>
+
+                  {build.updatedAt && (
+                    <p className="mt-1 text-xs text-muted">
+                      Updated{" "}
+                      {new Date(build.updatedAt)
+                        .toLocaleDateString("en-IN", {
+                          day: "numeric",
+                          month: "short",
+                          year: "numeric",
+                          timeZone: "Asia/Kolkata",
+                        })}
+                    </p>
+                  )}
+                </div>
+
+              </div>
+
+              <p className="font-mono text-sm shrink-0">
+                {build.totalPrice !== null
+                  ? priceFormatter.format(build.totalPrice)
+                  : "—"}
+              </p>
+            </div>
+          ))}
+
+        </div>
+      )}
+
+    </section>
+  );
+}
