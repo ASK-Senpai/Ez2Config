@@ -2,6 +2,8 @@ import "server-only";
 
 import { cache } from "react";
 import { cookies } from "next/headers";
+import { connection } from "next/server";
+
 import { adminAuth } from "@/server/firebase/admin";
 
 export const SESSION_COOKIE = "ezconfig_session";
@@ -17,6 +19,9 @@ export const cookieOptions = {
 };
 
 export const getSession = cache(async () => {
+  // Ensure authentication runs at request time.
+  await connection();
+
   const cookieStore = await cookies();
 
   const sessionCookie =
