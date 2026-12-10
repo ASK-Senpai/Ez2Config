@@ -1,10 +1,13 @@
 import { Suspense } from "react";
 
-import { requireAuth } from "@/server/auth/requireAuth";
 import DashboardShell from "@/components/dashboard/DashboardShell";
 
+import {
+  getUserProfile,
+} from "@/server/services/user.service";
+
 async function ProtectedContent({ children }) {
-  const user = await requireAuth();
+  const user = await getUserProfile();
 
   const safeUser = {
     name: user.name || "User",
@@ -22,9 +25,9 @@ export default function ProtectedLayout({ children }) {
   return (
     <Suspense
       fallback={
-        <div className="min-h-screen flex items-center justify-center">
+        <div className="flex min-h-dvh items-center justify-center bg-background">
           <p className="text-sm text-secondary">
-            Loading workspace...
+            Loading...
           </p>
         </div>
       }

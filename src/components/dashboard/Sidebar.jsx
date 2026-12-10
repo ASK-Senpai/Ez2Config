@@ -177,7 +177,7 @@ export default function Sidebar({
           name: "Settings",
           href: "/settings",
           icon: Settings,
-          available: false,
+          available: true,
         })}
 
         {renderLink({
