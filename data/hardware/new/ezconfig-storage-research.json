@@ -1,0 +1,1228 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "western-digital-wds250g2g0c",
+    "category": "storage",
+    "brand": "Western Digital",
+    "name": "WD Green SN350 250GB NVMe SSD",
+    "model": "WDS250G2G0C",
+    "nameLowercase": "wd green sn350 250gb nvme ssd",
+    "searchTokens": [
+      "western",
+      "digital",
+      "wd",
+      "green",
+      "sn350",
+      "250gb",
+      "nvme",
+      "ssd",
+      "wds250g2g0c",
+      "m",
+      "2",
+      "gen3"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 250,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 3,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 2400,
+      "sequentialWriteMBps": 1500,
+      "enduranceTBW": 40,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 7160,
+      "maxPrice": 7160,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "WD Green SN350 250GB NVMe SSD (WDS250G2G0C)",
+          "price": 7160,
+          "url": "https://mdcomputers.in/product/wd-green-sn350-250gb-nvme-ssd-wds250g2g0c",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/wd-green-sn350-250gb-nvme-ssd-wds250g2g0c",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "crucial-ct480e100ssd8",
+    "category": "storage",
+    "brand": "Crucial",
+    "name": "Crucial E100 480GB NVMe SSD",
+    "model": "CT480E100SSD8",
+    "nameLowercase": "crucial e100 480gb nvme ssd",
+    "searchTokens": [
+      "crucial",
+      "e100",
+      "480gb",
+      "nvme",
+      "ssd",
+      "ct480e100ssd8",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 480,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 4700,
+      "sequentialWriteMBps": 2500,
+      "enduranceTBW": 60,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 8760,
+      "maxPrice": 8760,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "Crucial E100 480GB NVMe SSD (CT480E100SSD8)",
+          "price": 8760,
+          "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/crucial-e100-480gb-ct480e100ssd8",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/crucial-e100-480gb-ct480e100ssd8",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "adata-agammixs60-512g-cs",
+    "category": "storage",
+    "brand": "ADATA",
+    "name": "ADATA XPG Gammix S60 512GB NVMe SSD",
+    "model": "AGAMMIXS60-512G-CS",
+    "nameLowercase": "adata xpg gammix s60 512gb nvme ssd",
+    "searchTokens": [
+      "adata",
+      "xpg",
+      "gammix",
+      "s60",
+      "512gb",
+      "nvme",
+      "ssd",
+      "agammixs60",
+      "512g",
+      "cs",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 512,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 4700,
+      "sequentialWriteMBps": 1700,
+      "enduranceTBW": 110,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 9930,
+      "maxPrice": 9930,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "ADATA XPG Gammix S60 512GB NVMe SSD (AGAMMIXS60-512G-CS)",
+          "price": 9930,
+          "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/adata-xpg-gammix-s60-ssd-agammixs60-512g-cs",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "ADATA",
+        "url": "https://www.xpg.com/index.php/bd/xpg/solid-state-drive-gammix-s60?tab=spec",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/adata-xpg-gammix-s60-ssd-agammixs60-512g-cs",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "western-digital-wds500g5b0e",
+    "category": "storage",
+    "brand": "Western Digital",
+    "name": "WD Blue SN5100 500GB NVMe SSD",
+    "model": "WDS500G5B0E",
+    "nameLowercase": "wd blue sn5100 500gb nvme ssd",
+    "searchTokens": [
+      "western",
+      "digital",
+      "wd",
+      "blue",
+      "sn5100",
+      "500gb",
+      "nvme",
+      "ssd",
+      "wds500g5b0e",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 500,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 6600,
+      "sequentialWriteMBps": 5600,
+      "enduranceTBW": 300,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 10899,
+      "maxPrice": 10899,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "WD Blue SN5100 500GB NVMe SSD (WDS500G5B0E)",
+          "price": 10899,
+          "url": "https://mdcomputers.in/product/wd-blue-sn5100-500gb-nvme-ssd-wds500g5b0e",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Sandisk",
+        "url": "https://www.sandisk.com/en-in/products/ssd/internal-ssd/wd-blue-sn5100-nvme-ssd",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/wd-blue-sn5100-500gb-nvme-ssd-wds500g5b0e",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "crucial-ct1000e100ssd8",
+    "category": "storage",
+    "brand": "Crucial",
+    "name": "Crucial E100 1TB NVMe SSD",
+    "model": "CT1000E100SSD8",
+    "nameLowercase": "crucial e100 1tb nvme ssd",
+    "searchTokens": [
+      "crucial",
+      "e100",
+      "1tb",
+      "nvme",
+      "ssd",
+      "ct1000e100ssd8",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 5000,
+      "sequentialWriteMBps": 4500,
+      "enduranceTBW": 80,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 14970,
+      "maxPrice": 14970,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "Crucial E100 1TB NVMe SSD (CT1000E100SSD8)",
+          "price": 14970,
+          "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/crucial-e100-1tb-ct1000e100ssd8",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/crucial-e100-1tb-ct1000e100ssd8",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "adata-agammixs60-1t-cs",
+    "category": "storage",
+    "brand": "ADATA",
+    "name": "ADATA XPG Gammix S60 1TB NVMe SSD",
+    "model": "AGAMMIXS60-1T-CS",
+    "nameLowercase": "adata xpg gammix s60 1tb nvme ssd",
+    "searchTokens": [
+      "adata",
+      "xpg",
+      "gammix",
+      "s60",
+      "1tb",
+      "nvme",
+      "ssd",
+      "agammixs60",
+      "1t",
+      "cs",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 5000,
+      "sequentialWriteMBps": 3200,
+      "enduranceTBW": 250,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 15450,
+      "maxPrice": 15450,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "ADATA XPG Gammix S60 1TB NVMe SSD (AGAMMIXS60-1T-CS)",
+          "price": 15450,
+          "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/adata-xpg-gammix-s60-ssd-agammixs60-1t-cs",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "ADATA",
+        "url": "https://www.xpg.com/index.php/bd/xpg/solid-state-drive-gammix-s60?tab=spec",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/adata-xpg-gammix-s60-ssd-agammixs60-1t-cs",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "kingston-snv3s-1000g",
+    "category": "storage",
+    "brand": "Kingston",
+    "name": "Kingston NV3 1TB NVMe SSD",
+    "model": "SNV3S-1000G",
+    "nameLowercase": "kingston nv3 1tb nvme ssd",
+    "searchTokens": [
+      "kingston",
+      "nv3",
+      "1tb",
+      "nvme",
+      "ssd",
+      "snv3s",
+      "1000g",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 6000,
+      "sequentialWriteMBps": 4000,
+      "enduranceTBW": 320,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 16040,
+      "maxPrice": 16040,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Kingston NV3 1TB NVMe SSD (SNV3S-1000G)",
+          "price": 16040,
+          "url": "https://mdcomputers.in/product/kingston-nv3-1tb-ssd-snv3s-1000g?order=ASC&page=341&sort=p.sort_order",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Kingston",
+        "url": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd?capacity=1000gb",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/kingston-nv3-1tb-ssd-snv3s-1000g?order=ASC&page=341&sort=p.sort_order",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "western-digital-wds100t5b0e",
+    "category": "storage",
+    "brand": "Western Digital",
+    "name": "WD Blue SN5100 1TB NVMe SSD",
+    "model": "WDS100T5B0E",
+    "nameLowercase": "wd blue sn5100 1tb nvme ssd",
+    "searchTokens": [
+      "western",
+      "digital",
+      "wd",
+      "blue",
+      "sn5100",
+      "1tb",
+      "nvme",
+      "ssd",
+      "wds100t5b0e",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 7100,
+      "sequentialWriteMBps": 6700,
+      "enduranceTBW": 600,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 16999,
+      "maxPrice": 16999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "WD Blue SN5100 1TB NVMe SSD (WDS100T5B0E)",
+          "price": 16999,
+          "url": "https://mdcomputers.in/product/wd-blue-sn5100-1tb-nvme-ssd-wds100t5b0e",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Sandisk",
+        "url": "https://www.sandisk.com/en-in/products/ssd/internal-ssd/wd-blue-sn5100-nvme-ssd?sku=WDS100T5B0E-00CPE0",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/wd-blue-sn5100-1tb-nvme-ssd-wds100t5b0e",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "adata-agammixs70b-1t-cs",
+    "category": "storage",
+    "brand": "ADATA",
+    "name": "ADATA XPG Gammix S70 Blade 1TB NVMe SSD",
+    "model": "AGAMMIXS70B-1T-CS",
+    "nameLowercase": "adata xpg gammix s70 blade 1tb nvme ssd",
+    "searchTokens": [
+      "adata",
+      "xpg",
+      "gammix",
+      "s70",
+      "blade",
+      "1tb",
+      "nvme",
+      "ssd",
+      "agammixs70b",
+      "1t",
+      "cs",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 7400,
+      "sequentialWriteMBps": 5500,
+      "enduranceTBW": 740,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 17500,
+      "maxPrice": 17500,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "ADATA XPG Gammix S70 Blade 1TB NVMe SSD (AGAMMIXS70B-1T-CS)",
+          "price": 17500,
+          "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/adata-xpg-gammix-s70-blade-pcie-gen4x4-m2-1tb-ssd-agammixs70b-1t-cs",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "ADATA",
+        "url": "https://www.xpg.com/my/xpg/830?tab=spec",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/storage/solid-state-drive/adata-xpg-gammix-s70-blade-pcie-gen4x4-m2-1tb-ssd-agammixs70b-1t-cs",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "western-digital-wds100t4x0e",
+    "category": "storage",
+    "brand": "Western Digital",
+    "name": "WD Black SN7100 1TB NVMe SSD",
+    "model": "WDS100T4X0E",
+    "nameLowercase": "wd black sn7100 1tb nvme ssd",
+    "searchTokens": [
+      "western",
+      "digital",
+      "wd",
+      "black",
+      "sn7100",
+      "1tb",
+      "nvme",
+      "ssd",
+      "wds100t4x0e",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 7250,
+      "sequentialWriteMBps": 6900,
+      "enduranceTBW": 600,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 17750,
+      "maxPrice": 17750,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "WD Black SN7100 1TB NVMe SSD (WDS100T4X0E)",
+          "price": 17750,
+          "url": "https://www.vedantcomputers.com/wd-black-sn7100-1tb-wds100t4x0e",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Sandisk",
+        "url": "https://www.sandisk.com/en-in/products/ssd/internal-ssd/wd-black-sn7100-nvme-internal-ssd",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/wd-black-sn7100-1tb-wds100t4x0e",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "crucial-ct1000p510ssd8",
+    "category": "storage",
+    "brand": "Crucial",
+    "name": "Crucial P510 1TB NVMe SSD",
+    "model": "CT1000P510SSD8",
+    "nameLowercase": "crucial p510 1tb nvme ssd",
+    "searchTokens": [
+      "crucial",
+      "p510",
+      "1tb",
+      "nvme",
+      "ssd",
+      "ct1000p510ssd8",
+      "m",
+      "2",
+      "gen5"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 5,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 11000,
+      "sequentialWriteMBps": 9500,
+      "enduranceTBW": 600,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 23199,
+      "maxPrice": 23199,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Crucial P510 1TB NVMe SSD (CT1000P510SSD8)",
+          "price": 23199,
+          "url": "https://mdcomputers.in/product/crucial-p510-1tb-nvme-ssd-ct1000p510ssd8",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/crucial-p510-1tb-nvme-ssd-ct1000p510ssd8",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "samsung-mz-v9p1t0bw",
+    "category": "storage",
+    "brand": "Samsung",
+    "name": "Samsung 990 PRO 1TB NVMe SSD",
+    "model": "MZ-V9P1T0BW",
+    "nameLowercase": "samsung 990 pro 1tb nvme ssd",
+    "searchTokens": [
+      "samsung",
+      "990",
+      "pro",
+      "1tb",
+      "nvme",
+      "ssd",
+      "mz",
+      "v9p1t0bw",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 1000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 7450,
+      "sequentialWriteMBps": 6900,
+      "enduranceTBW": 600,
+      "maxPowerWatts": 7.8
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 25460,
+      "maxPrice": 25460,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Samsung 990 PRO 1TB NVMe SSD (MZ-V9P1T0BW)",
+          "price": 25460,
+          "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Samsung",
+        "url": "https://www.samsung.com/in/memory-storage/nvme-ssd/990-pro-1tb-nvme-pcie-gen-4-mz-v9p1t0bw/",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.maxPowerWatts",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/samsung-990-pro-1tb-nvme-ssd-mz-v9p1t0bw",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "crucial-ct2000p310ssd8",
+    "category": "storage",
+    "brand": "Crucial",
+    "name": "Crucial P310 2TB NVMe SSD",
+    "model": "CT2000P310SSD8",
+    "nameLowercase": "crucial p310 2tb nvme ssd",
+    "searchTokens": [
+      "crucial",
+      "p310",
+      "2tb",
+      "nvme",
+      "ssd",
+      "ct2000p310ssd8",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 2000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 7100,
+      "sequentialWriteMBps": 6000,
+      "enduranceTBW": 440,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 30199,
+      "maxPrice": 30199,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Crucial P310 2TB NVMe SSD (CT2000P310SSD8)",
+          "price": 30199,
+          "url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/crucial-p310-2tb-nvme-ssd-ct2000p310ssd8",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "western-digital-wds200t4x0e",
+    "category": "storage",
+    "brand": "Western Digital",
+    "name": "WD Black SN7100 2TB NVMe SSD",
+    "model": "WDS200T4X0E",
+    "nameLowercase": "wd black sn7100 2tb nvme ssd",
+    "searchTokens": [
+      "western",
+      "digital",
+      "wd",
+      "black",
+      "sn7100",
+      "2tb",
+      "nvme",
+      "ssd",
+      "wds200t4x0e",
+      "m",
+      "2",
+      "gen4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "storageType": "SSD",
+      "capacityGB": 2000,
+      "interface": "NVMe",
+      "formFactor": "M.2-2280",
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "sequentialReadMBps": 7250,
+      "sequentialWriteMBps": 6900,
+      "enduranceTBW": 1200,
+      "maxPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 32499,
+      "maxPrice": 32499,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "WD Black SN7100 2TB NVMe SSD (WDS200T4X0E)",
+          "price": 32499,
+          "url": "https://mdcomputers.in/product/wd-black-sn7100-2tb-nvme-ssd-wds200t4x0e",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Sandisk",
+        "url": "https://www.sandisk.com/en-in/products/ssd/internal-ssd/wd-black-sn7100-nvme-internal-ssd",
+        "fields": [
+          "specifications.formFactor",
+          "specifications.interface",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/wd-black-sn7100-2tb-nvme-ssd-wds200t4x0e",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "specifications.storageType",
+          "specifications.capacityGB",
+          "specifications.interface",
+          "specifications.formFactor",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.sequentialReadMBps",
+          "specifications.sequentialWriteMBps",
+          "specifications.enduranceTBW",
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

@@ -1,0 +1,1330 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5050",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5050",
+    "model": "RTX 5050",
+    "nameLowercase": "nvidia geforce rtx 5050",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5050"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 320,
+      "boardPowerWatts": 130,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 5,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 69.3,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2863.34,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 59,
+            "variantSpecific": true,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. "
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 377.45,
+        "productivityScore": 258.84,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 48524,
+      "maxPrice": 48524,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI RTX 5050 Ventus 2X OC 8GB GDDR6",
+          "price": 48524,
+          "url": "https://mdcomputers.in/product/msi-rtx-5050-ventus-2x-graphics-card-g5050-8v2c",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-rtx-5050-ventus-2x-graphics-card-g5050-8v2c",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5060",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5060",
+    "model": "RTX 5060",
+    "nameLowercase": "nvidia geforce rtx 5060",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5060"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 8,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 145,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 5,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 88.5,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 3680.89,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 372,
+            "variantSpecific": true,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. "
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 482.03,
+        "productivityScore": 332.75,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 60680,
+      "maxPrice": 60680,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "ASUS Dual RTX 5060 OC 8GB GDDR7",
+          "price": 60680,
+          "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060-o8g/graphics-card/nvidia/rtx-50-graphics-card/rtx-5060-graphics-card?page=1",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "retailer": "MDComputers",
+          "productName": "INNO3D RTX 5060 Twin X2 OC V2 8GB GDDR7 SFF",
+          "price": 57069,
+          "url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-50-graphics-card/rtx-5060-graphics-card/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n?page=1",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx5060-o8g/graphics-card/nvidia/rtx-50-graphics-card/rtx-5060-graphics-card?page=1",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-50-graphics-card/rtx-5060-graphics-card/inno3d-rtx5060-twin-x2-oc-v2-graphics-card-n50602-08d7x-195071n?page=1",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5060-ti-8gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5060 Ti 8GB",
+    "model": "RTX 5060 Ti 8GB",
+    "nameLowercase": "nvidia geforce rtx 5060 ti 8gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5060",
+      "ti",
+      "8gb"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 8,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 180,
+      "recommendedPsuWatts": 600,
+      "pcieGeneration": 5,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 100.4,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4309.29,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 655,
+            "variantSpecific": false,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. Shared aggregate for both VRAM variants; provisional."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 546.84,
+        "productivityScore": 389.55,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3-variant-provisional",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 65290,
+      "maxPrice": 65290,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte RTX 5060 Ti Windforce Max OC 8GB GDDR7",
+          "price": 65290,
+          "url": "https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-8gd?order=DESC&page=261&sort=rating",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-8gd?order=DESC&page=261&sort=rating",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5060-ti-16gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5060 Ti 16GB",
+    "model": "RTX 5060 Ti 16GB",
+    "nameLowercase": "nvidia geforce rtx 5060 ti 16gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5060",
+      "ti",
+      "16gb"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 16,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 180,
+      "recommendedPsuWatts": 600,
+      "pcieGeneration": 5,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 105.2,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4309.29,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 655,
+            "variantSpecific": false,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. Shared aggregate for both VRAM variants; provisional."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 572.98,
+        "productivityScore": 389.55,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3-variant-provisional",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 111230,
+      "maxPrice": 111230,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte RTX 5060 Ti Windforce Max OC 16GB GDDR7",
+          "price": 111230,
+          "url": "https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-16gd",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-rtx-5060-ti-windforce-gpu-gv-n506twf2max-oc-16gd",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5070",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5070",
+    "model": "RTX 5070",
+    "nameLowercase": "nvidia geforce rtx 5070",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5070"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 12,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 672,
+      "boardPowerWatts": 250,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 132.6,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 6173.52,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 914,
+            "variantSpecific": true,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. "
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 722.22,
+        "productivityScore": 558.08,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 109426,
+      "maxPrice": 109426,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "PNY RTX 5070 OC 12GB GDDR7",
+          "price": 109426,
+          "url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-graphics-card/pny-rtx-5070-oc-graphics-card-vcg507012tfxpb1-o?order=ASC&page=4&sort=p.price",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/graphics-card/nvidia/rtx-graphics-card/pny-rtx-5070-oc-graphics-card-vcg507012tfxpb1-o?order=ASC&page=4&sort=p.price",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5070-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "model": "RTX 5070 Ti",
+    "nameLowercase": "nvidia geforce rtx 5070 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5070",
+      "ti"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 16,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 896,
+      "boardPowerWatts": 300,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 155.4,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 7589.0,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 1415,
+            "variantSpecific": true,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. "
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 846.41,
+        "productivityScore": 686.04,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 169004,
+      "maxPrice": 169004,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "PNY RTX 5070 Ti OC 16GB GDDR7",
+          "price": 169004,
+          "url": "https://mdcomputers.in/product/pny-rtx-5070-ti-oc-graphics-card-vcg5070t16tfxpb1-o",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/pny-rtx-5070-ti-oc-graphics-card-vcg5070t16tfxpb1-o",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5080",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5080",
+    "model": "RTX 5080",
+    "nameLowercase": "nvidia geforce rtx 5080",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5080"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 16,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 960,
+      "boardPowerWatts": 360,
+      "recommendedPsuWatts": 850,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 166.9,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 9138.17,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 1431,
+            "variantSpecific": true,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. "
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 909.04,
+        "productivityScore": 826.08,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 259499,
+      "maxPrice": 259499,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte RTX 5080 Gaming OC 16GB GDDR7",
+          "price": 259499,
+          "url": "https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n5080gaming-oc-16gd?order=DESC&page=254&sort=ps.price",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n5080gaming-oc-16gd?order=DESC&page=254&sort=ps.price",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-5090",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 5090",
+    "model": "RTX 5090",
+    "nameLowercase": "nvidia geforce rtx 5090",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "5090"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "current",
+    "specifications": {
+      "architecture": "Blackwell",
+      "vramGB": 32,
+      "memoryType": "GDDR7",
+      "memoryBusBits": 512,
+      "memoryBandwidthGBps": 1792,
+      "boardPowerWatts": 575,
+      "recommendedPsuWatts": 1000,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 203.8,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Different test suite from earlier RTX 16/20/30/40 files; cross-version comparison requires recalibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 14965.98,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 1553,
+            "variantSpecific": true,
+            "note": "Public submission median; not controlled testing. Corrected reference: earlier 12495.07 belongs to RTX 5090 D v2. "
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 1110.02,
+        "productivityScore": 1352.9,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 879999,
+      "maxPrice": 879999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Zotac Gaming RTX 5090 Solid OC 32GB GDDR7",
+          "price": 879999,
+          "url": "https://mdcomputers.in/product/zotac-rtx-5090-solid-oc-graphics-card-zt-b50900j-10p?order=DESC&page=12&sort=ps.price",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCReviewer",
+        "url": "https://pcreviewer.org/nvidia-rtx-50-series-gpu-list-2026/",
+        "fields": [
+          "launchYear",
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+3060&device_name=NVIDIA+GeForce+RTX+4070&device_name=NVIDIA+GeForce+RTX+4090&device_name=NVIDIA+GeForce+RTX+5090&group_by=device_name",
+        "fields": [
+          "benchmarks.measurements"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/zotac-rtx-5090-solid-oc-graphics-card-zt-b50900j-10p?order=DESC&page=12&sort=ps.price",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

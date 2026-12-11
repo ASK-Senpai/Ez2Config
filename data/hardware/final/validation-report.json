@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "seedReady": false,
+  "dataReuseVerified": false,
+  "priceApprovalComplete": false,
+  "validationPassed": true,
+  "inputs": [
+    "ezconfig-amd-rx-5000-research.json",
+    "ezconfig-amd-rx-6000-research.json",
+    "ezconfig-amd-rx-7000-research.json",
+    "ezconfig-amd-rx-9000-research.json",
+    "ezconfig-amd-ryzen-5000-research.json",
+    "ezconfig-amd-ryzen-7000-research.json",
+    "ezconfig-amd-ryzen-8000-research.json",
+    "ezconfig-amd-ryzen-9000-research.json",
+    "ezconfig-igpu-research.json",
+    "ezconfig-intel-12th-gen-research-v2.json",
+    "ezconfig-intel-13th-gen-research-v3.json",
+    "ezconfig-intel-14th-gen-research.json",
+    "ezconfig-intel-core-ultra-research-v2.json",
+    "ezconfig-motherboards-research.json",
+    "ezconfig-nvidia-gtx-16-research.json",
+    "ezconfig-nvidia-rtx-20-research.json",
+    "ezconfig-nvidia-rtx-30-research.json",
+    "ezconfig-nvidia-rtx-40-research.json",
+    "ezconfig-nvidia-rtx-50-research.json",
+    "ezconfig-psu-research.json",
+    "ezconfig-ram-research.json",
+    "ezconfig-storage-research.json"
+  ],
+  "categories": {
+    "cpu": {
+      "records": 76,
+      "gScore": 76,
+      "pScore": 76,
+      "measurements": 1404,
+      "priced": 69,
+      "withOffers": 76
+    },
+    "gpu": {
+      "records": 76,
+      "gScore": 76,
+      "pScore": 76,
+      "measurements": 157,
+      "priced": 20,
+      "withOffers": 76
+    },
+    "motherboard": {
+      "records": 16,
+      "gScore": 0,
+      "pScore": 0,
+      "measurements": 0,
+      "priced": 16,
+      "withOffers": 16
+    },
+    "ram": {
+      "records": 13,
+      "gScore": 0,
+      "pScore": 0,
+      "measurements": 0,
+      "priced": 13,
+      "withOffers": 13
+    },
+    "storage": {
+      "records": 14,
+      "gScore": 0,
+      "pScore": 0,
+      "measurements": 0,
+      "priced": 14,
+      "withOffers": 14
+    },
+    "psu": {
+      "records": 10,
+      "gScore": 0,
+      "pScore": 0,
+      "measurements": 0,
+      "priced": 10,
+      "withOffers": 10
+    },
+    "vgpu": {
+      "records": 21,
+      "gScore": 21,
+      "pScore": 21,
+      "measurements": 42,
+      "priced": 0,
+      "withOffers": 0
+    }
+  },
+  "verifiedCpuCount": 76,
+  "cpusWithoutVerifiedMotherboard": [],
+  "boardsWithVerifiedLinks": 4,
+  "unmatchedSupportEvidence": 133,
+  "integratedGraphicsLinks": 47,
+  "errors": []
+}

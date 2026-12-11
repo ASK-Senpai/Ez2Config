@@ -1,0 +1,999 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "msi-mag-a550bn",
+    "category": "psu",
+    "brand": "MSI",
+    "name": "MSI MAG A550BN",
+    "model": "MAG-A550BN",
+    "nameLowercase": "msi mag a550bn",
+    "searchTokens": [
+      "msi",
+      "mag",
+      "a550bn",
+      "550w",
+      "80",
+      "plus",
+      "bronze",
+      "non",
+      "modular"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 550,
+      "efficiencyRating": "80 PLUS Bronze",
+      "formFactor": "ATX",
+      "modularity": "non-modular",
+      "atxVersion": null,
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 1,
+        "pcie6Plus2Pin": 2,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 0,
+        "sataPower": 5
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 4150,
+      "maxPrice": 4150,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI MAG A550BN 550 Watt 80 Plus Bronze SMPS",
+          "price": 4150,
+          "url": "https://mdcomputers.in/product/msi-mag-a550bn-bronze-smps",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-mag-a550bn-bronze-smps",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A550BN/Specification",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A550BN",
+        "fields": [
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-mag-a650bn",
+    "category": "psu",
+    "brand": "MSI",
+    "name": "MSI MAG A650BN",
+    "model": "MAG-A650BN",
+    "nameLowercase": "msi mag a650bn",
+    "searchTokens": [
+      "msi",
+      "mag",
+      "a650bn",
+      "650w",
+      "80",
+      "plus",
+      "bronze",
+      "non",
+      "modular"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 650,
+      "efficiencyRating": "80 PLUS Bronze",
+      "formFactor": "ATX",
+      "modularity": "non-modular",
+      "atxVersion": null,
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 1,
+        "pcie6Plus2Pin": 2,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 0,
+        "sataPower": 5
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 4900,
+      "maxPrice": 4900,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI MAG A650BN 650 Watt 80 Plus Bronze SMPS",
+          "price": 4900,
+          "url": "https://mdcomputers.in/product/msi-mag-a650bn-bronze-smps",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-mag-a650bn-bronze-smps",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A650BN/Specification",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A650BN",
+        "fields": [
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "corsair-cp-9020278-in",
+    "category": "psu",
+    "brand": "Corsair",
+    "name": "Corsair CX650",
+    "model": "CP-9020278-IN",
+    "nameLowercase": "corsair cx650",
+    "searchTokens": [
+      "corsair",
+      "cx650",
+      "cp",
+      "9020278",
+      "in",
+      "650w",
+      "80",
+      "plus",
+      "bronze",
+      "non",
+      "modular"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 650,
+      "efficiencyRating": "80 PLUS Bronze",
+      "formFactor": "ATX",
+      "modularity": "non-modular",
+      "atxVersion": "2.31",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": null,
+        "pcie6Plus2Pin": 2,
+        "pcie12VHPWR": null,
+        "pcie12V2x6": null,
+        "sataPower": 3
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 5250,
+      "maxPrice": 5250,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Corsair CX650 80 Plus Bronze SMPS",
+          "price": 5250,
+          "url": "https://mdcomputers.in/product/corsair-cx650-bronze-smps-cp-9020278-na",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/corsair-cx650-bronze-smps-cp-9020278-na",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage",
+          "specifications.connectors.pcie6Plus2Pin"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/ww/en/p/psu/cp-9020278-in/cx-series-cx650-650-watt-80-plus-bronze-atx-power-supply-in-cp-9020278-in",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.atxVersion",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-mag-a750gl-pcie5-atx-3-1",
+    "category": "psu",
+    "brand": "MSI",
+    "name": "MSI MAG A750GL PCIE5 ATX 3.1",
+    "model": "MAG-A750GL-PCIE5",
+    "nameLowercase": "msi mag a750gl pcie5 atx 3.1",
+    "searchTokens": [
+      "msi",
+      "mag",
+      "a750gl",
+      "pcie5",
+      "atx",
+      "3",
+      "1",
+      "750w",
+      "80",
+      "plus",
+      "gold",
+      "fully",
+      "modular"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 750,
+      "efficiencyRating": "80 PLUS Gold",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 3,
+        "pcie12VHPWR": null,
+        "pcie12V2x6": null,
+        "sataPower": 8
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 8699,
+      "maxPrice": 8699,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI MAG A750GL PCIE5 ATX 3.1 Fully Modular SMPS",
+          "price": 8699,
+          "url": "https://mdcomputers.in/product/msi-mag-a750gl-pcie5-gold-modular-smps",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-mag-a750gl-pcie5-gold-modular-smps",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A750GL-PCIE5/Specification",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A750GL-PCIE5",
+        "fields": [
+          "specifications.atxVersion",
+          "specifications.connectors.cpuEps4Plus4Pin"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "corsair-cp-9020295-in",
+    "category": "psu",
+    "brand": "Corsair",
+    "name": "Corsair RM750e (2025)",
+    "model": "CP-9020295-IN",
+    "nameLowercase": "corsair rm750e (2025)",
+    "searchTokens": [
+      "corsair",
+      "rm750e",
+      "2025",
+      "cp",
+      "9020295",
+      "in",
+      "750w",
+      "cybenetics",
+      "gold",
+      "fully",
+      "modular"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 750,
+      "efficiencyRating": "Cybenetics Gold",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 2,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 1,
+        "sataPower": 6
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 9750,
+      "maxPrice": 9750,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Corsair RM750e ATX 3.1 Gold Fully Modular SMPS",
+          "price": 9750,
+          "url": "https://mdcomputers.in/product/corsair-rm750e-cybenetics-gold-modular-smps-cp-9020295-in",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/corsair-rm750e-cybenetics-gold-modular-smps-cp-9020295-in",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.atxVersion",
+          "specifications.modularity"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/ca/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.atxVersion",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower",
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-mag-a850gl-pcie5-atx-3-1",
+    "category": "psu",
+    "brand": "MSI",
+    "name": "MSI MAG A850GL PCIE5 ATX 3.1",
+    "model": "MAG-A850GL-PCIE5-ATX-3-1",
+    "nameLowercase": "msi mag a850gl pcie5 atx 3.1",
+    "searchTokens": [
+      "msi",
+      "mag",
+      "a850gl",
+      "pcie5",
+      "atx",
+      "3",
+      "1",
+      "850w",
+      "80",
+      "plus",
+      "gold",
+      "fully",
+      "modular"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 850,
+      "efficiencyRating": "80 PLUS Gold",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 4,
+        "pcie12VHPWR": null,
+        "pcie12V2x6": null,
+        "sataPower": 8
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 9999,
+      "maxPrice": 9999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI MAG A850GL PCIE5 ATX 3.1 Fully Modular SMPS",
+          "price": 9999,
+          "url": "https://mdcomputers.in/product/msi-mag-a850gl-pcie5-atx3-1-gold-modular-smps",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-mag-a850gl-pcie5-atx3-1-gold-modular-smps",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A850GL-PCIE5/Specification",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.sataPower"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Power-Supply/MAG-A850GL-PCIE5",
+        "fields": [
+          "specifications.atxVersion",
+          "specifications.connectors.cpuEps4Plus4Pin"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "corsair-cp-9020296-in",
+    "category": "psu",
+    "brand": "Corsair",
+    "name": "Corsair RM850e (2025)",
+    "model": "CP-9020296-IN",
+    "nameLowercase": "corsair rm850e (2025)",
+    "searchTokens": [
+      "corsair",
+      "rm850e",
+      "2025",
+      "cp",
+      "9020296",
+      "in",
+      "850w",
+      "cybenetics",
+      "gold",
+      "fully",
+      "modular"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 850,
+      "efficiencyRating": "Cybenetics Gold",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 2,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 1,
+        "sataPower": 6
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 11100,
+      "maxPrice": 11100,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Corsair RM850e ATX 3.1 Gold Fully Modular SMPS",
+          "price": 11100,
+          "url": "https://mdcomputers.in/product/corsair-rm850e-cybenetics-gold-modular-smps-cp-9020296-in",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/corsair-rm850e-cybenetics-gold-modular-smps-cp-9020296-in",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.atxVersion",
+          "specifications.modularity"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/ca/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.atxVersion",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower",
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "corsair-cp-9020297-in",
+    "category": "psu",
+    "brand": "Corsair",
+    "name": "Corsair RM1000e (2025)",
+    "model": "CP-9020297-IN",
+    "nameLowercase": "corsair rm1000e (2025)",
+    "searchTokens": [
+      "corsair",
+      "rm1000e",
+      "2025",
+      "cp",
+      "9020297",
+      "in",
+      "1000w",
+      "cybenetics",
+      "gold",
+      "fully",
+      "modular"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 1000,
+      "efficiencyRating": "Cybenetics Gold",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 2,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 1,
+        "sataPower": 6
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 14999,
+      "maxPrice": 14999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Corsair RM1000e ATX 3.1 Gold Fully Modular SMPS",
+          "price": 14999,
+          "url": "https://mdcomputers.in/product/corsair-rm1000e-cybenetics-gold-modular-smps-cp-9020297-in",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/corsair-rm1000e-cybenetics-gold-modular-smps-cp-9020297-in",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.atxVersion",
+          "specifications.modularity"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/ca/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.atxVersion",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower",
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "corsair-cp-9020307-in",
+    "category": "psu",
+    "brand": "Corsair",
+    "name": "Corsair HX1200i (2025)",
+    "model": "CP-9020307-IN",
+    "nameLowercase": "corsair hx1200i (2025)",
+    "searchTokens": [
+      "corsair",
+      "hx1200i",
+      "2025",
+      "cp",
+      "9020307",
+      "in",
+      "1200w",
+      "cybenetics",
+      "platinum",
+      "fully",
+      "modular"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 1200,
+      "efficiencyRating": "Cybenetics Platinum",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 5,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 2,
+        "sataPower": 8
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 26500,
+      "maxPrice": 26500,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Corsair HX1200i ATX 3.1 Platinum 1200 Watt Fully Modular SMPS",
+          "price": 26500,
+          "url": "https://mdcomputers.in/product/corsair-hx1200i-platinum-modular-smps-cp-9020307-in",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/corsair-hx1200i-platinum-modular-smps-cp-9020307-in",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.atxVersion",
+          "specifications.modularity"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.atxVersion",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower",
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/newsroom/press-release/corsair-launches-upgraded-hxi-series-psus-with-enhanced-cables-and-dual-color-12v-2x6-gpu-connectors?amp=1",
+        "fields": [
+          "launchYear",
+          "specifications.modularity",
+          "specifications.connectors.pcie12V2x6"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "corsair-cp-9020309-in",
+    "category": "psu",
+    "brand": "Corsair",
+    "name": "Corsair HX1500i (2025)",
+    "model": "CP-9020309-IN",
+    "nameLowercase": "corsair hx1500i (2025)",
+    "searchTokens": [
+      "corsair",
+      "hx1500i",
+      "2025",
+      "cp",
+      "9020309",
+      "in",
+      "1500w",
+      "cybenetics",
+      "platinum",
+      "fully",
+      "modular"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "wattage": 1500,
+      "efficiencyRating": "Cybenetics Platinum",
+      "formFactor": "ATX",
+      "modularity": "fully-modular",
+      "atxVersion": "3.1",
+      "connectors": {
+        "motherboard24Pin": 1,
+        "cpuEps4Plus4Pin": 2,
+        "pcie6Plus2Pin": 5,
+        "pcie12VHPWR": 0,
+        "pcie12V2x6": 2,
+        "sataPower": 8
+      }
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 34000,
+      "maxPrice": 34000,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T01:01:09Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Corsair HX1500i ATX 3.1 Platinum 1500 Watt Fully Modular SMPS",
+          "price": 34000,
+          "url": "https://mdcomputers.in/product/corsair-hx1500i-platinum-modular-smps-cp-9020309-in",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T01:01:09Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/corsair-hx1500i-platinum-modular-smps-cp-9020309-in",
+        "fields": [
+          "brand",
+          "name",
+          "model",
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.atxVersion",
+          "specifications.modularity"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/",
+        "fields": [
+          "specifications.wattage",
+          "specifications.efficiencyRating",
+          "specifications.formFactor",
+          "specifications.modularity",
+          "specifications.atxVersion",
+          "specifications.connectors.motherboard24Pin",
+          "specifications.connectors.cpuEps4Plus4Pin",
+          "specifications.connectors.pcie6Plus2Pin",
+          "specifications.connectors.pcie12VHPWR",
+          "specifications.connectors.pcie12V2x6",
+          "specifications.connectors.sataPower",
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      },
+      {
+        "publisher": "Corsair",
+        "url": "https://www.corsair.com/newsroom/press-release/corsair-launches-upgraded-hxi-series-psus-with-enhanced-cables-and-dual-color-12v-2x6-gpu-connectors?amp=1",
+        "fields": [
+          "launchYear",
+          "specifications.modularity",
+          "specifications.connectors.pcie12V2x6"
+        ],
+        "verifiedAt": "2026-12-11T01:01:09Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T01:01:09Z"
+  }
+]

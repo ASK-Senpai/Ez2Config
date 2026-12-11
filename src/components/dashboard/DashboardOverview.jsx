@@ -12,6 +12,7 @@ import RecentBuilds from "./RecentBuilds";
 export default function DashboardOverview({
   user,
   builds,
+  buildCount = builds.length,
 }) {
   const firstName = user.name?.trim().split(" ")[0] || "User";
 
@@ -31,6 +32,10 @@ export default function DashboardOverview({
           Plan and manage your PC configurations.
         </p>
       </section>
+
+      <p className="text-sm text-secondary">
+        {buildCount === null ? "Saved build count unavailable" : `${buildCount} saved build${buildCount === 1 ? "" : "s"}`}
+      </p>
 
       {/* Main builder entry point */}
       <section className="
@@ -69,7 +74,7 @@ export default function DashboardOverview({
             hover:bg-accent-hover transition-colors
           "
         >
-          Start building
+          New Build
           <ArrowRight size={17} strokeWidth={1.7} />
         </Link>
 
@@ -108,7 +113,7 @@ export default function DashboardOverview({
             </div>
 
             <span className="text-xs text-muted shrink-0">
-              Coming soon
+              <Link href="/compare" className="text-xs text-accent hover:underline">Compare builds</Link>
             </span>
           </div>
 

@@ -30,3 +30,15 @@ export async function getUserBuilds(limit = 20) {
     };
   });
 }
+
+export async function getUserBuildCount() {
+  const user = await requireAuth();
+
+  const result = await adminDb
+    .collection("builds")
+    .where("userId", "==", user.uid)
+    .count()
+    .get();
+
+  return result.data().count;
+}

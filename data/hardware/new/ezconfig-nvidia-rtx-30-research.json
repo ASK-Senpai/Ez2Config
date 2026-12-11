@@ -1,0 +1,2084 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3050-6gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3050 6GB",
+    "model": "RTX 3050 6GB",
+    "nameLowercase": "nvidia geforce rtx 3050 6gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3050",
+      "6gb"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 6,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 96,
+      "memoryBandwidthGBps": 168,
+      "boardPowerWatts": 70,
+      "recommendedPsuWatts": 300,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 33.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": false,
+            "device": "RTX 3050 8GB",
+            "note": "Anchor only; not direct measurement of target variant"
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "gaming-variant-comparison",
+          "testVersion": "2024-03-25",
+          "metric": "relativePerformanceDifference",
+          "value": -18,
+          "unit": "percent",
+          "testConfiguration": {
+            "reference": "RTX 3050 8GB",
+            "resolution": "1080p",
+            "note": "13-game average, 6GB is 18% slower; provisional transfer to Tom’s Hardware suite"
+          },
+          "sourceUrl": "https://www.techspot.com/review/2816-nvidia-geforce-rtx-3050-6gb/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1344.74,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 145,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 276.34,
+        "productivityScore": 107.62,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 28949,
+      "maxPrice": 28949,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Asus Dual RTX 3050 OC Edition 6GB",
+          "price": 28949,
+          "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx3050-o6g",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx3050-o6g",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Variant benchmark review",
+        "url": "https://www.techspot.com/review/2816-nvidia-geforce-rtx-3050-6gb/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rtx3050-o6g",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "specifications.memoryBusBits"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3050-8gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3050 8GB",
+    "model": "RTX 3050 8GB",
+    "nameLowercase": "nvidia geforce rtx 3050 8gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3050",
+      "8gb"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 224,
+      "boardPowerWatts": 130,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 33.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1344.74,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 145,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 337.0,
+        "productivityScore": 107.62,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 36999,
+      "maxPrice": 36999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte RTX 3050 Windforce OC V2 8GB",
+          "price": 36999,
+          "url": "https://mdcomputers.in/product/gigabyte-windforce-graphics-card-gv-n3050wf2ocv2-8gd",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-windforce-graphics-card-gv-n3050wf2ocv2-8gd",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3060-8gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3060 8GB",
+    "model": "RTX 3060 8GB",
+    "nameLowercase": "nvidia geforce rtx 3060 8gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3060",
+      "8gb"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 240,
+      "boardPowerWatts": 170,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 46.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": false,
+            "device": "RTX 3060 12GB",
+            "note": "Anchor only; not direct measurement of target variant"
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "gaming-variant-comparison",
+          "testVersion": "2022",
+          "metric": "relativePerformanceDifference",
+          "value": 17,
+          "unit": "percent",
+          "testConfiguration": {
+            "reference": "RTX 3060 12GB",
+            "resolution": "1080p",
+            "note": "12-game average, 12GB is 17% faster than 8GB; divide anchor by 1.17; provisional transfer to Tom’s Hardware suite"
+          },
+          "sourceUrl": "https://www.techspot.com/review/2581-nvidia-rtx-3060-8gb/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2155.05,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 630,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 400.85,
+        "productivityScore": 172.47,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASUS Dual GeForce RTX 3060 8GB",
+          "price": 25295,
+          "url": "https://elitehubs.com/products/asus-dual-geforce-rtx-3060-8gb-gddr6-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asus-dual-geforce-rtx-3060-8gb-gddr6-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Variant benchmark review",
+        "url": "https://www.techspot.com/review/2581-nvidia-rtx-3060-8gb/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asus-dual-geforce-rtx-3060-8gb-gddr6-graphic-card",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "specifications.memoryBusBits"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3060-12gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3060 12GB",
+    "model": "RTX 3060 12GB",
+    "nameLowercase": "nvidia geforce rtx 3060 12gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3060",
+      "12gb"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 360,
+      "boardPowerWatts": 170,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 46.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2155.05,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 630,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 469.0,
+        "productivityScore": 172.47,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 51500,
+      "maxPrice": 51500,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Colorful RTX 3060 Battle AX Duo 12GB V2-V",
+          "price": 51500,
+          "url": "https://mdcomputers.in/product/colorful-graphics-card-rtx-3060-battle-ax-duo-12gb-v2-v",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/colorful-graphics-card-rtx-3060-battle-ax-duo-12gb-v2-v",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3060-ti-8gb-gddr6",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3060 Ti 8GB GDDR6",
+    "model": "RTX 3060 Ti 8GB GDDR6",
+    "nameLowercase": "nvidia geforce rtx 3060 ti 8gb gddr6",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3060",
+      "ti",
+      "8gb",
+      "gddr6"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 200,
+      "recommendedPsuWatts": 600,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 58.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2764.46,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 232,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 589.0,
+        "productivityScore": 221.24,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 3060 Ti NB DUO V2 LHR-V Battle AX 8GB",
+          "price": 37849,
+          "url": "https://elitehubs.com/products/colorful-rtx-3060-ti-nb-duo-v2-lhr-v-battle-ax-8gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-rtx-3060-ti-nb-duo-v2-lhr-v-battle-ax-8gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3060-ti-8gb-gddr6x",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3060 Ti 8GB GDDR6X",
+    "model": "RTX 3060 Ti 8GB GDDR6X",
+    "nameLowercase": "nvidia geforce rtx 3060 ti 8gb gddr6x",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3060",
+      "ti",
+      "8gb",
+      "gddr6x"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 8,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 608,
+      "boardPowerWatts": 225,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 58.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": false,
+            "device": "RTX 3060 Ti GDDR6",
+            "note": "Anchor only; not direct measurement of target variant"
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "gaming-variant-comparison",
+          "testVersion": "2023",
+          "metric": "relativePerformanceDifference",
+          "value": 4,
+          "unit": "percent",
+          "testConfiguration": {
+            "reference": "RTX 3060 Ti GDDR6",
+            "resolution": "1080p",
+            "note": "4% uplift at 1080p, cross-suite estimate; provisional transfer to Tom’s Hardware suite"
+          },
+          "sourceUrl": "https://www.tomshardware.com/news/nvidia-rtx-3060-ti-gets-few-benefits-from-gddr6x-says-reviewer",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2764.46,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 232,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 612.56,
+        "productivityScore": 221.24,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "Zotac Gaming GeForce RTX 3060 Ti Twin Edge OC 8GB GDDR6X",
+          "price": 36540,
+          "url": "https://www.vedantcomputers.com/zotac-gaming-geforce-rtx-3060-ti-twin-edge-oc-8gb-gddr6x-zt-a30620h-10p",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/zotac-gaming-geforce-rtx-3060-ti-twin-edge-oc-8gb-gddr6x-zt-a30620h-10p",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Variant benchmark review",
+        "url": "https://www.tomshardware.com/news/nvidia-rtx-3060-ti-gets-few-benefits-from-gddr6x-says-reviewer",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/zotac-gaming-geforce-rtx-3060-ti-twin-edge-oc-8gb-gddr6x-zt-a30620h-10p",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3070",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3070",
+    "model": "RTX 3070",
+    "nameLowercase": "nvidia geforce rtx 3070",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3070"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 220,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 64.1,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 3190.15,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 312,
+            "variantSpecific": true,
+            "note": "Published median of community submissions, not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 641.0,
+        "productivityScore": 255.31,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 3070 iGame Ultra 8GB",
+          "price": 56000,
+          "url": "https://elitehubs.com/products/colorful-rtx-3070-ultra-oc-v-8gb",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-rtx-3070-ultra-oc-v-8gb",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3070-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3070 Ti",
+    "model": "RTX 3070 Ti",
+    "nameLowercase": "nvidia geforce rtx 3070 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3070",
+      "ti"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 8,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 608,
+      "boardPowerWatts": 290,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 67.5,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 3494.38,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 117,
+            "variantSpecific": true,
+            "note": "Published median of community submissions, not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 675.0,
+        "productivityScore": 279.66,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 3070 Ti NB-V Battle AX 8GB",
+          "price": 97200,
+          "url": "https://elitehubs.com/products/colorful-rtx-3070-ti-nb-v-battle-ax-8gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-rtx-3070-ti-nb-v-battle-ax-8gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3080-10gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3080 10GB",
+    "model": "RTX 3080 10GB",
+    "nameLowercase": "nvidia geforce rtx 3080 10gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3080",
+      "10gb"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 10,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 320,
+      "memoryBandwidthGBps": 760,
+      "boardPowerWatts": 320,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 76,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4529.17,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 579,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 760,
+        "productivityScore": 362.48,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "INNO3D GeForce RTX 3080 IChill X4 10GB",
+          "price": 76999,
+          "url": "https://elitehubs.com/products/inno3d-rtx-3080-ichill-x4",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/inno3d-rtx-3080-ichill-x4",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3080-12gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3080 12GB",
+    "model": "RTX 3080 12GB",
+    "nameLowercase": "nvidia geforce rtx 3080 12gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3080",
+      "12gb"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 12,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 384,
+      "memoryBandwidthGBps": 912,
+      "boardPowerWatts": 350,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 79.2,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4529.17,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 579,
+            "variantSpecific": false,
+            "note": "Published median of community submissions, not controlled test. Device name aggregates variants; shared provisional score, not a variant-specific measurement."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 792.0,
+        "productivityScore": 362.48,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ZOTAC Gaming GeForce RTX 3080 Trinity LHR 12GB",
+          "price": 93999,
+          "url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-3080-trinity-lhr-12gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/zotac-gaming-geforce-rtx-3080-trinity-lhr-12gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3080-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3080 Ti",
+    "model": "RTX 3080 Ti",
+    "nameLowercase": "nvidia geforce rtx 3080 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3080",
+      "ti"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 12,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 384,
+      "memoryBandwidthGBps": 912,
+      "boardPowerWatts": 350,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 80.4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 5411.68,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 208,
+            "variantSpecific": true,
+            "note": "Published median of community submissions, not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 804.0,
+        "productivityScore": 433.11,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 3080 Ti NB-V Battle AX 12GB",
+          "price": 121499,
+          "url": "https://elitehubs.com/products/colorful-rtx-3080-ti-nb-v-battle-ax-12gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-rtx-3080-ti-nb-v-battle-ax-12gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3090",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3090",
+    "model": "RTX 3090",
+    "nameLowercase": "nvidia geforce rtx 3090",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3090"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 24,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 384,
+      "memoryBandwidthGBps": 936,
+      "boardPowerWatts": 350,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 81.4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 5552.78,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 629,
+            "variantSpecific": true,
+            "note": "Published median of community submissions, not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 814.0,
+        "productivityScore": 444.4,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GIGABYTE GeForce RTX 3090 Gaming OC 24GB",
+          "price": 108029,
+          "url": "https://elitehubs.com/products/gigabyte-rtx-3090-gaming-oc-24gb-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/gigabyte-rtx-3090-gaming-oc-24gb-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-3090-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 3090 Ti",
+    "model": "RTX 3090 Ti",
+    "nameLowercase": "nvidia geforce rtx 3090 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "3090",
+      "ti"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ampere",
+      "vramGB": 24,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 384,
+      "memoryBandwidthGBps": 1008,
+      "boardPowerWatts": 450,
+      "recommendedPsuWatts": 850,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 84.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 5702.08,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 139,
+            "variantSpecific": true,
+            "note": "Published median of community submissions, not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 847.0,
+        "productivityScore": 456.35,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:23:05.225674Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 3090 Ti Vulcun OC-V 24GB",
+          "price": 179000,
+          "url": "https://elitehubs.com/products/colorful-igame-rtx-3090-ti-vulcan-oc-v-24gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:23:05.225674Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-igame-rtx-3090-ti-vulcan-oc-v-24gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      },
+      {
+        "publisher": "GeForce RTX 30 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_30_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:23:05.225674Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:23:05.225674Z"
+  }
+]

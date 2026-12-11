@@ -1,0 +1,75 @@
+{
+  "version": "native-raster-balance-v1",
+  "workload": "Native raster gaming",
+  "referenceResolution": "1080p",
+  "resolutions": {
+    "1080p": [1920, 1080],
+    "1440p": [2560, 1440],
+    "2160p": [3840, 2160]
+  },
+  "renderingCost": {
+    "fixedFraction": 0.5,
+    "pixelFraction": 0.5
+  },
+  "cpuReference": {
+    "name": "Intel Core i5-12400F",
+    "id": "intel-core-i5-12400f",
+    "gamingScore": 535,
+    "method": "fpshq-cpu-gaming-2026.10.10-div10-v1"
+  },
+  "gpuReference": {
+    "name": "NVIDIA GeForce RTX 3060 12GB",
+    "id": "nvidia-rtx-3060-12gb",
+    "gamingScore": 469,
+    "method": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+    "suite": "legacy-raster"
+  },
+  "graphicsAnchor": {
+    "id": "nvidia-rtx-4090",
+    "name": "NVIDIA GeForce RTX 4090"
+  },
+  "graphicsSuites": {
+    "legacy-raster": {
+      "anchorScore": 1000,
+      "anchorEvidence": "100% in the 2022–2024 1080p Ultra raster suite",
+      "methods": [
+        "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research-windows-only-provisional",
+        "tom-raster-blender-renderjuice-cross-version-provisional",
+        "tom-raster-blender-renderjuice-cross-version-provisional-gaming-variant-bridge",
+        "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional"
+      ]
+    },
+    "2026-raster": {
+      "anchorScore": 1000,
+      "anchorEvidence": "183.6 FPS suite average in the 2026 1080p Ultra raster suite",
+      "methods": [
+        "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3-variant-provisional"
+      ]
+    },
+    "passmark-g3d": {
+      "anchorScore": 1000,
+      "anchorEvidence": "38,016 PassMark G3D points used to normalize the relevant iGPU records",
+      "methods": [
+        "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1"
+      ]
+    },
+    "time-spy-graphics": {
+      "anchorScore": 1000,
+      "anchorEvidence": "36,924 Time Spy Graphics points used to normalize the relevant iGPU records",
+      "methods": [
+        "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1"
+      ]
+    }
+  },
+  "assumptions": {
+    "baseline": "The i5-12400F and RTX 3060 12GB are assumed to have equal modeled capacity at 1080p. This relationship has not been measured.",
+    "resolution": "CPU capacity is held constant. Half of GPU work is modeled as fixed and half as proportional to the rendered pixel count.",
+    "suiteBridge": "Matching RTX 4090 anchors align the relative scales at one device. Game selection, variant proxies and synthetic tests can produce different scaling away from that anchor.",
+    "integratedGraphics": "The source iGPU result already reflects shared system memory on its test systems. The model assumes similar effective memory bandwidth and package power and applies no extra correction for the selected RAM. Real results can vary substantially with channel count, speed and power sharing."
+  }
+}

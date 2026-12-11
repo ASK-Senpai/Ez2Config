@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 
 import DashboardShell from "@/components/dashboard/DashboardShell";
+import { BuilderWorkspace } from "@/components/builder/BuilderWorkspace";
 
 import {
   getUserProfile,
@@ -16,7 +17,7 @@ async function ProtectedContent({ children }) {
 
   return (
     <DashboardShell user={safeUser}>
-      {children}
+      <BuilderWorkspace>{children}</BuilderWorkspace>
     </DashboardShell>
   );
 }

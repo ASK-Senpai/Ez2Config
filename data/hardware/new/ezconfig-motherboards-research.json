@@ -1,0 +1,2007 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "msi-b550m-a-pro",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI B550M-A PRO",
+    "model": "B550M-A PRO",
+    "nameLowercase": "msi b550m-a pro",
+    "searchTokens": [
+      "msi",
+      "b550m",
+      "a",
+      "pro"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR4",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 2,
+      "maxMemoryGB": 64,
+      "maxMemoryMTs": 4600,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/B550M-A-PRO/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 7200,
+      "maxPrice": 7200,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI B550M-A PRO",
+          "price": 7200,
+          "url": "https://mdcomputers.in/product/msi-b550m-a-pro-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MSI",
+        "url": "https://www.msi.com/Motherboard/B550M-A-PRO/Specification",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-b550m-a-pro-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "asus-prime-b550m-k",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "name": "ASUS PRIME B550M-K",
+    "model": "PRIME B550M-K",
+    "nameLowercase": "asus prime b550m-k",
+    "searchTokens": [
+      "asus",
+      "prime",
+      "b550m",
+      "k"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR4",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 128,
+      "maxMemoryMTs": null,
+      "supportedCpuIds": [
+        "amd-ryzen-3100",
+        "amd-ryzen-3300x",
+        "amd-ryzen-3400g",
+        "amd-ryzen-3600",
+        "amd-ryzen-3600x",
+        "amd-ryzen-3600xt",
+        "amd-ryzen-3700x",
+        "amd-ryzen-3800x",
+        "amd-ryzen-3800xt",
+        "amd-ryzen-3900x",
+        "amd-ryzen-3900xt",
+        "amd-ryzen-3950x",
+        "amd-ryzen-4100",
+        "amd-ryzen-4500",
+        "amd-ryzen-4600g",
+        "amd-ryzen-5500",
+        "amd-ryzen-5500f",
+        "amd-ryzen-5500gt",
+        "amd-ryzen-5500x3d",
+        "amd-ryzen-5600",
+        "amd-ryzen-5600f",
+        "amd-ryzen-5600g",
+        "amd-ryzen-5600ge",
+        "amd-ryzen-5600gt",
+        "amd-ryzen-5600t",
+        "amd-ryzen-5600x",
+        "amd-ryzen-5600x3d",
+        "amd-ryzen-5600xt",
+        "amd-ryzen-5700",
+        "amd-ryzen-5700g",
+        "amd-ryzen-5700ge",
+        "amd-ryzen-5700x",
+        "amd-ryzen-5700x3d",
+        "amd-ryzen-5800x",
+        "amd-ryzen-5800x3d",
+        "amd-ryzen-5800xt",
+        "amd-ryzen-5900x",
+        "amd-ryzen-5900xt",
+        "amd-ryzen-5950x"
+      ],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280",
+            "M.2-22110"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 3,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 7945,
+      "maxPrice": 7945,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-11-24T21:52:00Z",
+      "offers": [
+        {
+          "retailer": "Variety Infotech",
+          "productName": "ASUS PRIME B550M-K",
+          "price": 7945,
+          "url": "https://pcspecs.in/hardwaredb/motherboard/prime-b550m-k",
+          "availability": "in_stock",
+          "checkedAt": "2026-11-24T21:52:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/uk/motherboards-components/motherboards/all-series/prime-b550m-k/techspec/",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCSpecs",
+        "url": "https://pcspecs.in/hardwaredb/motherboard/prime-b550m-k",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-11-24T21:52:00Z"
+      },
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+        "fields": [
+          "specifications.supportedCpuIds",
+          "specifications.cpuSupportListUrl"
+        ],
+        "verifiedAt": "2026-12-10T19:26:00.936Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "gigabyte-b550m-ds3h-r2",
+    "category": "motherboard",
+    "brand": "Gigabyte",
+    "name": "Gigabyte B550M DS3H R2",
+    "model": "B550M DS3H R2",
+    "nameLowercase": "gigabyte b550m ds3h r2",
+    "searchTokens": [
+      "gigabyte",
+      "b550m",
+      "ds3h",
+      "r2"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR4",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 128,
+      "maxMemoryMTs": 4733,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.gigabyte.com/in/Motherboard/B550M-DS3H-R2-rev-10/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2280"
+          ],
+          "pcieGeneration": 3,
+          "pcieLanes": 2
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 9250,
+      "maxPrice": 9250,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte B550M DS3H R2",
+          "price": 9250,
+          "url": "https://mdcomputers.in/product/gigabyte-b550m-ds3h-r2-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-b550m-ds3h-r2-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-b550m-ds3h-r2-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-b550m-pro-vdh-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI B550M PRO-VDH WIFI",
+    "model": "B550M PRO-VDH WIFI",
+    "nameLowercase": "msi b550m pro-vdh wifi",
+    "searchTokens": [
+      "msi",
+      "b550m",
+      "pro",
+      "vdh",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM4",
+      "chipset": "B550",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR4",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 128,
+      "maxMemoryMTs": 4400,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/B550M-PRO-VDH-WIFI/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 3,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 10199,
+      "maxPrice": 10199,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI B550M PRO-VDH WIFI",
+          "price": 10199,
+          "url": "https://mdcomputers.in/product/msi-b550m-pro-vdh-wifi-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MSI",
+        "url": "https://www.msi.com/Motherboard/B550M-PRO-VDH-WIFI/Specification",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-b550m-pro-vdh-wifi-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "gigabyte-b650m-d3hp",
+    "category": "motherboard",
+    "brand": "Gigabyte",
+    "name": "Gigabyte B650M D3HP",
+    "model": "B650M D3HP",
+    "nameLowercase": "gigabyte b650m d3hp",
+    "searchTokens": [
+      "gigabyte",
+      "b650m",
+      "d3hp"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 8000,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": null,
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-22110",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 10400,
+      "maxPrice": 10400,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte B650M D3HP",
+          "price": 10400,
+          "url": "https://mdcomputers.in/product/gigabyte-b650m-d3hp-motherboard/motherboard/amd-chipset-motherboard/b650-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-b650m-d3hp-motherboard/motherboard/amd-chipset-motherboard/b650-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-b650m-d3hp-motherboard/motherboard/amd-chipset-motherboard/b650-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-pro-b650m-a-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI PRO B650M-A WIFI",
+    "model": "PRO B650M-A WIFI",
+    "nameLowercase": "msi pro b650m-a wifi",
+    "searchTokens": [
+      "msi",
+      "pro",
+      "b650m",
+      "a",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 7200,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 15850,
+      "maxPrice": 15850,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI PRO B650M-A WIFI",
+          "price": 15850,
+          "url": "https://mdcomputers.in/product/msi-pro-b650m-a-wifi-motherboard?path=312_313_617",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-pro-b650m-a-wifi-motherboard?path=312_313_617",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-b650m-gaming-plus-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI B650M GAMING PLUS WIFI",
+    "model": "B650M GAMING PLUS WIFI",
+    "nameLowercase": "msi b650m gaming plus wifi",
+    "searchTokens": [
+      "msi",
+      "b650m",
+      "gaming",
+      "plus",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM5",
+      "chipset": "B650",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 7200,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/B650M-GAMING-PLUS-WIFI/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 16100,
+      "maxPrice": 16100,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI B650M GAMING PLUS WIFI",
+          "price": 16100,
+          "url": "https://mdcomputers.in/product/motherboard/amd-chipset-motherboard/b650-motherboard/msi-b650m-gaming-plus-wifi-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/motherboard/amd-chipset-motherboard/b650-motherboard/msi-b650m-gaming-plus-wifi-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/motherboard/amd-chipset-motherboard/b650-motherboard/msi-b650m-gaming-plus-wifi-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "asus-tuf-gaming-b850-plus-wifi",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "name": "ASUS TUF GAMING B850-PLUS WIFI",
+    "model": "TUF GAMING B850-PLUS WIFI",
+    "nameLowercase": "asus tuf gaming b850-plus wifi",
+    "searchTokens": [
+      "asus",
+      "tuf",
+      "gaming",
+      "b850",
+      "plus",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "AM5",
+      "chipset": "B850",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 8000,
+      "supportedCpuIds": [
+        "amd-ryzen-7400",
+        "amd-ryzen-7400f",
+        "amd-ryzen-7500",
+        "amd-ryzen-7500f",
+        "amd-ryzen-7500x3d",
+        "amd-ryzen-7600",
+        "amd-ryzen-7600x",
+        "amd-ryzen-7600x3d",
+        "amd-ryzen-7700",
+        "amd-ryzen-7700x",
+        "amd-ryzen-7700x3d",
+        "amd-ryzen-7800x3d",
+        "amd-ryzen-7900",
+        "amd-ryzen-7900x",
+        "amd-ryzen-7900x3d",
+        "amd-ryzen-7950x",
+        "amd-ryzen-7950x3d",
+        "amd-ryzen-8295ge",
+        "amd-ryzen-8300g",
+        "amd-ryzen-8395f",
+        "amd-ryzen-8400f",
+        "amd-ryzen-8495g",
+        "amd-ryzen-8495ge",
+        "amd-ryzen-8500g",
+        "amd-ryzen-8595g",
+        "amd-ryzen-8600g",
+        "amd-ryzen-8695f",
+        "amd-ryzen-8695g",
+        "amd-ryzen-8700f",
+        "amd-ryzen-8700g",
+        "amd-ryzen-9500f",
+        "amd-ryzen-9600",
+        "amd-ryzen-9600x",
+        "amd-ryzen-9700f",
+        "amd-ryzen-9700x",
+        "amd-ryzen-9800x3d",
+        "amd-ryzen-9850x3d",
+        "amd-ryzen-9900x",
+        "amd-ryzen-9900x3d",
+        "amd-ryzen-9950x",
+        "amd-ryzen-9950x3d",
+        "amd-ryzen-9950x3d2"
+      ],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+      "pcieX16Generation": 5,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2280"
+          ],
+          "pcieGeneration": 5,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280",
+            "M.2-22110"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 31310,
+      "maxPrice": 31310,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "PrimeABGB",
+          "productName": "ASUS TUF GAMING B850-PLUS WIFI",
+          "price": 31310,
+          "url": "https://www.primeabgb.com/online-price-reviews-india/asus-tuf-gaming-b850-plus-wifi-amd-b850-ddr5-motherboard/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/in/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCPartsPicker India",
+        "url": "https://pcpartspicker.in/part/asus-tuf-gaming-b850-plus-wifi-atx-motherboard-amd-socket-am5-ddr5-wifi-7/",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+        "fields": [
+          "specifications.supportedCpuIds",
+          "specifications.cpuSupportListUrl"
+        ],
+        "verifiedAt": "2026-12-10T19:26:00.936Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-pro-h610m-e-ddr4",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI PRO H610M-E DDR4",
+    "model": "PRO H610M-E DDR4",
+    "nameLowercase": "msi pro h610m-e ddr4",
+    "searchTokens": [
+      "msi",
+      "pro",
+      "h610m",
+      "e",
+      "ddr4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1700",
+      "chipset": "H610",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR4",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 2,
+      "maxMemoryGB": 64,
+      "maxMemoryMTs": 3200,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/PRO-H610M-E-DDR4/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 3,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 6110,
+      "maxPrice": 6110,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-02T10:30:21Z",
+      "offers": [
+        {
+          "retailer": "PrimeABGB",
+          "productName": "MSI PRO H610M-E DDR4",
+          "price": 6110,
+          "url": "https://www.primeabgb.com/online-price-reviews-india/msi-pro-h610m-e-ddr4-motherboard-pro-h610m-e-ddr4/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-02T10:30:21Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PickPCParts",
+        "url": "https://pickpcparts.in/motherboards/msi-pro-h610m-e-ddr4-micro-atx-lga1700/",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-02T10:30:21Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-pro-b760m-e-ddr4",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI PRO B760M-E DDR4",
+    "model": "PRO B760M-E DDR4",
+    "nameLowercase": "msi pro b760m-e ddr4",
+    "searchTokens": [
+      "msi",
+      "pro",
+      "b760m",
+      "e",
+      "ddr4"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR4",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 2,
+      "maxMemoryGB": 64,
+      "maxMemoryMTs": 4800,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/PRO-B760M-E-DDR4/support",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 7999,
+      "maxPrice": 7999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI PRO B760M-E DDR4",
+          "price": 7999,
+          "url": "https://mdcomputers.in/product/msi-pro-b760m-e-ddr4-motherboard/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MSI",
+        "url": "https://in.msi.com/Motherboard/PRO-B760M-E-DDR4/Specification",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-pro-b760m-e-ddr4-motherboard/",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "asus-prime-b760m-a-wifi",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "name": "ASUS PRIME B760M-A WIFI",
+    "model": "PRIME B760M-A WIFI",
+    "nameLowercase": "asus prime b760m-a wifi",
+    "searchTokens": [
+      "asus",
+      "prime",
+      "b760m",
+      "a",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1700",
+      "chipset": "B760",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 128,
+      "maxMemoryMTs": 7200,
+      "supportedCpuIds": [
+        "intel-core-i3-12100",
+        "intel-core-i3-12100f",
+        "intel-core-i3-13100",
+        "intel-core-i3-13100f",
+        "intel-core-i3-14100",
+        "intel-core-i3-14100f",
+        "intel-core-i5-12400",
+        "intel-core-i5-12400f",
+        "intel-core-i5-12500",
+        "intel-core-i5-12600k",
+        "intel-core-i5-12600kf",
+        "intel-core-i5-13400",
+        "intel-core-i5-13400f",
+        "intel-core-i5-13500",
+        "intel-core-i5-13600k",
+        "intel-core-i5-13600kf",
+        "intel-core-i5-14400",
+        "intel-core-i5-14400f",
+        "intel-core-i5-14500",
+        "intel-core-i5-14600k",
+        "intel-core-i5-14600kf",
+        "intel-core-i7-12700",
+        "intel-core-i7-12700f",
+        "intel-core-i7-12700k",
+        "intel-core-i7-12700kf",
+        "intel-core-i7-13700",
+        "intel-core-i7-13700f",
+        "intel-core-i7-13700k",
+        "intel-core-i7-13700kf",
+        "intel-core-i7-14700",
+        "intel-core-i7-14700f",
+        "intel-core-i7-14700k",
+        "intel-core-i7-14700kf",
+        "intel-core-i9-12900k",
+        "intel-core-i9-12900kf",
+        "intel-core-i9-13900k",
+        "intel-core-i9-13900kf",
+        "intel-core-i9-14900k",
+        "intel-core-i9-14900kf"
+      ],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 15450,
+      "maxPrice": 15450,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "PC Studio",
+          "productName": "ASUS PRIME B760M-A WIFI",
+          "price": 15450,
+          "url": "https://www.pcstudio.in/product/asus-prime-b760m-a-wifi-lga1700-m-atx-motherboard/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-en/asus-prime-b760m-a-wifi-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PCPartsPicker India",
+        "url": "https://pcpartspicker.in/part/asus-prime-b760m-a-wifi-m-atx-motherboard-intel-socket-lga-1700-ddr5-wi-fi-6/",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+        "fields": [
+          "specifications.supportedCpuIds",
+          "specifications.cpuSupportListUrl"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-mag-z790-tomahawk-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI MAG Z790 TOMAHAWK WIFI",
+    "model": "MAG Z790 TOMAHAWK WIFI",
+    "nameLowercase": "msi mag z790 tomahawk wifi",
+    "searchTokens": [
+      "msi",
+      "mag",
+      "z790",
+      "tomahawk",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1700",
+      "chipset": "Z790",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": null,
+      "maxMemoryMTs": 7200,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/MAG-Z790-TOMAHAWK-WIFI/support",
+      "pcieX16Generation": 5,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-22110",
+            "M.2-2280",
+            "M.2-2260"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2280",
+            "M.2-2260"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe",
+            "SATA"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 7,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 32150,
+      "maxPrice": 32150,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI MAG Z790 TOMAHAWK WIFI",
+          "price": 32150,
+          "url": "https://mdcomputers.in/product/motherboard/msi-mag-z790-tomahawk-wifi-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/motherboard/msi-mag-z790-tomahawk-wifi-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/motherboard/msi-mag-z790-tomahawk-wifi-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "asus-prime-b860m-k-csm",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "name": "ASUS PRIME B860M-K-CSM",
+    "model": "PRIME B860M-K-CSM",
+    "nameLowercase": "asus prime b860m-k-csm",
+    "searchTokens": [
+      "asus",
+      "prime",
+      "b860m",
+      "k",
+      "csm"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1851",
+      "chipset": "B860",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 2,
+      "maxMemoryGB": 128,
+      "maxMemoryMTs": 8800,
+      "supportedCpuIds": [
+        "intel-core-ultra-5-225",
+        "intel-core-ultra-5-225f",
+        "intel-core-ultra-5-235",
+        "intel-core-ultra-5-245k",
+        "intel-core-ultra-5-245kf",
+        "intel-core-ultra-7-265f",
+        "intel-core-ultra-7-265k",
+        "intel-core-ultra-7-265kf",
+        "intel-core-ultra-9-285k"
+      ],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+      "pcieX16Generation": 4,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 5,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": false,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 11900,
+      "maxPrice": 11900,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "ASUS PRIME B860M-K-CSM",
+          "price": 11900,
+          "url": "https://mdcomputers.in/product/asus-prime-b860m-k-csm-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/techspec/",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-prime-b860m-k-csm-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "ASUS",
+        "url": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+        "fields": [
+          "specifications.supportedCpuIds",
+          "specifications.cpuSupportListUrl"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-b860m-gaming-plus-wifi6e",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI B860M GAMING PLUS WIFI6E",
+    "model": "B860M GAMING PLUS WIFI6E",
+    "nameLowercase": "msi b860m gaming plus wifi6e",
+    "searchTokens": [
+      "msi",
+      "b860m",
+      "gaming",
+      "plus",
+      "wifi6e"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1851",
+      "chipset": "B860",
+      "formFactor": "Micro-ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 8800,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI6E/support",
+      "pcieX16Generation": 5,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 5,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2280",
+            "M.2-2260"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 2
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 18000,
+      "maxPrice": 18000,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI B860M GAMING PLUS WIFI6E",
+          "price": 18000,
+          "url": "https://mdcomputers.in/product/msi-gaming-b860m-plus-wifi6e-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-gaming-b860m-plus-wifi6e-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-gaming-b860m-plus-wifi6e-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-pro-b860-p-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI PRO B860-P WIFI",
+    "model": "PRO B860-P WIFI",
+    "nameLowercase": "msi pro b860-p wifi",
+    "searchTokens": [
+      "msi",
+      "pro",
+      "b860",
+      "p",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1851",
+      "chipset": "B860",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 8800,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/PRO-B860-P-WIFI/support",
+      "pcieX16Generation": 5,
+      "pcieX16Lanes": 16,
+      "m2Slots": [],
+      "sataPorts": null,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 19500,
+      "maxPrice": 19500,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI PRO B860-P WIFI",
+          "price": 19500,
+          "url": "https://mdcomputers.in/product/msi-pro-b860-p-wifi-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-pro-b860-p-wifi-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-pro-b860-p-wifi-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "msi-mag-b860-tomahawk-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "name": "MSI MAG B860 TOMAHAWK WIFI",
+    "model": "MAG B860 TOMAHAWK WIFI",
+    "nameLowercase": "msi mag b860 tomahawk wifi",
+    "searchTokens": [
+      "msi",
+      "mag",
+      "b860",
+      "tomahawk",
+      "wifi"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "socket": "LGA1851",
+      "chipset": "B860",
+      "formFactor": "ATX",
+      "memoryType": "DDR5",
+      "memoryFormFactor": "DIMM",
+      "memorySlots": 4,
+      "maxMemoryGB": 256,
+      "maxMemoryMTs": 9200,
+      "supportedCpuIds": [],
+      "cpuSupportListComplete": false,
+      "cpuSupportListUrl": "https://www.msi.com/Motherboard/MAG-B860-TOMAHAWK-WIFI/support",
+      "pcieX16Generation": 5,
+      "pcieX16Lanes": 16,
+      "m2Slots": [
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2280",
+            "M.2-2260"
+          ],
+          "pcieGeneration": 5,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-22110",
+            "M.2-2280",
+            "M.2-2260"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        },
+        {
+          "interfaces": [
+            "NVMe"
+          ],
+          "formFactors": [
+            "M.2-2242",
+            "M.2-2260",
+            "M.2-2280"
+          ],
+          "pcieGeneration": 4,
+          "pcieLanes": 4
+        }
+      ],
+      "sataPorts": 4,
+      "wifi": true,
+      "estimatedPowerWatts": null
+    },
+    "benchmarks": null,
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 25000,
+      "maxPrice": 25000,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI MAG B860 TOMAHAWK WIFI",
+          "price": 25000,
+          "url": "https://mdcomputers.in/product/msi-mag-b860-tomahawk-wifi-motherboard",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-mag-b860-tomahawk-wifi-motherboard",
+        "fields": [
+          "name",
+          "model",
+          "specifications.socket",
+          "specifications.chipset",
+          "specifications.formFactor",
+          "specifications.memoryType",
+          "specifications.memoryFormFactor",
+          "specifications.memorySlots",
+          "specifications.maxMemoryGB",
+          "specifications.maxMemoryMTs",
+          "specifications.pcieX16Generation",
+          "specifications.pcieX16Lanes",
+          "specifications.m2Slots",
+          "specifications.sataPorts",
+          "specifications.wifi"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-mag-b860-tomahawk-wifi-motherboard",
+        "fields": [
+          "pricing.offers",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

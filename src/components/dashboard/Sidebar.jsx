@@ -40,13 +40,13 @@ const navigation = [
     name: "Components",
     href: "/components",
     icon: Database,
-    available: false,
+    available: true,
   },
   {
     name: "Compare",
     href: "/compare",
     icon: GitCompare,
-    available: false,
+    available: true,
   },
 ];
 

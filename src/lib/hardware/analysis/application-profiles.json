@@ -1,0 +1,142 @@
+[
+    {
+        "id": "blender",
+        "name": "Blender",
+        "workload": "3D modelling and rendering",
+        "minimum": { "ramGB": 8 },
+        "recommended": { "ramGB": 32 },
+        "targets": { "cores": 8, "ramGB": 32, "vramGB": 8 },
+        "weights": { "cores": 25, "ramGB": 25, "vramGB": 50 },
+        "source": "https://www.blender.org/download/requirements/"
+    },
+    {
+        "id": "photoshop",
+        "name": "Adobe Photoshop",
+        "workload": "Image editing, layers and filters",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 8, "ramGB": 32, "vramGB": 4 },
+        "weights": { "cores": 40, "ramGB": 40, "vramGB": 20 },
+        "source": null
+    },
+    {
+        "id": "illustrator",
+        "name": "Adobe Illustrator",
+        "workload": "Vector illustration and graphic design",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 6, "ramGB": 16, "vramGB": 4 },
+        "weights": { "cores": 40, "ramGB": 45, "vramGB": 15 },
+        "source": null
+    },
+    {
+        "id": "after-effects",
+        "name": "Adobe After Effects",
+        "workload": "Motion graphics and compositing",
+        "minimum": { "ramGB": 16 },
+        "recommended": {},
+        "targets": { "cores": 12, "ramGB": 64, "vramGB": 8 },
+        "weights": { "cores": 35, "ramGB": 40, "vramGB": 25 },
+        "source": "https://helpx.adobe.com/in/after-effects/desktop/get-started/technical-requirements/2025.html"
+    },
+    {
+        "id": "premiere-pro",
+        "name": "Adobe Premiere Pro",
+        "workload": "Video editing and exporting",
+        "minimum": { "ramGB": 8 },
+        "recommended": {},
+        "targets": { "cores": 12, "ramGB": 32, "vramGB": 8 },
+        "weights": { "cores": 40, "ramGB": 25, "vramGB": 35 },
+        "source": "https://helpx.adobe.com/in/premiere/desktop/get-started/technical-requirements/adobe-premiere-25x-technical-requirements.html"
+    },
+    {
+        "id": "davinci-resolve",
+        "name": "DaVinci Resolve",
+        "workload": "Video editing and colour grading",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 8, "ramGB": 32, "vramGB": 12 },
+        "weights": { "cores": 20, "ramGB": 25, "vramGB": 55 },
+        "source": null
+    },
+    {
+        "id": "unreal-engine",
+        "name": "Unreal Engine 5",
+        "workload": "Game development and complex 3D scenes",
+        "minimum": {},
+        "recommended": { "ramGB": 32, "vramGB": 8 },
+        "targets": { "cores": 12, "ramGB": 32, "vramGB": 12 },
+        "weights": { "cores": 30, "ramGB": 25, "vramGB": 45 },
+        "source": "https://dev.epicgames.com/documentation/unreal-engine/hardware-and-software-specifications-for-unreal-engine"
+    },
+    {
+        "id": "unity",
+        "name": "Unity",
+        "workload": "2D and 3D game development",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 8, "ramGB": 32, "vramGB": 8 },
+        "weights": { "cores": 35, "ramGB": 35, "vramGB": 30 },
+        "source": null
+    },
+    {
+        "id": "autocad",
+        "name": "AutoCAD",
+        "workload": "CAD drafting and 3D design",
+        "minimum": {},
+        "recommended": { "ramGB": 32 },
+        "targets": { "cores": 8, "ramGB": 32, "vramGB": 8 },
+        "weights": { "cores": 45, "ramGB": 30, "vramGB": 25 },
+        "source": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-requirements-for-AutoCAD-2026-including-Specialized-Toolsets.html"
+    },
+    {
+        "id": "maya",
+        "name": "Autodesk Maya",
+        "workload": "3D animation and modelling",
+        "minimum": { "ramGB": 8 },
+        "recommended": { "ramGB": 16 },
+        "targets": { "cores": 12, "ramGB": 32, "vramGB": 12 },
+        "weights": { "cores": 35, "ramGB": 25, "vramGB": 40 },
+        "source": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/System-Requirements-for-Autodesk-Maya-2026.html"
+    },
+    {
+        "id": "android-studio",
+        "name": "Android Studio",
+        "workload": "Android development with emulator",
+        "minimum": { "ramGB": 16 },
+        "recommended": { "ramGB": 32 },
+        "targets": { "cores": 8, "ramGB": 32 },
+        "weights": { "cores": 45, "ramGB": 55 },
+        "source": "https://developer.android.com/studio/install"
+    },
+    {
+        "id": "visual-studio",
+        "name": "Visual Studio",
+        "workload": "Software development and compilation",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 8, "ramGB": 32 },
+        "weights": { "cores": 55, "ramGB": 45 },
+        "source": null
+    },
+    {
+        "id": "obs",
+        "name": "OBS Studio",
+        "workload": "Recording and live streaming",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 8, "ramGB": 16 },
+        "weights": { "cores": 65, "ramGB": 35 },
+        "source": null
+    },
+    {
+        "id": "local-ai",
+        "name": "Local AI / LLM",
+        "workload": "Running quantized language models locally",
+        "minimum": {},
+        "recommended": {},
+        "targets": { "cores": 8, "ramGB": 32, "vramGB": 16 },
+        "weights": { "cores": 10, "ramGB": 30, "vramGB": 60 },
+        "source": null
+    }
+]
