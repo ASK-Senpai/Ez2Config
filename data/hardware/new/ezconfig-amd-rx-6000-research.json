@@ -1,0 +1,2260 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6400",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6400",
+    "model": "RX 6400",
+    "nameLowercase": "amd radeon rx 6400",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6400"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 4,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 64,
+      "memoryBandwidthGBps": 128,
+      "boardPowerWatts": 53,
+      "recommendedPsuWatts": 350,
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 15.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 303.212867,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 7,
+            "variantSpecific": true,
+            "note": "Provisional: Windows-only 4.5.0 HIP median compared with all-OS RTX 4090 reference.",
+            "operatingSystem": "Windows"
+          },
+          "sourceUrl": "https://www.cpu-compare.com/modern-benchmark/blender?backend=HIP&kind=gpu&os=Windows&version=4.5.0",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 157.0,
+        "productivityScore": 24.27,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research-windows-only-provisional",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock Challenger ITX RX 6400 4GB",
+          "price": 11845,
+          "url": "https://elitehubs.com/products/asrock-challenger-redeon-rx-6400-gddr6-4gb-graphic-card-black",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://www.cpu-compare.com/modern-benchmark/blender?backend=HIP&kind=gpu&os=Windows&version=4.5.0",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-challenger-redeon-rx-6400-gddr6-4gb-graphic-card-black",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6500-xt-4gb",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6500 XT 4GB",
+    "model": "RX 6500 XT 4GB",
+    "nameLowercase": "amd radeon rx 6500 xt 4gb",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6500",
+      "xt",
+      "4gb"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 4,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 64,
+      "memoryBandwidthGBps": 144,
+      "boardPowerWatts": 107,
+      "recommendedPsuWatts": 400,
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 19.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "3.4.0",
+          "metric": "renderingThroughput",
+          "value": 456,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11571,
+            "referenceSampleCount": null,
+            "sampleCount": 5,
+            "variantSpecific": false,
+            "note": "Provisional cross-version comparison: Renderjuice reports 456 (Blender 3.4.0 HIP, 5 runs, both memory variants grouped) versus RTX 4090 11571 in its comparison model. Reference Blender version not confirmed; do not combine with calibrated production scores.",
+            "referenceSourceUrl": "https://www.renderjuice.com/gpus/compare/rtx-4090-vs-rx-6500-xt"
+          },
+          "sourceUrl": "https://www.renderjuice.com/gpus/rx-6500-xt-for-blender?buyerPrefs=1",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 199.0,
+        "productivityScore": 39.41,
+        "scoreVersion": "tom-raster-blender-renderjuice-cross-version-provisional",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock RX 6500 XT Phantom Gaming D OC 4GB",
+          "price": 12295,
+          "url": "https://elitehubs.com/products/asrock-rx-6500-xt-phantom-gaming-d-oc-4gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://www.renderjuice.com/gpus/rx-6500-xt-for-blender?buyerPrefs=1",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-rx-6500-xt-phantom-gaming-d-oc-4gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.boardPowerWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Renderjuice",
+        "url": "https://www.renderjuice.com/gpus/compare/rtx-4090-vs-rx-6500-xt",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6500-xt-8gb",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6500 XT 8GB",
+    "model": "RX 6500 XT 8GB",
+    "nameLowercase": "amd radeon rx 6500 xt 8gb",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6500",
+      "xt",
+      "8gb"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 64,
+      "memoryBandwidthGBps": 144,
+      "boardPowerWatts": 113,
+      "recommendedPsuWatts": 400,
+      "pcieGeneration": 4,
+      "pcieLanes": 4,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-raster-techspot-variant-bridge",
+          "testVersion": "2022-2024-plus-2024-variant-ratio",
+          "metric": "estimatedRelativeGamingPerformance",
+          "value": 25.273,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": false,
+            "rayTracing": false,
+            "note": "Provisional cross-suite estimate: 19.9% Tom 4GB score multiplied by TechSpot 1.27 ultra-preset uplift. Not a direct 8GB measurement.",
+            "baseSourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+            "baseRelativePercent": 19.9,
+            "variantRatio": 1.27
+          },
+          "sourceUrl": "https://www.techspot.com/article/2815-vram-4gb-vs-8gb/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "3.4.0",
+          "metric": "renderingThroughput",
+          "value": 456,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11571,
+            "referenceSampleCount": null,
+            "sampleCount": 5,
+            "variantSpecific": false,
+            "note": "Provisional cross-version comparison: Renderjuice reports 456 (Blender 3.4.0 HIP, 5 runs, both memory variants grouped) versus RTX 4090 11571 in its comparison model. Reference Blender version not confirmed; do not combine with calibrated production scores.",
+            "referenceSourceUrl": "https://www.renderjuice.com/gpus/compare/rtx-4090-vs-rx-6500-xt"
+          },
+          "sourceUrl": "https://www.renderjuice.com/gpus/rx-6500-xt-8gb-for-blender?baseline=rtx-4090-24gb&buyerPrefs=1",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 252.73,
+        "productivityScore": 39.41,
+        "scoreVersion": "tom-raster-blender-renderjuice-cross-version-provisional-gaming-variant-bridge",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "PrimeABGB (via PC Part Hunt)",
+          "productName": "ASRock RX 6500 XT Phantom Gaming 8GB RX6500XT PG 8GO",
+          "price": 15324,
+          "url": "https://pcparthunt.com/p/graphics-card-asrock-6500xt-8go-phantom-rx6500xt",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://www.renderjuice.com/gpus/rx-6500-xt-8gb-for-blender?baseline=rtx-4090-24gb&buyerPrefs=1",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PrimeABGB (via PC Part Hunt)",
+        "url": "https://pcparthunt.com/p/graphics-card-asrock-6500xt-8go-phantom-rx6500xt",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.boardPowerWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Renderjuice",
+        "url": "https://www.renderjuice.com/gpus/compare/rtx-4090-vs-rx-6500-xt",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "TechSpot",
+        "url": "https://www.techspot.com/article/2815-vram-4gb-vs-8gb/",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6600",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6600",
+    "model": "RX 6600",
+    "nameLowercase": "amd radeon rx 6600",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6600"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 224,
+      "boardPowerWatts": 132,
+      "recommendedPsuWatts": 450,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 42.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 933.3,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 89,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 423.0,
+        "productivityScore": 74.69,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "ASRock RX 6600 Challenger D 8GB",
+          "price": 20200,
+          "url": "https://mdcomputers.in/product/asrock-challenger-graphics-card-rx6600-cld-8g?order=ASC&page=443&sort=p.model",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asrock-challenger-graphics-card-rx6600-cld-8g?order=ASC&page=443&sort=p.model",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6600-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6600 XT",
+    "model": "RX 6600 XT",
+    "nameLowercase": "amd radeon rx 6600 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6600",
+      "xt"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 256,
+      "boardPowerWatts": 160,
+      "recommendedPsuWatts": 500,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 48.5,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1050.49,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 39,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 485.0,
+        "productivityScore": 84.07,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI RX 6600 XT Gaming X 8GB",
+          "price": 38399,
+          "url": "https://mdcomputers.in/product/msi-graphics-card-rx6600-xt-gaming-x-8gb?order=ASC&page=445&sort=p.model",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-graphics-card-rx6600-xt-gaming-x-8gb?order=ASC&page=445&sort=p.model",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6650-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6650 XT",
+    "model": "RX 6650 XT",
+    "nameLowercase": "amd radeon rx 6650 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6650",
+      "xt"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 280,
+      "boardPowerWatts": 180,
+      "recommendedPsuWatts": 500,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 50.4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1064.8,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 24,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 504.0,
+        "productivityScore": 85.22,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Asus Dual RX 6650 XT OC 8GB",
+          "price": 24199,
+          "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rx6650xt-o8g?order=ASC&page=1&sort=p.sort_order",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rx6650xt-o8g?order=ASC&page=1&sort=p.sort_order",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6700",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6700",
+    "model": "RX 6700",
+    "nameLowercase": "amd radeon rx 6700",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6700"
+    ],
+    "launchYear": null,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 10,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 160,
+      "memoryBandwidthGBps": 320,
+      "boardPowerWatts": 175,
+      "recommendedPsuWatts": 600,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 55.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1296.41,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 3,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference. Small samples provisional."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 559.0,
+        "productivityScore": 103.75,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "Sapphire Radeon RX 6700 Pulse 10GB",
+          "price": 28993,
+          "url": "https://elitehubs.com/products/sapphire-pulse-radeon-rx-6700-10gb-gddr6-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/sapphire-pulse-radeon-rx-6700-10gb-gddr6-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-6000-series/amd-radeon-rx-6700.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6700-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6700 XT",
+    "model": "RX 6700 XT",
+    "nameLowercase": "amd radeon rx 6700 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6700",
+      "xt"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 384,
+      "boardPowerWatts": 230,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 64.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1462.08,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 85,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 643.0,
+        "productivityScore": 117.01,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock Radeon RX 6700 XT Phantom Gaming D OC 12GB",
+          "price": 35999,
+          "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-6700-xt-phantom-gaming-d-12gb-oc-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-6700-xt-phantom-gaming-d-12gb-oc-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6750-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6750 XT",
+    "model": "RX 6750 XT",
+    "nameLowercase": "amd radeon rx 6750 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6750",
+      "xt"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 432,
+      "boardPowerWatts": 250,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 66.8,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1539.12,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 23,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 668.0,
+        "productivityScore": 123.18,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Asus Dual RX 6750 XT OC 12GB",
+          "price": 34499,
+          "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rx6750xt-o12g?page=450",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rx6750xt-o12g?page=450",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6750-xt.html",
+        "fields": [
+          "specifications.recommendedPsuWatts",
+          "specifications.boardPowerWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6800",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6800",
+    "model": "RX 6800",
+    "nameLowercase": "amd radeon rx 6800",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6800"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 512,
+      "boardPowerWatts": 250,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 74.4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1872.32,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 36,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 744.0,
+        "productivityScore": 149.84,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "MSI RX 6800 Gaming X Trio 16GB",
+          "price": 96099,
+          "url": "https://mdcomputers.in/product/msi-graphics-card-rx-6800-gaming-x-trio-16gb?order=ASC&page=441&sort=p.model",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/msi-graphics-card-rx-6800-gaming-x-trio-16gb?order=ASC&page=441&sort=p.model",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6800.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6800-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6800 XT",
+    "model": "RX 6800 XT",
+    "nameLowercase": "amd radeon rx 6800 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6800",
+      "xt"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 512,
+      "boardPowerWatts": 300,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 79.6,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2406.13,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 42,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 796.0,
+        "productivityScore": 192.57,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock RX 6800 XT Phantom Gaming D OC 16GB",
+          "price": 55100,
+          "url": "https://elitehubs.com/products/asrock-rx-6800-xt-phantom-gaming-d-oc-16gb-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-rx-6800-xt-phantom-gaming-d-oc-16gb-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6900-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6900 XT",
+    "model": "RX 6900 XT",
+    "nameLowercase": "amd radeon rx 6900 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6900",
+      "xt"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 512,
+      "boardPowerWatts": 300,
+      "recommendedPsuWatts": 850,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 80.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2603.42,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 56,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 809.0,
+        "productivityScore": 208.36,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Asus TUF RX 6900 XT Top Edition 16GB",
+          "price": 84999,
+          "url": "https://mdcomputers.in/product/asus-tuf-graphics-card-rx6900xt-t16g-gaming?order=ASC&page=506&sort=p.model",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-tuf-graphics-card-rx6900xt-t16g-gaming?order=ASC&page=506&sort=p.model",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-6950-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 6950 XT",
+    "model": "RX 6950 XT",
+    "nameLowercase": "amd radeon rx 6950 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "6950",
+      "xt"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 576,
+      "boardPowerWatts": 335,
+      "recommendedPsuWatts": 850,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 84.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Measured legacy 2022–2024 raster suite; reuse permissions and cross-suite calibration pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2623.1,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 35,
+            "variantSpecific": true,
+            "note": "Blender Open Data median aggregated by LessWork Lab; same version and RTX 4090 reference."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 847.0,
+        "productivityScore": 209.93,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "Sapphire RX 6950 XT Nitro+ 16GB",
+          "price": 70400,
+          "url": "https://elitehubs.com/products/sapphire-nitro-amd-radeon-rx-6950-xt-16gb-gddr6-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.rayTracingSupport"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+        "fields": [
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/amd",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data aggregate",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/sapphire-nitro-amd-radeon-rx-6950-xt-16gb-gddr6-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://gaming.amdhub.in/graphics-cards.html",
+        "fields": [
+          "specifications.upscalingTechnologies",
+          "specifications.vramGB"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

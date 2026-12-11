@@ -1,0 +1,133 @@
+{
+  "version": "catalogue-research-rating-v1",
+  "scales": {
+    "cpu": {
+      "gaming": {
+        "fpshq-cpu-gaming-2026.10.10-div10-v1": {
+          "referenceId": "amd-ryzen-9850x3d",
+          "referenceScore": 1000,
+          "cohortSize": 76
+        }
+      },
+      "productivity": {
+        "blender-cycles-4.5.0-cpu-v1-c6ff025790e6-a2eb802906-amd-ryzen-7800x3d": {
+          "referenceId": "amd-ryzen-9950x",
+          "referenceScore": 2500.56,
+          "cohortSize": 69
+        },
+        "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d": {
+          "referenceId": "amd-ryzen-8700g",
+          "referenceScore": 956.33,
+          "cohortSize": 3
+        },
+        "blender-cycles-4.5.0-cpu-retained-run-median-provisional-v1-7800x3d": {
+          "referenceId": "intel-core-ultra-5-225",
+          "referenceScore": 848.27,
+          "cohortSize": 4
+        }
+      }
+    },
+    "gpu": {
+      "gaming": {
+        "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research": {
+          "referenceId": "amd-rx-6950-xt",
+          "referenceScore": 847,
+          "cohortSize": 15
+        },
+        "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research": {
+          "referenceId": "amd-rx-7900-xtx",
+          "referenceScore": 967,
+          "cohortSize": 7
+        },
+        "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3": {
+          "referenceId": "nvidia-rtx-5090",
+          "referenceScore": 1110.02,
+          "cohortSize": 11
+        },
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v1": {
+          "referenceId": "nvidia-gtx-1660-super",
+          "referenceScore": 303,
+          "cohortSize": 6
+        },
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional": {
+          "referenceId": "nvidia-rtx-3080-12gb",
+          "referenceScore": 792,
+          "cohortSize": 13
+        },
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v2": {
+          "referenceId": "nvidia-rtx-4090",
+          "referenceScore": 1000,
+          "cohortSize": 19
+        },
+        "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3-variant-provisional": {
+          "referenceId": "nvidia-rtx-5060-ti-16gb",
+          "referenceScore": 572.98,
+          "cohortSize": 2
+        }
+      },
+      "productivity": {
+        "tom-raster-2022-2024-1080p-blender-4.5.0-4090-12495.07-research": {
+          "referenceId": "amd-rx-6950-xt",
+          "referenceScore": 209.93,
+          "cohortSize": 15
+        },
+        "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research": {
+          "referenceId": "amd-rx-7900-xtx",
+          "referenceScore": 391.31,
+          "cohortSize": 7
+        },
+        "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3": {
+          "referenceId": "nvidia-rtx-5090",
+          "referenceScore": 1352.9,
+          "cohortSize": 11
+        },
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v1": {
+          "referenceId": "nvidia-gtx-1660-super",
+          "referenceScore": 67.62,
+          "cohortSize": 6
+        },
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional": {
+          "referenceId": "nvidia-rtx-4070-gddr6",
+          "referenceScore": 425.71,
+          "cohortSize": 13
+        },
+        "tom-raster-2022-24-blender-4.5.0-4090-research-v2": {
+          "referenceId": "nvidia-rtx-4090",
+          "referenceScore": 1000,
+          "cohortSize": 19
+        },
+        "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3-variant-provisional": {
+          "referenceId": "nvidia-rtx-5060-ti-16gb",
+          "referenceScore": 389.55,
+          "cohortSize": 2
+        }
+      }
+    },
+    "vgpu": {
+      "gaming": {
+        "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1": {
+          "referenceId": "amd-radeon-780m-2900mhz",
+          "referenceScore": 176.53,
+          "cohortSize": 17
+        },
+        "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1": {
+          "referenceId": "intel-graphics-xe-lpg-4xe-1900mhz",
+          "referenceScore": 51.51,
+          "cohortSize": 4
+        }
+      },
+      "productivity": {
+        "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1": {
+          "referenceId": "amd-radeon-780m-2900mhz",
+          "referenceScore": 91,
+          "cohortSize": 17
+        },
+        "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1": {
+          "referenceId": "intel-graphics-xe-lpg-4xe-1900mhz",
+          "referenceScore": 61.05,
+          "cohortSize": 4
+        }
+      }
+    }
+  }
+}

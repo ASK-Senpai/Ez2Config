@@ -1,0 +1,1853 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4060",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4060",
+    "model": "RTX 4060",
+    "nameLowercase": "nvidia geforce rtx 4060",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4060"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 272,
+      "boardPowerWatts": 115,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 55.1,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 3190.15,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 439,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 551.0,
+        "productivityScore": 255.31,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 57000,
+      "maxPrice": 57000,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASUS RTX 4060 LP BRK OC 8GB",
+          "price": 24397,
+          "url": "https://elitehubs.com/products/asus-rtx-4060-lp-brk-oc-8gb-nvidia-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte RTX 4060 Gaming OC 8GB",
+          "price": 57000,
+          "url": "https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n4060gaming-oc-8gd/graphics-card/nvidia/rtx-graphics-card",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asus-rtx-4060-lp-brk-oc-8gb-nvidia-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n4060gaming-oc-8gd/graphics-card/nvidia/rtx-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4060-ti-8gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4060 Ti 8GB",
+    "model": "RTX 4060 Ti 8GB",
+    "nameLowercase": "nvidia geforce rtx 4060 ti 8gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4060",
+      "ti",
+      "8gb"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 288,
+      "boardPowerWatts": 160,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 65.1,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4089.65,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 332,
+            "variantSpecific": false,
+            "note": "Published median of public submissions; not controlled test. Device name aggregates variants; shared provisional score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 651.0,
+        "productivityScore": 327.3,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 56000,
+      "maxPrice": 56000,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 4060 Ti iGame W Duo OC-V 8GB",
+          "price": 38950,
+          "url": "https://elitehubs.com/products/colorful-igame-rtx-4060-ti-ultra-w-duo-oc-v-8gb-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "retailer": "Vedant Computers",
+          "productName": "Gigabyte GeForce RTX 4060 Ti Eagle 8GB GDDR6",
+          "price": 56000,
+          "url": "https://www.vedantcomputers.com/pc-components/graphics-cards/gpu/gigabyte-geforce-rtx-4060-ti-eagle-8gb-gddr6-gv-n406teagle-8gd",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-igame-rtx-4060-ti-ultra-w-duo-oc-v-8gb-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/graphics-cards/gpu/gigabyte-geforce-rtx-4060-ti-eagle-8gb-gddr6-gv-n406teagle-8gd",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4060-ti-16gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4060 Ti 16GB",
+    "model": "RTX 4060 Ti 16GB",
+    "nameLowercase": "nvidia geforce rtx 4060 ti 16gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4060",
+      "ti",
+      "16gb"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 288,
+      "boardPowerWatts": 165,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 65.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4089.65,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 332,
+            "variantSpecific": false,
+            "note": "Published median of public submissions; not controlled test. Device name aggregates variants; shared provisional score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 653.0,
+        "productivityScore": 327.3,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "INNO3D GeForce RTX 4060 Ti Twin X2 16GB",
+          "price": 42995,
+          "url": "https://elitehubs.com/products/inno3d-ge-force-rtx-4060-ti-twin-x2-16gb-nvidia-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/inno3d-ge-force-rtx-4060-ti-twin-x2-16gb-nvidia-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4070-gddr6",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4070 GDDR6",
+    "model": "RTX 4070 GDDR6",
+    "nameLowercase": "nvidia geforce rtx 4070 gddr6",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4070",
+      "gddr6"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 480,
+      "boardPowerWatts": 200,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 79.2,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": false,
+            "device": "RTX 4070 GDDR6X",
+            "note": "Anchor only; 4% reduction from TechSpot 12-game comparison transferred provisionally to this suite."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "gaming-variant-comparison",
+          "testVersion": "2024-09-17",
+          "metric": "relativePerformanceDifference",
+          "value": -4,
+          "unit": "percent",
+          "testConfiguration": {
+            "reference": "RTX 4070 GDDR6X",
+            "resolution": "1080p",
+            "games": 12,
+            "note": "Provisional cross-suite adjustment"
+          },
+          "sourceUrl": "https://www.techspot.com/review/2894-geforce-rtx-4070-gddr6/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 5319.3,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 262,
+            "variantSpecific": false,
+            "note": "Published median of public submissions; not controlled test. Device name aggregates variants; shared provisional score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 760.32,
+        "productivityScore": 425.71,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 82500,
+      "maxPrice": 82500,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Galax RTX 4070 D6 1-Click OC 2X 12GB",
+          "price": 50320,
+          "url": "https://mdcomputers.in/product/galax-1-click-oc-graphics-card-rtx-4070-d6-12gb-47nol7mdabdx?order=ASC&page=272&sort=pd.name",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "retailer": "Vedant Computers",
+          "productName": "Gigabyte GeForce RTX 4070 Windforce 2X OC V2 12GB GDDR6",
+          "price": 82500,
+          "url": "https://www.vedantcomputers.com/pc-components/graphics-cards/gpu/gigabyte-rtx-4070-gv-n4070wf2ocv2-12gd",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "TechSpot",
+        "url": "https://www.techspot.com/review/2894-geforce-rtx-4070-gddr6/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "TechPowerUp",
+        "url": "https://www.techpowerup.com/326517/geforce-rtx-4070-with-slower-gddr6-memory-priced-on-par-with-regular-rtx-4070-cards",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/galax-1-click-oc-graphics-card-rtx-4070-d6-12gb-47nol7mdabdx?order=ASC&page=272&sort=pd.name",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/pc-components/graphics-cards/gpu/gigabyte-rtx-4070-gv-n4070wf2ocv2-12gd",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4070-gddr6x",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4070 GDDR6X",
+    "model": "RTX 4070 GDDR6X",
+    "nameLowercase": "nvidia geforce rtx 4070 gddr6x",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4070",
+      "gddr6x"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 12,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 504,
+      "boardPowerWatts": 200,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 79.2,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 5319.3,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 262,
+            "variantSpecific": false,
+            "note": "Published median of public submissions; not controlled test. Device name aggregates variants; shared provisional score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 792.0,
+        "productivityScore": 425.71,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Gigabyte RTX 4070 Gaming OC 12GB GDDR6X",
+          "price": 59999,
+          "url": "https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n4070gaming-oc-12gd/graphics-card/nvidia/rtx-40-graphics-card/rtx-4070-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/gigabyte-gaming-graphics-card-gv-n4070gaming-oc-12gd/graphics-card/nvidia/rtx-40-graphics-card/rtx-4070-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4070-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4070 Super",
+    "model": "RTX 4070 Super",
+    "nameLowercase": "nvidia geforce rtx 4070 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4070",
+      "super"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 12,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 504,
+      "boardPowerWatts": 220,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 87.1,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 6369.29,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 463,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 871.0,
+        "productivityScore": 509.74,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASUS Dual GeForce RTX 4070 Super White Edition 12GB",
+          "price": 72994,
+          "url": "https://elitehubs.com/products/asus-dual-geforce-rtx-4070-super-white-edition-12gb-gddr6x-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asus-dual-geforce-rtx-4070-super-white-edition-12gb-gddr6x-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4070-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4070 Ti",
+    "model": "RTX 4070 Ti",
+    "nameLowercase": "nvidia geforce rtx 4070 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4070",
+      "ti"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 12,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 504,
+      "boardPowerWatts": 285,
+      "recommendedPsuWatts": 700,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 89.8,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 7116.08,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 156,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 898.0,
+        "productivityScore": 569.51,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ZOTAC Gaming GeForce RTX 4070 Ti Trinity OC White Edition 12GB",
+          "price": 74215,
+          "url": "https://elitehubs.com/products/zotac-rtx-4070-ti-trinity-oc-white-edition-12gb-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/zotac-rtx-4070-ti-trinity-oc-white-edition-12gb-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4070-ti-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4070 Ti Super",
+    "model": "RTX 4070 Ti Super",
+    "nameLowercase": "nvidia geforce rtx 4070 ti super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4070",
+      "ti",
+      "super"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 16,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 672,
+      "boardPowerWatts": 285,
+      "recommendedPsuWatts": 700,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 92.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 7589.0,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 253,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 923.0,
+        "productivityScore": 607.36,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ZOTAC Gaming GeForce RTX 4070 Ti Super Trinity OC White Edition 16GB",
+          "price": 75599,
+          "url": "https://elitehubs.com/products/zotac-geforce-rtx-4070-ti-super-trinity-oc-white-edition-16gb-gddr6x-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/zotac-geforce-rtx-4070-ti-super-trinity-oc-white-edition-16gb-gddr6x-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4080",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4080",
+    "model": "RTX 4080",
+    "nameLowercase": "nvidia geforce rtx 4080",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4080"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 16,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 716.8,
+      "boardPowerWatts": 320,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 95.4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 8414.27,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 219,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 954.0,
+        "productivityScore": 673.41,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GeForce RTX 4080 iGame OC 16GB",
+          "price": 110980,
+          "url": "https://elitehubs.com/products/colorful-g-c4080-geforce-rtx-4080-oc-16gb-nvidia-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/colorful-g-c4080-geforce-rtx-4080-oc-16gb-nvidia-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4080-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4080 Super",
+    "model": "RTX 4080 Super",
+    "nameLowercase": "nvidia geforce rtx 4080 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4080",
+      "super"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 16,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 736,
+      "boardPowerWatts": 320,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 96.2,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 9138.17,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 238,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 962.0,
+        "productivityScore": 731.34,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ZOTAC Gaming GeForce RTX 4080 Super Trinity OC White Edition 16GB",
+          "price": 98999,
+          "url": "https://elitehubs.com/products/zotac-geforce-rtx-4080-super-trinity-oc-white-edition-16gb-gddr6x-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/zotac-geforce-rtx-4080-super-trinity-oc-white-edition-16gb-gddr6x-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-4090",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 4090",
+    "model": "RTX 4090",
+    "nameLowercase": "nvidia geforce rtx 4090",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "4090"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Ada Lovelace",
+      "vramGB": 24,
+      "memoryType": "GDDR6X",
+      "memoryBusBits": 384,
+      "memoryBandwidthGBps": 1008,
+      "boardPowerWatts": 450,
+      "recommendedPsuWatts": 850,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 100,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 12495.07,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 526,
+            "variantSpecific": true,
+            "note": "Published median of public submissions; not controlled test."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 1000,
+        "productivityScore": 1000.0,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:26:32.184905Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "MSI GeForce RTX 4090 Gaming X Trio 24GB",
+          "price": 223895,
+          "url": "https://elitehubs.com/products/msi-rtx-4090-gaming-x-trio-24gb-gaming-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:26:32.184905Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GeForce RTX 40 series / Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_40_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "GPU guide / gear.casa",
+        "url": "https://gear.casa/gpu/guide/chips/nvidia",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/msi-rtx-4090-gaming-x-trio-24gb-gaming-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:26:32.184905Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:26:32.184905Z"
+  }
+]

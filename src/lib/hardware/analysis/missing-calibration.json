@@ -1,0 +1,226 @@
+{
+  "status": "GPU-only reference values available; no eligible build FPS or bottleneck calibration",
+  "inspected": {
+    "gamesCsv": "16,811 rows; one reviewed row per supported title exposed as a 1080p High GPU reference. Test method, CPU, RAM and exact memory variants are undocumented.",
+    "gameCalibrationEntries": 0,
+    "workloadCapacityEntries": 0,
+    "catalogueFps": "13 GPU suite-average FPS observations at 1080p Ultra, with no per-game results or independent CPU ceilings",
+    "gamingIndices": "Relative or model-derived indices without a comparable absolute FPS calibration"
+  },
+  "games": [
+    {
+      "gameId": "valorant",
+      "name": "Valorant",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "cs2",
+      "name": "Counter-Strike 2",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "fortnite",
+      "name": "Fortnite",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "gta-v-enhanced",
+      "name": "GTA V Enhanced",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "cyberpunk-2077",
+      "name": "Cyberpunk 2077",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "rdr2",
+      "name": "Red Dead Redemption 2",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "apex-legends",
+      "name": "Apex Legends",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "warzone",
+      "name": "Call of Duty: Warzone",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "forza-horizon-5",
+      "name": "Forza Horizon 5",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "black-myth-wukong",
+      "name": "Black Myth: Wukong",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "genshin-impact",
+      "name": "Genshin Impact",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    },
+    {
+      "gameId": "wuthering-waves",
+      "name": "Wuthering Waves",
+      "missing": [
+        "build-specific average FPS reference",
+        "validated FPS range",
+        "settings-specific RAM and VRAM requirements",
+        "verified FPS cap where applicable"
+      ]
+    }
+  ],
+  "settings": {
+    "resolutions": [
+      "1080p",
+      "1440p",
+      "2160p"
+    ],
+    "presets": [
+      "low",
+      "medium",
+      "high",
+      "ultra"
+    ],
+    "gpuCategories": [
+      "gpu",
+      "vgpu"
+    ]
+  },
+  "fields": {
+    "allGameReferences": [
+      "approved",
+      "gameId",
+      "gameVersion",
+      "resolution",
+      "preset",
+      "graphicsAPI",
+      "testScene",
+      "rayTracing",
+      "upscaling",
+      "frameGeneration",
+      "sourceUrl"
+    ],
+    "exactHardware": [
+      "cpuId",
+      "gpuId",
+      "gpuCategory",
+      "ramId",
+      "measuredFPS or estimatedFPS with kind=published-estimate"
+    ],
+    "requirementsAndLimits": [
+      "minRamGB",
+      "minVramGB for dedicated graphics",
+      "integratedGraphicsSupported with the exact tested memory configuration when applicable",
+      "fpsCap when verified"
+    ],
+    "measuredOrPublishedRange": [
+      "fpsRange.min",
+      "fpsRange.max",
+      "fpsRange.basis"
+    ],
+    "ceilingModel": [
+      "kind=validated-ceiling-model",
+      "gpuCategory",
+      "cpuId and gpuId for integrated graphics",
+      "ramId",
+      "minRamGB",
+      "cpuScoreVersion",
+      "gpuScoreVersion",
+      "referenceCpuScore",
+      "referenceGpuScore",
+      "cpuCeilingFPS",
+      "gpuCeilingFPS",
+      "cpuEvidenceId",
+      "gpuEvidenceId",
+      "cpuEvidenceUrl",
+      "gpuEvidenceUrl",
+      "cpuExponent",
+      "gpuExponent",
+      "minCpuScore",
+      "maxCpuScore",
+      "minGpuScore",
+      "maxGpuScore",
+      "validationErrorFraction",
+      "validationSourceUrl"
+    ],
+    "independentWorkloadCpuAndGpu": [
+      "id",
+      "approved",
+      "workload",
+      "workloadVersion",
+      "resolution",
+      "protocol",
+      "unit=fps",
+      "capacity",
+      "sourceUrl",
+      "evidenceId",
+      "confidence",
+      "ramId for integrated graphics"
+    ],
+    "evidenceNotes": [
+      "Provide independently observed CPU-limited and GPU-limited throughput under the same workload protocol and settings.",
+      "Identify test hardware and exact variants, memory channels, speed and capacity, and distinguish measured results from modelled estimates.",
+      "Supply repeat-run or validated model bounds for a range. Frame-time percentiles such as 1% lows are separate metrics."
+    ]
+  }
+}

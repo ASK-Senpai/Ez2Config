@@ -1,0 +1,1326 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7600",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7600",
+    "model": "RX 7600",
+    "nameLowercase": "amd radeon rx 7600",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7600"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 288,
+      "boardPowerWatts": 165,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 53.2,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1156.59,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 75,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 532.0,
+        "productivityScore": 104.55,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 40500,
+      "maxPrice": 40500,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "ASUS Dual RX 7600 EVO OC 8GB GDDR6",
+          "price": 40500,
+          "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rx7600-o8g-evo",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/asus-dual-graphics-card-rx7600-o8g-evo",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7600-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7600 XT",
+    "model": "RX 7600 XT",
+    "nameLowercase": "amd radeon rx 7600 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7600",
+      "xt"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 288,
+      "boardPowerWatts": 190,
+      "recommendedPsuWatts": 600,
+      "pcieGeneration": 4,
+      "pcieLanes": 8,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 59.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1249.61,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 31,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 597.0,
+        "productivityScore": 112.96,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "Sapphire Pulse RX 7600 XT 16GB",
+          "price": 29500,
+          "url": "https://elitehubs.com/products/sapphire-pulse-rx-7600-xt-16gb-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/sapphire-pulse-rx-7600-xt-16gb-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600-xt.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Sapphire",
+        "url": "https://nation.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-xt-16g-gddr6",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7700-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7700 XT",
+    "model": "RX 7700 XT",
+    "nameLowercase": "amd radeon rx 7700 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7700",
+      "xt"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 432,
+      "boardPowerWatts": 245,
+      "recommendedPsuWatts": 700,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 75.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2083.57,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 24,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 753.0,
+        "productivityScore": 188.35,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock RX 7700 XT Phantom Gaming OC 12GB",
+          "price": 36631,
+          "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-7700-xt-phantom-gaming-oc-12gb-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700-xt.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-7700-xt-phantom-gaming-oc-12gb-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7700-xt.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-7700-xt-phantom-gaming-oc-12gb-graphic-card",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7800-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7800 XT",
+    "model": "RX 7800 XT",
+    "nameLowercase": "amd radeon rx 7800 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7800",
+      "xt"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 624,
+      "boardPowerWatts": 263,
+      "recommendedPsuWatts": 700,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 83.9,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2457.51,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 98,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 839.0,
+        "productivityScore": 222.16,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock RX 7800 XT Phantom Gaming OC 16GB",
+          "price": 46745,
+          "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-7800-xt-phantom-gaming-oc-16gb-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-7800-xt-phantom-gaming-oc-16gb-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-amd-radeon-rx-7800-xt-phantom-gaming-oc-16gb-graphic-card",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7900-gre",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7900 GRE",
+    "model": "RX 7900 GRE",
+    "nameLowercase": "amd radeon rx 7900 gre",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7900",
+      "gre"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 576,
+      "boardPowerWatts": 260,
+      "recommendedPsuWatts": 700,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 88.1,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2897.93,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 44,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 881.0,
+        "productivityScore": 261.97,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock RX 7900 GRE Challenger OC 16GB",
+          "price": 53349,
+          "url": "https://elitehubs.com/products/asrock-rx-7900-gre-challenger-oc-16gb-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900-gre.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-rx-7900-gre-challenger-oc-16gb-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Sapphire (partner board recommendation; ASRock listing recommends 750W)",
+        "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7900-gre-16g-gddr6",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "ASRock",
+        "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207900%20GRE%20Challenger%2016GB%20OC/index.anz.asp",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7900-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7900 XT",
+    "model": "RX 7900 XT",
+    "nameLowercase": "amd radeon rx 7900 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7900",
+      "xt"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 20,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 320,
+      "memoryBandwidthGBps": 800,
+      "boardPowerWatts": 315,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 93.4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 3606.88,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 120,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 934.0,
+        "productivityScore": 326.06,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 94381,
+      "maxPrice": 94381,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "Sapphire RX 7900 XT 20GB GDDR6",
+          "price": 94381,
+          "url": "https://mdcomputers.in/product/sapphire-graphics-card-rx-7900-xt-21323-01-20g",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7900-xt.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/product/sapphire-graphics-card-rx-7900-xt-21323-01-20g",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7900-xt.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-7900-xtx",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 7900 XTX",
+    "model": "RX 7900 XTX",
+    "nameLowercase": "amd radeon rx 7900 xtx",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "7900",
+      "xtx"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "vramGB": 24,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 384,
+      "memoryBandwidthGBps": 960,
+      "boardPowerWatts": 355,
+      "recommendedPsuWatts": 800,
+      "pcieGeneration": 4,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 96.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "variantSpecific": true,
+            "rayTracing": false,
+            "note": "Legacy raster suite. Cross-suite calibration and redistribution approval pending."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 4328.73,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 223,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Blender Open Data community medians via LessWork Lab; reference uses OPTIX. Rendering only, not general productivity. Earlier batches used an incorrect 12495.07 reference (RTX 5090 D v2); recalibration required before comparisons."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 967.0,
+        "productivityScore": 391.31,
+        "scoreVersion": "tom-raster-2022-2024-1080p-blender-4.5.0-all-os-4090-11062.11-research",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ASRock RX 7900 XTX Taichi OC 24GB",
+          "price": 92604,
+          "url": "https://elitehubs.com/products/asrock-taichi-radeon-rx-7900-xtx-oc-24gb-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+        "fields": [
+          "name",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.boardPowerWatts",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-taichi-radeon-rx-7900-xtx-oc-24gb-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html",
+        "fields": [
+          "specifications.recommendedPsuWatts"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/asrock-taichi-radeon-rx-7900-xtx-oc-24gb-graphic-card",
+        "fields": [
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-3.html",
+        "fields": [
+          "launchYear"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

@@ -87,7 +87,7 @@ export default function RecentBuilds({
 
                 <div className="min-w-0">
                   <h3 className="text-sm font-medium truncate">
-                    {build.name}
+                    {build.href ? <Link href={build.href} className="hover:text-accent">{build.name}</Link> : build.name}
                   </h3>
 
                   {build.updatedAt && (
@@ -106,11 +106,14 @@ export default function RecentBuilds({
 
               </div>
 
+              <div className="flex items-center gap-4">
               <p className="font-mono text-sm shrink-0">
                 {build.totalPrice !== null
                   ? priceFormatter.format(build.totalPrice)
                   : "—"}
               </p>
+              {build.href && <Link href={build.href.replace("/builds/", "/builder?buildId=")} className="text-xs text-accent">Continue editing</Link>}
+              </div>
             </div>
           ))}
 

@@ -1,0 +1,1929 @@
+{
+  "seedReady": false,
+  "activeMotherboardIds": [
+    "asus-prime-b550m-k",
+    "asus-prime-b760m-a-wifi",
+    "asus-prime-b860m-k-csm",
+    "asus-tuf-gaming-b850-plus-wifi",
+    "gigabyte-b550m-ds3h-r2",
+    "gigabyte-b650m-d3hp",
+    "msi-b550m-a-pro",
+    "msi-b550m-pro-vdh-wifi",
+    "msi-b650m-gaming-plus-wifi",
+    "msi-b860m-gaming-plus-wifi6e",
+    "msi-mag-b860-tomahawk-wifi",
+    "msi-mag-z790-tomahawk-wifi",
+    "msi-pro-b650m-a-wifi",
+    "msi-pro-b760m-e-ddr4",
+    "msi-pro-b860-p-wifi",
+    "msi-pro-h610m-e-ddr4"
+  ],
+  "boardSelectionStatus": {
+    "asus-prime-b550m-k": {
+      "readyForSelection": true,
+      "compatibilityStatus": "partially-verified",
+      "verifiedCpuCount": 9
+    },
+    "asus-prime-b760m-a-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "partially-verified",
+      "verifiedCpuCount": 39
+    },
+    "asus-prime-b860m-k-csm": {
+      "readyForSelection": true,
+      "compatibilityStatus": "partially-verified",
+      "verifiedCpuCount": 9
+    },
+    "asus-tuf-gaming-b850-plus-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "partially-verified",
+      "verifiedCpuCount": 19
+    },
+    "gigabyte-b550m-ds3h-r2": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "gigabyte-b650m-d3hp": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-b550m-a-pro": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-b550m-pro-vdh-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-b650m-gaming-plus-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-b860m-gaming-plus-wifi6e": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-mag-b860-tomahawk-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-mag-z790-tomahawk-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-pro-b650m-a-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-pro-b760m-e-ddr4": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-pro-b860-p-wifi": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    },
+    "msi-pro-h610m-e-ddr4": {
+      "readyForSelection": true,
+      "compatibilityStatus": "unverified",
+      "verifiedCpuCount": 0
+    }
+  },
+  "coverage": [
+    {
+      "cpuId": "amd-ryzen-5500",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5500",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "2603",
+          "manufacturerBiosRequirement": "2603",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 5500"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5600",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5600",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "2603",
+          "manufacturerBiosRequirement": "2603",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 5600"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5600g",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5600g",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "2403",
+          "manufacturerBiosRequirement": "2403",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 5600G"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5600gt",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5600gt",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "3402",
+          "manufacturerBiosRequirement": "3402",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 5600GT"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5600x",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5600x",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "1202",
+          "manufacturerBiosRequirement": "1202",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 5600X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5700g",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5700g",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "2403",
+          "manufacturerBiosRequirement": "2403",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 5700G"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5700x",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5700x",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "2603",
+          "manufacturerBiosRequirement": "2603",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 5700X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5800x3d",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5800x3d",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "2603",
+          "manufacturerBiosRequirement": "2603",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 5800X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-5900x",
+      "socket": "AM4",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-5900x",
+          "motherboardId": "asus-prime-b550m-k",
+          "minimumBios": "1202",
+          "manufacturerBiosRequirement": "1202",
+          "sourceUrl": "https://www.asus.com/supportonly/prime%20b550m-k/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "ALL",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 5900X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b550m-k",
+        "gigabyte-b550m-ds3h-r2",
+        "msi-b550m-a-pro",
+        "msi-b550m-pro-vdh-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7500f",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7500f",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 7500F"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7600",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7600",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 7600"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7600x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7600x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 7600X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7700",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7700",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 7700"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7700x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7700x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 7700X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7800x3d",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7800x3d",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 7800X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7900x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7900x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 7900X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-7950x3d",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-7950x3d",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 7950X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-8500g",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-8500g",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 8500G"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-8600g",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-8600g",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 8600G"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-8700g",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-8700g",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 8700G"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9600x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9600x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 9600X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9700x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9700x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 9700X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9800x3d",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9800x3d",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 9800X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9850x3d",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9850x3d",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": "1066",
+          "manufacturerBiosRequirement": "1066",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 9850X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9900x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9900x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 9900X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9900x3d",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9900x3d",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 9900X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9950x",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9950x",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 9950X"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "amd-ryzen-9950x3d",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-9950x3d",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 9 9950X3D"
+        }
+      ],
+      "socketCandidates": [
+        "asus-tuf-gaming-b850-plus-wifi",
+        "gigabyte-b650m-d3hp",
+        "msi-b650m-gaming-plus-wifi",
+        "msi-pro-b650m-a-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i3-12100",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i3-12100",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i3-12100",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i3-12100f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i3-12100f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i3-12100F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i3-13100",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i3-13100",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i3-13100",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i3-13100f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i3-13100f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i3-13100F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i3-14100",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i3-14100",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i3-14100",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i3-14100f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i3-14100f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i3-14100F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-12400",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-12400",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-12400",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-12400f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-12400f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-12400F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-12500",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-12500",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-12500",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-12600k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-12600k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-12600K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-12600kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-12600kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-12600KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-13400",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-13400",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-13400",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-13400f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-13400f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-13400F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-13500",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-13500",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-13500",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-13600k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-13600k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-13600K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-13600kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-13600kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-13600KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-14400",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-14400",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-14400",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-14400f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-14400f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-14400F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-14500",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-14500",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-14500",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-14600k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-14600k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-14600K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i5-14600kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i5-14600kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i5-14600KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-12700",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-12700",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-12700",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-12700f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-12700f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-12700F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-12700k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-12700k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-12700K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-12700kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-12700kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-12700KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-13700",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-13700",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-13700",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-13700f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-13700f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-13700F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-13700k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-13700k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-13700K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-13700kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-13700kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-13700KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-14700",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-14700",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-14700",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-14700f",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-14700f",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-14700F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-14700k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-14700k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-14700K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i7-14700kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i7-14700kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i7-14700KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i9-12900k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i9-12900k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i9-12900K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i9-12900kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i9-12900kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i9-12900KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i9-13900k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i9-13900k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i9-13900K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i9-13900kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i9-13900kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i9-13900KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i9-14900k",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i9-14900k",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i9-14900K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-i9-14900kf",
+      "socket": "LGA1700",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-i9-14900kf",
+          "motherboardId": "asus-prime-b760m-a-wifi",
+          "sourceUrl": "https://www.asus.com/za/motherboards-components/motherboards/prime/prime-b760m-a-wifi/helpdesk_qvl_cpu?model2Name=PRIME-B760M-A-WIFI",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "i9-14900KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b760m-a-wifi",
+        "msi-mag-z790-tomahawk-wifi",
+        "msi-pro-b760m-e-ddr4",
+        "msi-pro-h610m-e-ddr4"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-5-225",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-5-225",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "5 225",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-5-225f",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-5-225f",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "5 225F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-5-235",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-5-235",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "5 235",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-5-245k",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-5-245k",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "5 245K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-5-245kf",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-5-245kf",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "5 245KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-7-265f",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-7-265f",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "7 265F",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-7-265k",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-7-265k",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "7 265K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-7-265kf",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-7-265kf",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "7 265KF",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    },
+    {
+      "cpuId": "intel-core-ultra-9-285k",
+      "socket": "LGA1851",
+      "verifiedLinks": [
+        {
+          "cpuId": "intel-core-ultra-9-285k",
+          "motherboardId": "asus-prime-b860m-k-csm",
+          "sourceUrl": "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-k-csm/helpdesk_qvl_cpu?model2Name=PRIME-B860M-K-CSM",
+          "verifiedAt": "2026-12-11T00:00:00Z",
+          "listedCpu": "9 285K",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": null,
+          "boardRevision": null,
+          "cpuStepping": null
+        }
+      ],
+      "socketCandidates": [
+        "asus-prime-b860m-k-csm",
+        "msi-b860m-gaming-plus-wifi6e",
+        "msi-mag-b860-tomahawk-wifi",
+        "msi-pro-b860-p-wifi"
+      ],
+      "status": "verified"
+    }
+  ]
+}

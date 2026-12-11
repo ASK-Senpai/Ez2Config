@@ -1,0 +1,826 @@
+{
+  "seedReady": false,
+  "schemaVersion": 2,
+  "researchDate": "2026-12-11",
+  "benchmarkSources": {
+    "blender-open-data": {
+      "publisher": "Blender Foundation / Blender Open Data contributors",
+      "url": "https://opendata.blender.org/snapshots/opendata-latest.zip",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "methodologyUrl": "https://opendata.blender.org/about/",
+      "licenseEvidenceUrl": "https://opendata.blender.org/download/",
+      "methodology": "Opt-in Blender Cycles community submissions. The launcher records scene samples per minute and run metadata.",
+      "snapshotMember": "opendata-2026-12-10-000001+0000.jsonl",
+      "sha256": "c6ff025790e66a26b70675961cb77186c40b808358c303f7d0191156f5bfa160",
+      "status": "verified input",
+      "verifiedAt": "2026-12-10T20:09:26.777Z"
+    },
+    "fpshq-cpu-gaming": {
+      "publisher": "FPSHQ",
+      "url": "https://fpshq.com/en/data/cpu-rating/",
+      "retrievalVia": "https://www.gameintellab.com/cpus",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidenceUrl": "https://www.gameintellab.com/data-sources",
+      "snapshotVersion": "2026-10",
+      "snapshotDate": "2026-10",
+      "observedOn": "2026-12-11",
+      "methodology": "Published CPU gaming index, scaled to CPU-bound review results; not independent measured FPS. EZConfig divides published index by 10.",
+      "attribution": "Source: FPSHQ — FPSHQ CPU ranking, CC BY 4.0; retrieved via GameIntelLab; rescaled by EZConfig.",
+      "status": "Sourced research index; October 2026 snapshot reported by GameIntelLab; exact day not independently verified. Version identifier retained for compatibility with Batch 1."
+    },
+    "blender-aggregate-1aus3": {
+      "publisher": "1aus3",
+      "licenseOfUnderlyingData": "CC0-1.0",
+      "methodology": "Published Blender 4.5.0 CPU median across submissions, three scenes; source reports derived from Blender Open Data.",
+      "status": "provisional; raw runs not recovered"
+    }
+  },
+  "batch": "amd-ryzen-8000",
+  "records": [
+    {
+      "schemaVersion": 2,
+      "id": "amd-ryzen-8500g",
+      "category": "cpu",
+      "brand": "AMD",
+      "name": "AMD Ryzen 5 8500G",
+      "model": "8500G",
+      "nameLowercase": "amd ryzen 5 8500g",
+      "searchTokens": [
+        "amd",
+        "ryzen",
+        "5",
+        "8500g"
+      ],
+      "launchYear": 2024,
+      "marketStatus": "unknown",
+      "specifications": {
+        "architecture": "Zen 4 + Zen 4c",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "performanceCores": null,
+        "efficiencyCores": null,
+        "baseClockGHz": 3.5,
+        "boostClockGHz": 5,
+        "l3CacheMB": 16,
+        "basePowerWatts": 65,
+        "maxPowerWatts": 88,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMTs": 5200,
+        "maxMemoryGB": 256,
+        "memoryChannels": 2,
+        "pcieGeneration": 4,
+        "integratedGraphicsId": null,
+        "hasIntegratedGraphics": true
+      },
+      "benchmarks": {
+        "measurements": [
+          {
+            "testId": "blender-cycles-three-scene-median",
+            "testVersion": "4.5.0",
+            "metric": "samples_per_minute",
+            "value": 153.35,
+            "unit": "samples/min",
+            "testConfiguration": {
+              "kind": "published-aggregate",
+              "backend": "CPU",
+              "sourceId": "blender-aggregate-1aus3",
+              "aggregation": "median of submissions",
+              "rawSubmissionsAvailable": false
+            },
+            "sourceUrl": "https://1aus3.de/pc-komponenten/prozessoren/amd-ryzen-5-8500g-review/",
+            "collectedAt": "2026-12-11"
+          }
+        ],
+        "normalized": {
+          "gamingScore": 510,
+          "productivityScore": 586.19,
+          "scoreVersion": "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d",
+          "calculatedAt": "2026-12-11"
+        },
+        "gamingIndex": {
+          "value": 5100,
+          "unit": "FPSHQ index points",
+          "normalizedValue": 510,
+          "scoreVersion": "fpshq-cpu-gaming-2026.10.10-div10-v1",
+          "sourceId": "fpshq-cpu-gaming",
+          "sourceUrl": "https://fpshq.com/en/data/cpu-rating/",
+          "retrievedFrom": "https://www.gameintellab.com/cpus?page=3",
+          "observedOn": "2026-12-11",
+          "kind": "published-derived-index",
+          "approvedForProduction": false,
+          "confidence": "source-reported; independent validation pending"
+        }
+      },
+      "pricing": {
+        "currency": "INR",
+        "minPrice": null,
+        "maxPrice": null,
+        "availability": "unknown",
+        "lastCheckedAt": null,
+        "offers": []
+      },
+      "sources": [
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/specifications/processors.html",
+          "fields": [
+            "name",
+            "model",
+            "brand",
+            "specifications.socket",
+            "specifications.cores",
+            "specifications.threads",
+            "specifications.baseClockGHz",
+            "specifications.boostClockGHz",
+            "specifications.l3CacheMB",
+            "specifications.basePowerWatts",
+            "specifications.memoryChannels",
+            "specifications.memoryTypes",
+            "specifications.pcieGeneration",
+            "launchYear",
+            "specifications.hasIntegratedGraphics"
+          ],
+          "verifiedAt": null
+        },
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8500g.html",
+          "fields": [
+            "specifications.architecture"
+          ],
+          "verifiedAt": "2026-12-10T15:37:16.000Z"
+        },
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8500g.html",
+          "fields": [
+            "specifications.maxMemoryMTs",
+            "specifications.maxMemoryGB"
+          ],
+          "verifiedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-7-8700g-cpu-review",
+          "fields": [
+            "specifications.maxPowerWatts"
+          ],
+          "verifiedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "schemaVersion": 2,
+      "id": "amd-ryzen-8600g",
+      "category": "cpu",
+      "brand": "AMD",
+      "name": "AMD Ryzen 5 8600G",
+      "model": "8600G",
+      "nameLowercase": "amd ryzen 5 8600g",
+      "searchTokens": [
+        "amd",
+        "ryzen",
+        "5",
+        "8600g"
+      ],
+      "launchYear": 2024,
+      "marketStatus": "unknown",
+      "specifications": {
+        "architecture": "Zen 4",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "performanceCores": null,
+        "efficiencyCores": null,
+        "baseClockGHz": 4.3,
+        "boostClockGHz": 5,
+        "l3CacheMB": 16,
+        "basePowerWatts": 65,
+        "maxPowerWatts": 88,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMTs": 5200,
+        "maxMemoryGB": 256,
+        "memoryChannels": 2,
+        "pcieGeneration": 4,
+        "integratedGraphicsId": null,
+        "hasIntegratedGraphics": true
+      },
+      "benchmarks": {
+        "measurements": [
+          {
+            "testId": "blender-cycles-three-scene-median",
+            "testVersion": "4.5.0",
+            "metric": "samples_per_minute",
+            "value": 184.47,
+            "unit": "samples/min",
+            "testConfiguration": {
+              "kind": "published-aggregate",
+              "backend": "CPU",
+              "sourceId": "blender-aggregate-1aus3",
+              "aggregation": "median of submissions",
+              "rawSubmissionsAvailable": false
+            },
+            "sourceUrl": "https://1aus3.de/pc-komponenten/prozessoren/amd-ryzen-5-8600g-review/",
+            "collectedAt": "2026-12-11"
+          }
+        ],
+        "normalized": {
+          "gamingScore": 550,
+          "productivityScore": 705.15,
+          "scoreVersion": "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d",
+          "calculatedAt": "2026-12-11"
+        },
+        "gamingIndex": {
+          "value": 5500,
+          "unit": "FPSHQ index points",
+          "normalizedValue": 550,
+          "scoreVersion": "fpshq-cpu-gaming-2026.10.10-div10-v1",
+          "sourceId": "fpshq-cpu-gaming",
+          "sourceUrl": "https://fpshq.com/en/data/cpu-rating/",
+          "retrievedFrom": "https://www.gameintellab.com/cpus?page=3",
+          "observedOn": "2026-12-11",
+          "kind": "published-derived-index",
+          "approvedForProduction": false,
+          "confidence": "source-reported; independent validation pending"
+        }
+      },
+      "pricing": {
+        "currency": "INR",
+        "minPrice": null,
+        "maxPrice": null,
+        "availability": "unknown",
+        "lastCheckedAt": null,
+        "offers": []
+      },
+      "sources": [
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/specifications/processors.html",
+          "fields": [
+            "name",
+            "model",
+            "brand",
+            "specifications.socket",
+            "specifications.cores",
+            "specifications.threads",
+            "specifications.baseClockGHz",
+            "specifications.boostClockGHz",
+            "specifications.l3CacheMB",
+            "specifications.basePowerWatts",
+            "specifications.memoryChannels",
+            "specifications.memoryTypes",
+            "specifications.pcieGeneration",
+            "launchYear",
+            "specifications.hasIntegratedGraphics"
+          ],
+          "verifiedAt": null
+        },
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8600g.html",
+          "fields": [
+            "specifications.architecture"
+          ],
+          "verifiedAt": "2026-12-10T15:37:16.000Z"
+        },
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8600g.html",
+          "fields": [
+            "specifications.maxMemoryMTs",
+            "specifications.maxMemoryGB"
+          ],
+          "verifiedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-7-8700g-cpu-review",
+          "fields": [
+            "specifications.maxPowerWatts"
+          ],
+          "verifiedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "schemaVersion": 2,
+      "id": "amd-ryzen-8700g",
+      "category": "cpu",
+      "brand": "AMD",
+      "name": "AMD Ryzen 7 8700G",
+      "model": "8700G",
+      "nameLowercase": "amd ryzen 7 8700g",
+      "searchTokens": [
+        "amd",
+        "ryzen",
+        "7",
+        "8700g"
+      ],
+      "launchYear": 2024,
+      "marketStatus": "unknown",
+      "specifications": {
+        "architecture": "Zen 4",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "performanceCores": null,
+        "efficiencyCores": null,
+        "baseClockGHz": 4.2,
+        "boostClockGHz": 5.1,
+        "l3CacheMB": 16,
+        "basePowerWatts": 65,
+        "maxPowerWatts": 88,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMTs": 5200,
+        "maxMemoryGB": 256,
+        "memoryChannels": 2,
+        "pcieGeneration": 4,
+        "integratedGraphicsId": null,
+        "hasIntegratedGraphics": true
+      },
+      "benchmarks": {
+        "measurements": [
+          {
+            "testId": "blender-cycles-three-scene-median",
+            "testVersion": "4.5.0",
+            "metric": "samples_per_minute",
+            "value": 250.18,
+            "unit": "samples/min",
+            "testConfiguration": {
+              "kind": "published-aggregate",
+              "backend": "CPU",
+              "sourceId": "blender-aggregate-1aus3",
+              "aggregation": "median of submissions",
+              "rawSubmissionsAvailable": false
+            },
+            "sourceUrl": "https://1aus3.de/pc-komponenten/prozessoren/amd-ryzen-7-8700g-review/",
+            "collectedAt": "2026-12-11"
+          }
+        ],
+        "normalized": {
+          "gamingScore": 575,
+          "productivityScore": 956.33,
+          "scoreVersion": "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d",
+          "calculatedAt": "2026-12-11"
+        },
+        "gamingIndex": {
+          "value": 5750,
+          "unit": "FPSHQ index points",
+          "normalizedValue": 575,
+          "scoreVersion": "fpshq-cpu-gaming-2026.10.10-div10-v1",
+          "sourceId": "fpshq-cpu-gaming",
+          "sourceUrl": "https://fpshq.com/en/data/cpu-rating/",
+          "retrievedFrom": "https://www.gameintellab.com/cpus?page=3",
+          "observedOn": "2026-12-11",
+          "kind": "published-derived-index",
+          "approvedForProduction": false,
+          "confidence": "source-reported; independent validation pending"
+        }
+      },
+      "pricing": {
+        "currency": "INR",
+        "minPrice": null,
+        "maxPrice": null,
+        "availability": "unknown",
+        "lastCheckedAt": null,
+        "offers": []
+      },
+      "sources": [
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/specifications/processors.html",
+          "fields": [
+            "name",
+            "model",
+            "brand",
+            "specifications.socket",
+            "specifications.cores",
+            "specifications.threads",
+            "specifications.baseClockGHz",
+            "specifications.boostClockGHz",
+            "specifications.l3CacheMB",
+            "specifications.basePowerWatts",
+            "specifications.memoryChannels",
+            "specifications.memoryTypes",
+            "specifications.pcieGeneration",
+            "launchYear",
+            "specifications.hasIntegratedGraphics"
+          ],
+          "verifiedAt": null
+        },
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700g.html",
+          "fields": [
+            "specifications.architecture"
+          ],
+          "verifiedAt": "2026-12-10T15:37:16.000Z"
+        },
+        {
+          "publisher": "AMD",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700g.html",
+          "fields": [
+            "specifications.maxMemoryMTs",
+            "specifications.maxMemoryGB"
+          ],
+          "verifiedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-7-8700g-cpu-review",
+          "fields": [
+            "specifications.maxPowerWatts"
+          ],
+          "verifiedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11"
+    }
+  ],
+  "observations": [
+    {
+      "hardwareId": "amd-ryzen-8500g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "mdcomputers",
+        "productName": "AMD Ryzen 5 8500G Processor with Radeon Graphics",
+        "price": 15100.0,
+        "url": "https://mdcomputers.in/product/amd-ryzen-5-8500g-100-100000931box-desktop-processor",
+        "availability": "in_stock",
+        "checkedAt": "2026-12-10T21:02:18.430551+00:00"
+      }
+    },
+    {
+      "hardwareId": "amd-ryzen-8600g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "mdcomputers",
+        "productName": "AMD Ryzen 5 8600G Processor with Radeon Graphics",
+        "price": 19799.0,
+        "url": "https://mdcomputers.in/product/amd-ryzen-5-8600g-100-100001237box-desktop-processor",
+        "availability": "in_stock",
+        "checkedAt": "2026-12-10T21:02:21.636517+00:00"
+      }
+    },
+    {
+      "hardwareId": "amd-ryzen-8700g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "mdcomputers",
+        "productName": "AMD Ryzen 7 8700G Processor with Radeon Graphics",
+        "price": 29480.0,
+        "url": "https://mdcomputers.in/product/amd-ryzen-7-8700g-100-100001236box-desktop-processor",
+        "availability": "in_stock",
+        "checkedAt": "2026-12-10T21:02:21.660873+00:00"
+      }
+    },
+    {
+      "hardwareId": "amd-ryzen-8500g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "vedant",
+        "productName": "AMD Ryzen 5 8500G Processor with Radeon 740M Graphics (6 Cores, 12 Threads, Max. Boost Clock Up To 5.0GHz, AM5 Socket and 22MB Cache)",
+        "price": 14989.0,
+        "url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-8500g-processor-100-100000931box",
+        "availability": "in_stock",
+        "checkedAt": "2026-12-10T20:49:37.554457+00:00"
+      }
+    },
+    {
+      "hardwareId": "amd-ryzen-8600g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "vedant",
+        "productName": "AMD Ryzen 5 8600G Processor with Radeon 760M Graphics (6 Cores, 12 Threads, Max. Boost Clock Up To 5.0GHz, AM5 Socket and 22MB Cache)",
+        "price": 20200.0,
+        "url": "https://www.vedantcomputers.com/pc-components/processor/amd-ryzen-5-8600g-processor-100-100001237box",
+        "availability": "in_stock",
+        "checkedAt": "2026-12-10T20:49:40.516221+00:00"
+      }
+    }
+  ],
+  "priceReview": [
+    {
+      "hardwareId": "amd-ryzen-8500g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "mdcomputers",
+        "productName": "AMD Ryzen 5 8500G",
+        "price": 15100,
+        "url": "https://mdcomputers.in/product/amd-ryzen-5-8500g-100-100000931box-desktop-processor",
+        "availability": "in_stock",
+        "checkedAt": null
+      },
+      "observedOn": "2026-12-11",
+      "sourceType": "direct-retailer",
+      "reuseStatus": "unverified",
+      "note": "Retailer reports in stock and tax inclusive; checkout not verified."
+    },
+    {
+      "hardwareId": "amd-ryzen-8600g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "mdcomputers",
+        "productName": "AMD Ryzen 5 8600G",
+        "price": 19799,
+        "url": "https://mdcomputers.in/product/amd-ryzen-5-8600g-100-100001237box-desktop-processor",
+        "availability": "in_stock",
+        "checkedAt": null
+      },
+      "observedOn": "2026-12-11",
+      "sourceType": "direct-retailer",
+      "reuseStatus": "unverified",
+      "note": "Retailer reports in stock and tax inclusive; checkout not verified."
+    },
+    {
+      "hardwareId": "amd-ryzen-8700g",
+      "category": "cpu",
+      "approved": false,
+      "offer": {
+        "retailer": "mdcomputers",
+        "productName": "AMD Ryzen 7 8700G",
+        "price": 29480,
+        "url": "https://mdcomputers.in/product/amd-ryzen-7-8700g-100-100001236box-desktop-processor",
+        "availability": "in_stock",
+        "checkedAt": null
+      },
+      "observedOn": "2026-12-11",
+      "sourceType": "direct-retailer",
+      "reuseStatus": "unverified",
+      "note": "Retailer reports in stock and tax inclusive; checkout not verified."
+    }
+  ],
+  "gamingReview": [],
+  "motherboardSupport": [
+    {
+      "cpuId": "amd-ryzen-8500g",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-8500g",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 8500G"
+        },
+        {
+          "cpuId": "amd-ryzen-8500g",
+          "motherboardId": "gigabyte-b650m-ds3h-rev-1-0-1-1-1-2",
+          "minimumBios": "F20",
+          "manufacturerBiosRequirement": "F20",
+          "sourceUrl": "https://www.aorus.com/motherboards/b650m-ds3h-rev-10-11-12/support/cpu-support",
+          "verifiedAt": "2026-12-10T19:53:20.050Z",
+          "boardRevision": "1.0/1.1/1.2",
+          "cpuStepping": null,
+          "listedCpu": "8500G"
+        }
+      ],
+      "socketCandidates": [
+        "msi-pro-b650m-a-wifi",
+        "gigabyte-b650m-ds3h-rev-1-0-1-1-1-2",
+        "asus-tuf-gaming-b850-plus-wifi",
+        "msi-mag-x870-tomahawk-wifi"
+      ],
+      "status": "verified-model-all-listed-bios"
+    },
+    {
+      "cpuId": "amd-ryzen-8600g",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-8600g",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 5 8600G"
+        },
+        {
+          "cpuId": "amd-ryzen-8600g",
+          "motherboardId": "gigabyte-b650m-ds3h-rev-1-0-1-1-1-2",
+          "minimumBios": "F20",
+          "manufacturerBiosRequirement": "F20",
+          "sourceUrl": "https://www.aorus.com/motherboards/b650m-ds3h-rev-10-11-12/support/cpu-support",
+          "verifiedAt": "2026-12-10T19:53:20.050Z",
+          "boardRevision": "1.0/1.1/1.2",
+          "cpuStepping": null,
+          "listedCpu": "8600G"
+        }
+      ],
+      "socketCandidates": [
+        "msi-pro-b650m-a-wifi",
+        "gigabyte-b650m-ds3h-rev-1-0-1-1-1-2",
+        "asus-tuf-gaming-b850-plus-wifi",
+        "msi-mag-x870-tomahawk-wifi"
+      ],
+      "status": "verified-model-all-listed-bios"
+    },
+    {
+      "cpuId": "amd-ryzen-8700g",
+      "socket": "AM5",
+      "verifiedLinks": [
+        {
+          "cpuId": "amd-ryzen-8700g",
+          "motherboardId": "asus-tuf-gaming-b850-plus-wifi",
+          "minimumBios": null,
+          "manufacturerBiosRequirement": "all",
+          "sourceUrl": "https://www.asus.com/supportonly/tuf%20gaming%20b850-plus%20wifi/helpdesk_cpu/",
+          "verifiedAt": "2026-12-10T19:26:00.936Z",
+          "boardRevision": "all",
+          "cpuStepping": null,
+          "listedCpu": "Ryzen 7 8700G"
+        },
+        {
+          "cpuId": "amd-ryzen-8700g",
+          "motherboardId": "gigabyte-b650m-ds3h-rev-1-0-1-1-1-2",
+          "minimumBios": "F20",
+          "manufacturerBiosRequirement": "F20",
+          "sourceUrl": "https://www.aorus.com/motherboards/b650m-ds3h-rev-10-11-12/support/cpu-support",
+          "verifiedAt": "2026-12-10T19:53:20.050Z",
+          "boardRevision": "1.0/1.1/1.2",
+          "cpuStepping": null,
+          "listedCpu": "8700G"
+        }
+      ],
+      "socketCandidates": [
+        "msi-pro-b650m-a-wifi",
+        "gigabyte-b650m-ds3h-rev-1-0-1-1-1-2",
+        "asus-tuf-gaming-b850-plus-wifi",
+        "msi-mag-x870-tomahawk-wifi"
+      ],
+      "status": "verified-model-all-listed-bios"
+    }
+  ],
+  "summary": [
+    {
+      "hardwareId": "amd-ryzen-8500g",
+      "productivityScore": 586.19,
+      "gamingScore": 510,
+      "listedPriceINR": 15100,
+      "priceAvailability": "in_stock",
+      "maxPowerWatts": 88,
+      "motherboardLinks": 2
+    },
+    {
+      "hardwareId": "amd-ryzen-8600g",
+      "productivityScore": 705.15,
+      "gamingScore": 550,
+      "listedPriceINR": 19799,
+      "priceAvailability": "in_stock",
+      "maxPowerWatts": 88,
+      "motherboardLinks": 2
+    },
+    {
+      "hardwareId": "amd-ryzen-8700g",
+      "productivityScore": 956.33,
+      "gamingScore": 575,
+      "listedPriceINR": 29480,
+      "priceAvailability": "in_stock",
+      "maxPowerWatts": 88,
+      "motherboardLinks": 2
+    }
+  ],
+  "productivityReview": [
+    {
+      "hardwareId": "amd-ryzen-8500g",
+      "productivityScore": 586.19,
+      "scoreVersion": "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d",
+      "publishedMedian": 153.35,
+      "referenceMedian": 261.60508123280584,
+      "referenceHardwareId": "amd-ryzen-7800x3d",
+      "sourceUrl": "https://1aus3.de/pc-komponenten/prozessoren/amd-ryzen-5-8500g-review/",
+      "confidence": "provisional",
+      "comparableWithOriginalScoreVersion": false,
+      "method": "1000 * published median / retained reference median"
+    },
+    {
+      "hardwareId": "amd-ryzen-8600g",
+      "productivityScore": 705.15,
+      "scoreVersion": "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d",
+      "publishedMedian": 184.47,
+      "referenceMedian": 261.60508123280584,
+      "referenceHardwareId": "amd-ryzen-7800x3d",
+      "sourceUrl": "https://1aus3.de/pc-komponenten/prozessoren/amd-ryzen-5-8600g-review/",
+      "confidence": "provisional",
+      "comparableWithOriginalScoreVersion": false,
+      "method": "1000 * published median / retained reference median"
+    },
+    {
+      "hardwareId": "amd-ryzen-8700g",
+      "productivityScore": 956.33,
+      "scoreVersion": "blender-4.5.0-cpu-external-median-local-reference-provisional-v1-7800x3d",
+      "publishedMedian": 250.18,
+      "referenceMedian": 261.60508123280584,
+      "referenceHardwareId": "amd-ryzen-7800x3d",
+      "sourceUrl": "https://1aus3.de/pc-komponenten/prozessoren/amd-ryzen-7-8700g-review/",
+      "confidence": "provisional",
+      "comparableWithOriginalScoreVersion": false,
+      "method": "1000 * published median / retained reference median"
+    }
+  ],
+  "notes": [
+    "Research only; canonical prices pending approval.",
+    "Productivity scores are provisional cross-snapshot estimates using published Blender 4.5.0 medians and retained 7800X3D reference median. Raw target submissions and sample counts unavailable. Do not treat as identical to original normalization.",
+    "PPT 88W is stock planning limit, not measured consumption.",
+    "CPU gaming scores do not represent integrated GPU performance.",
+    "Integrated graphics candidates retained separately; IDs not inferred."
+  ],
+  "integratedGraphicsCandidates": [
+    {
+      "cpuId": "amd-ryzen-8500g",
+      "cpuModel": "8500G",
+      "cpuName": "AMD Ryzen 5 8500G",
+      "cpuStatus": "staged CPU candidate",
+      "model": "AMD Radeon™ 740M",
+      "coreCount": 4,
+      "frequencyMHz": 2800,
+      "boostFrequencyMHz": null,
+      "sourceValues": {
+        "model": "AMD Radeon™ 740M",
+        "coreCount": "4",
+        "frequency": "2800 MHz",
+        "boostFrequency": null
+      },
+      "source": {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/processors.html",
+        "input": "data/hardware/raw/amd-cpu.csv",
+        "row": 176,
+        "verifiedAt": null
+      }
+    },
+    {
+      "cpuId": "amd-ryzen-8600g",
+      "cpuModel": "8600G",
+      "cpuName": "AMD Ryzen 5 8600G",
+      "cpuStatus": "staged CPU candidate",
+      "model": "AMD Radeon™ 760M",
+      "coreCount": 8,
+      "frequencyMHz": 2800,
+      "boostFrequencyMHz": null,
+      "sourceValues": {
+        "model": "AMD Radeon™ 760M",
+        "coreCount": "8",
+        "frequency": "2800 MHz",
+        "boostFrequency": null
+      },
+      "source": {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/processors.html",
+        "input": "data/hardware/raw/amd-cpu.csv",
+        "row": 170,
+        "verifiedAt": null
+      }
+    },
+    {
+      "cpuId": "amd-ryzen-8700g",
+      "cpuModel": "8700G",
+      "cpuName": "AMD Ryzen 7 8700G",
+      "cpuStatus": "staged CPU candidate",
+      "model": "AMD Radeon™ 780M",
+      "coreCount": 12,
+      "frequencyMHz": 2900,
+      "boostFrequencyMHz": null,
+      "sourceValues": {
+        "model": "AMD Radeon™ 780M",
+        "coreCount": "12",
+        "frequency": "2900 MHz",
+        "boostFrequency": null
+      },
+      "source": {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/processors.html",
+        "input": "data/hardware/raw/amd-cpu.csv",
+        "row": 162,
+        "verifiedAt": null
+      }
+    }
+  ],
+  "excludedHardwareIds": [],
+  "excludedReview": []
+}

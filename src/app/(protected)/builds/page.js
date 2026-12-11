@@ -4,6 +4,7 @@ import { Plus } from "lucide-react";
 
 import { getUserBuilds } from "@/server/services/build.service";
 import RecentBuilds from "@/components/dashboard/RecentBuilds";
+import BuildsList from "@/components/builds/BuildsList";
 
 export const metadata = {
   title: "My builds | EZConfig",
@@ -11,7 +12,6 @@ export const metadata = {
 
 async function BuildsContent() {
   const builds = await getUserBuilds(50);
-
   return (
     <div className="max-w-6xl mx-auto space-y-10">
 
@@ -43,11 +43,13 @@ async function BuildsContent() {
         </Link>
       </section>
 
-      <RecentBuilds
+      <BuildsList />
+
+      {builds.length > 0 && <RecentBuilds
         builds={builds}
         showViewAll={false}
-        title="Saved configurations"
-      />
+        title="Legacy builds (read-only)"
+      />}
 
     </div>
   );

@@ -2,7 +2,7 @@ import { requireAuth } from "@/server/auth/requireAuth";
 import "server-only";
 
 
-import { adminDb } from "@/server/firebase/admin";
+import { adminAuth, adminDb } from "@/server/firebase/admin";
 import { FieldValue } from "firebase-admin/firestore";
 
 export async function ensureUserProfile(user) {
@@ -73,5 +73,47 @@ export async function getUserProfile() {
     email: user.email || "",
 
     photoURL: user.picture || null,
+  };
+}
+
+export async function updateUserProfile(displayName) {
+  const user = await requireAuth();
+
+  if (typeof displayName !== "string") {
+    throw new Error("Invalid display name.");
+  }
+
+  const name = displayName.trim();
+
+  if (
+    !name ||
+    name.length > 80 ||
+    /[\u0000-\u001F\u007F]/.test(name)
+  ) {
+    throw new Error("Invalid display name.");
+  }
+
+  const userRef = adminDb
+    .collection("users")
+    .doc(user.uid);
+
+  const userDoc = await userRef.get();
+
+  if (!userDoc.exists) {
+    throw new Error("User profile not found.");
+  }
+
+  await adminAuth.updateUser(user.uid, {
+    displayName: name,
+  });
+
+  await userRef.update({
+    name: name,
+    displayName: name,
+    updatedAt: FieldValue.serverTimestamp(),
+  });
+
+  return {
+    name: name,
   };
 }

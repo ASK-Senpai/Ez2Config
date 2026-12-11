@@ -1,0 +1,248 @@
+{
+    "sourceFile":  "data/hardware/game-benchmarks/games.csv",
+    "resolution":  "1080p",
+    "preset":  "high",
+    "method":  "unverified-gpu-reference",
+    "games":  {
+                  "valorant":  {
+                                   "sourceUrl":  "https://pcgamebenchmarks.com/game/valorant-116721",
+                                   "minRamGB":  4,
+                                   "minimumGraphics":  "Intel HD Graphics 4000",
+                                   "reportedFpsCap":  null,
+                                   "gpuFps":  {
+                                                  "iris_xe":  53,
+                                                  "radeon_780m":  116,
+                                                  "gtx_1650":  129,
+                                                  "gtx_1660_super":  189,
+                                                  "rtx_3060":  251,
+                                                  "rx_7600":  240,
+                                                  "rtx_4060":  311,
+                                                  "rtx_5060":  343,
+                                                  "rtx_4070":  360,
+                                                  "rx_7800_xt":  360,
+                                                  "rtx_5070":  360,
+                                                  "rtx_4090":  360
+                                              }
+                               },
+                  "cs2":  {
+                              "sourceUrl":  "https://pcgamebenchmarks.com/game/counter-strike-2-223898",
+                              "minRamGB":  8,
+                              "minimumGraphics":  "Video card must be 1 GB or more and should be a DirectX 11-compatible with support for Shader Model 5.0",
+                              "reportedFpsCap":  null,
+                              "gpuFps":  {
+                                             "iris_xe":  53,
+                                             "radeon_780m":  114,
+                                             "gtx_1650":  128,
+                                             "gtx_1660_super":  187,
+                                             "rtx_3060":  248,
+                                             "rx_7600":  237,
+                                             "rtx_4060":  307,
+                                             "rtx_5060":  339,
+                                             "rtx_4070":  360,
+                                             "rx_7800_xt":  360,
+                                             "rtx_5070":  360,
+                                             "rtx_4090":  360
+                                         }
+                          },
+                  "fortnite":  {
+                                   "sourceUrl":  "https://pcgamebenchmarks.com/game/fortnite-213529",
+                                   "minRamGB":  8,
+                                   "minimumGraphics":  "Intel HD Graphics 4000",
+                                   "reportedFpsCap":  null,
+                                   "gpuFps":  {
+                                                  "iris_xe":  34,
+                                                  "radeon_780m":  75,
+                                                  "gtx_1650":  83,
+                                                  "gtx_1660_super":  122,
+                                                  "rtx_3060":  161,
+                                                  "rx_7600":  154,
+                                                  "rtx_4060":  200,
+                                                  "rtx_5060":  221,
+                                                  "rtx_4070":  328,
+                                                  "rx_7800_xt":  281,
+                                                  "rtx_5070":  360,
+                                                  "rtx_4090":  360
+                                              }
+                               },
+                  "gta-v-enhanced":  {
+                                         "sourceUrl":  "https://pcgamebenchmarks.com/game/grand-theft-auto-v-enhanced-306530",
+                                         "minRamGB":  8,
+                                         "minimumGraphics":  "NVIDIA GeForce® GTX 1630 (4GB VRAM) | AMD Radeon™ RX 6400 (4GB VRAM)",
+                                         "reportedFpsCap":  null,
+                                         "gpuFps":  {
+                                                        "iris_xe":  11,
+                                                        "radeon_780m":  24,
+                                                        "gtx_1650":  27,
+                                                        "gtx_1660_super":  39,
+                                                        "rtx_3060":  52,
+                                                        "rx_7600":  50,
+                                                        "rtx_4060":  64,
+                                                        "rtx_5060":  71,
+                                                        "rtx_4070":  106,
+                                                        "rx_7800_xt":  91,
+                                                        "rtx_5070":  117,
+                                                        "rtx_4090":  181
+                                                    }
+                                     },
+                  "cyberpunk-2077":  {
+                                         "sourceUrl":  "https://pcgamebenchmarks.com/game/cyberpunk-2077-1828",
+                                         "minRamGB":  12,
+                                         "minimumGraphics":  "GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380",
+                                         "reportedFpsCap":  null,
+                                         "gpuFps":  {
+                                                        "iris_xe":  14,
+                                                        "radeon_780m":  30,
+                                                        "gtx_1650":  33,
+                                                        "gtx_1660_super":  48,
+                                                        "rtx_3060":  64,
+                                                        "rx_7600":  61,
+                                                        "rtx_4060":  79,
+                                                        "rtx_5060":  88,
+                                                        "rtx_4070":  131,
+                                                        "rx_7800_xt":  112,
+                                                        "rtx_5070":  145,
+                                                        "rtx_4090":  223
+                                                    }
+                                     },
+                  "rdr2":  {
+                               "sourceUrl":  "https://pcgamebenchmarks.com/game/red-dead-redemption-2-23157",
+                               "minRamGB":  8,
+                               "minimumGraphics":  "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB",
+                               "reportedFpsCap":  null,
+                               "gpuFps":  {
+                                              "iris_xe":  20,
+                                              "radeon_780m":  43,
+                                              "gtx_1650":  48,
+                                              "gtx_1660_super":  70,
+                                              "rtx_3060":  93,
+                                              "rx_7600":  89,
+                                              "rtx_4060":  115,
+                                              "rtx_5060":  127,
+                                              "rtx_4070":  189,
+                                              "rx_7800_xt":  162,
+                                              "rtx_5070":  210,
+                                              "rtx_4090":  324
+                                          }
+                           },
+                  "apex-legends":  {
+                                       "sourceUrl":  "https://pcgamebenchmarks.com/game/apex-legends-105850",
+                                       "minRamGB":  6,
+                                       "minimumGraphics":  "AMD Radeon™ HD 7790 (2 GB), NVIDIA GeForce® GTX 950",
+                                       "reportedFpsCap":  null,
+                                       "gpuFps":  {
+                                                      "iris_xe":  22,
+                                                      "radeon_780m":  49,
+                                                      "gtx_1650":  54,
+                                                      "gtx_1660_super":  79,
+                                                      "rtx_3060":  105,
+                                                      "rx_7600":  101,
+                                                      "rtx_4060":  130,
+                                                      "rtx_5060":  144,
+                                                      "rtx_4070":  214,
+                                                      "rx_7800_xt":  183,
+                                                      "rtx_5070":  237,
+                                                      "rtx_4090":  360
+                                                  }
+                                   },
+                  "warzone":  {
+                                  "sourceUrl":  "https://pcgamebenchmarks.com/game/call-of-duty-warzone-201505",
+                                  "minRamGB":  8,
+                                  "minimumGraphics":  "NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 470 - DirectX 12.0 compatible system",
+                                  "reportedFpsCap":  null,
+                                  "gpuFps":  {
+                                                 "iris_xe":  18,
+                                                 "radeon_780m":  39,
+                                                 "gtx_1650":  43,
+                                                 "gtx_1660_super":  63,
+                                                 "rtx_3060":  84,
+                                                 "rx_7600":  80,
+                                                 "rtx_4060":  104,
+                                                 "rtx_5060":  115,
+                                                 "rtx_4070":  170,
+                                                 "rx_7800_xt":  146,
+                                                 "rtx_5070":  189,
+                                                 "rtx_4090":  292
+                                             }
+                              },
+                  "forza-horizon-5":  {
+                                          "sourceUrl":  "https://pcgamebenchmarks.com/game/forza-horizon-5-130419",
+                                          "minRamGB":  8,
+                                          "minimumGraphics":  "NVidia GTX 970, AMD RX 470, OR Intel Arc A380",
+                                          "reportedFpsCap":  null,
+                                          "gpuFps":  {
+                                                         "iris_xe":  17,
+                                                         "radeon_780m":  38,
+                                                         "gtx_1650":  42,
+                                                         "gtx_1660_super":  62,
+                                                         "rtx_3060":  82,
+                                                         "rx_7600":  78,
+                                                         "rtx_4060":  101,
+                                                         "rtx_5060":  112,
+                                                         "rtx_4070":  166,
+                                                         "rx_7800_xt":  142,
+                                                         "rtx_5070":  184,
+                                                         "rtx_4090":  285
+                                                     }
+                                      },
+                  "black-myth-wukong":  {
+                                            "sourceUrl":  "https://pcgamebenchmarks.com/game/black-myth-wukong-126196",
+                                            "minRamGB":  16,
+                                            "minimumGraphics":  "NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB",
+                                            "reportedFpsCap":  null,
+                                            "gpuFps":  {
+                                                           "iris_xe":  12,
+                                                           "radeon_780m":  27,
+                                                           "gtx_1650":  30,
+                                                           "gtx_1660_super":  44,
+                                                           "rtx_3060":  58,
+                                                           "rx_7600":  56,
+                                                           "rtx_4060":  72,
+                                                           "rtx_5060":  80,
+                                                           "rtx_4070":  119,
+                                                           "rx_7800_xt":  102,
+                                                           "rtx_5070":  132,
+                                                           "rtx_4090":  204
+                                                       }
+                                        },
+                  "genshin-impact":  {
+                                         "sourceUrl":  "https://pcgamebenchmarks.com/game/genshin-impact-110030",
+                                         "minRamGB":  8,
+                                         "minimumGraphics":  "NVIDIA GeForce GT 1030",
+                                         "reportedFpsCap":  60,
+                                         "gpuFps":  {
+                                                        "iris_xe":  18,
+                                                        "radeon_780m":  39,
+                                                        "gtx_1650":  44,
+                                                        "gtx_1660_super":  60,
+                                                        "rtx_3060":  60,
+                                                        "rx_7600":  60,
+                                                        "rtx_4060":  60,
+                                                        "rtx_5060":  60,
+                                                        "rtx_4070":  60,
+                                                        "rx_7800_xt":  60,
+                                                        "rtx_5070":  60,
+                                                        "rtx_4090":  60
+                                                    }
+                                     },
+                  "wuthering-waves":  {
+                                          "sourceUrl":  "https://pcgamebenchmarks.com/game/wuthering-waves-187812",
+                                          "minRamGB":  16,
+                                          "minimumGraphics":  "NVIDIA GeForce GTX 1060/AMD Radeon RX 570/Intel ARC A380",
+                                          "reportedFpsCap":  null,
+                                          "gpuFps":  {
+                                                         "iris_xe":  14,
+                                                         "radeon_780m":  31,
+                                                         "gtx_1650":  35,
+                                                         "gtx_1660_super":  51,
+                                                         "rtx_3060":  68,
+                                                         "rx_7600":  65,
+                                                         "rtx_4060":  84,
+                                                         "rtx_5060":  93,
+                                                         "rtx_4070":  138,
+                                                         "rx_7800_xt":  118,
+                                                         "rtx_5070":  153,
+                                                         "rtx_4090":  236
+                                                     }
+                                      }
+              }
+}

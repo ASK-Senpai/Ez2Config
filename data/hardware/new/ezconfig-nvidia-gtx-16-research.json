@@ -1,0 +1,781 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-gtx-1650-4gb-gddr5",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce GTX 1650 GDDR5",
+    "model": "GTX 1650 GDDR5",
+    "nameLowercase": "nvidia geforce gtx 1650 gddr5",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "gtx",
+      "1650",
+      "gddr5"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 4,
+      "memoryType": "GDDR5",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 128,
+      "boardPowerWatts": 75,
+      "recommendedPsuWatts": 300,
+      "pcieGeneration": 3,
+      "pcieLanes": null,
+      "rayTracingSupport": null,
+      "upscalingTechnologies": []
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 17.5,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 423.96,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "referenceScore": 11062.11,
+            "variantSpecific": false,
+            "note": "GTX 1650 device aggregate does not distinguish memory variants"
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 175.0,
+        "productivityScore": 38.33,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "INNO3D GTX 1650 Twin X2 OC 4GB GDDR5",
+          "price": 423.96,
+          "url": "https://elitehubs.com/products/inno3d-geforce-gtx-1650-twin-x2-oc-4gb-gddr5",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/collections/nvidia-gtx-graphic-cards/",
+        "fields": [
+          "pricing"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-gtx-1650-4gb-gddr6",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce GTX 1650 GDDR6",
+    "model": "GTX 1650 GDDR6",
+    "nameLowercase": "nvidia geforce gtx 1650 gddr6",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "gtx",
+      "1650",
+      "gddr6"
+    ],
+    "launchYear": 2020,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 4,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 192,
+      "boardPowerWatts": 75,
+      "recommendedPsuWatts": 300,
+      "pcieGeneration": 3,
+      "pcieLanes": null,
+      "rayTracingSupport": null,
+      "upscalingTechnologies": []
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 18.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 423.96,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "referenceScore": 11062.11,
+            "variantSpecific": false,
+            "note": "GTX 1650 device aggregate does not distinguish memory variants"
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 187.0,
+        "productivityScore": 38.33,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GIGABYTE GTX 1650 D6 4GB",
+          "price": 423.96,
+          "url": "https://elitehubs.com/products/gigabyte-gtx-1650-oc-4gb",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/collections/nvidia-gtx-graphic-cards/",
+        "fields": [
+          "pricing"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-gtx-1650-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce GTX 1650 Super",
+    "model": "GTX 1650 Super",
+    "nameLowercase": "nvidia geforce gtx 1650 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "gtx",
+      "1650",
+      "super"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 4,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 192,
+      "boardPowerWatts": 100,
+      "recommendedPsuWatts": 350,
+      "pcieGeneration": 3,
+      "pcieLanes": null,
+      "rayTracingSupport": null,
+      "upscalingTechnologies": []
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 22,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 554.85,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "referenceScore": 11062.11,
+            "variantSpecific": true,
+            "note": "Published device median"
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 220,
+        "productivityScore": 50.16,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "ZOTAC GTX 1650 Super Twin Fan 4GB",
+          "price": 554.85,
+          "url": "https://elitehubs.com/products/zotac-gtx-1650-super-twin-fan-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/collections/nvidia-gtx-graphic-cards/",
+        "fields": [
+          "pricing"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-gtx-1660",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce GTX 1660",
+    "model": "GTX 1660",
+    "nameLowercase": "nvidia geforce gtx 1660",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "gtx",
+      "1660"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 6,
+      "memoryType": "GDDR5",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 192,
+      "boardPowerWatts": 120,
+      "recommendedPsuWatts": 450,
+      "pcieGeneration": 3,
+      "pcieLanes": null,
+      "rayTracingSupport": null,
+      "upscalingTechnologies": []
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 27.7,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 679.73,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "referenceScore": 11062.11,
+            "variantSpecific": true,
+            "note": "Published device median"
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 277.0,
+        "productivityScore": 61.45,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GALAX GTX 1660 1-Click OC 6GB",
+          "price": 679.73,
+          "url": "https://elitehubs.com/products/galax-gtx-1660-1-click-oc-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/collections/nvidia-gtx-graphic-cards/",
+        "fields": [
+          "pricing"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-gtx-1660-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce GTX 1660 Super",
+    "model": "GTX 1660 Super",
+    "nameLowercase": "nvidia geforce gtx 1660 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "gtx",
+      "1660",
+      "super"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 6,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 336,
+      "boardPowerWatts": 125,
+      "recommendedPsuWatts": 450,
+      "pcieGeneration": 3,
+      "pcieLanes": null,
+      "rayTracingSupport": null,
+      "upscalingTechnologies": []
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 30.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 748.03,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "referenceScore": 11062.11,
+            "variantSpecific": true,
+            "note": "Published device median"
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 303.0,
+        "productivityScore": 67.62,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "COLORFUL GTX 1660 Super NB V2-V Battle AX 6GB",
+          "price": 748.03,
+          "url": "https://elitehubs.com/products/colorful-geforce-gtx-1660-super-nb-v2-v-battle-ax-6gb-nvidia-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/collections/nvidia-gtx-graphic-cards/",
+        "fields": [
+          "pricing"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-gtx-1660-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce GTX 1660 Ti",
+    "model": "GTX 1660 Ti",
+    "nameLowercase": "nvidia geforce gtx 1660 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "gtx",
+      "1660",
+      "ti"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 6,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 288,
+      "boardPowerWatts": 120,
+      "recommendedPsuWatts": 450,
+      "pcieGeneration": 3,
+      "pcieLanes": null,
+      "rayTracingSupport": null,
+      "upscalingTechnologies": []
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 30.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 743.01,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "referenceScore": 11062.11,
+            "variantSpecific": true,
+            "note": "Published device median"
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 303.0,
+        "productivityScore": 67.17,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v1",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "INNO3D GTX 1660 Ti Twin X2 OC 6GB",
+          "price": 743.01,
+          "url": "https://elitehubs.com/products/inno3d-gtx-1660ti-twin-x2-oc-rgb-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/collections/nvidia-gtx-graphic-cards/",
+        "fields": [
+          "pricing"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

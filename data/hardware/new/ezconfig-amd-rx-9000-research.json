@@ -1,0 +1,978 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-9060-xt-8gb",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 9060 XT 8GB",
+    "model": "RX 9060 XT 8GB",
+    "nameLowercase": "amd radeon rx 9060 xt 8gb",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "9060",
+      "xt",
+      "8gb"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 4",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 320,
+      "boardPowerWatts": 150,
+      "recommendedPsuWatts": 450,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 93.2,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Native raster suite; earlier legacy-suite records need calibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1615.0,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 213,
+            "variantSpecific": false,
+            "operatingSystem": "all",
+            "note": "Public submission median; not a controlled test. Memory capacity not separately reported; provisional shared score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 507.63,
+        "productivityScore": 145.99,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "unknown",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "MDComputers",
+          "productName": "ASUS Prime RX 9060 XT OC Edition 8GB GDDR6 Graphics Card",
+          "price": 60680,
+          "url": "https://mdcomputers.in/product/asus-prime-graphics-card-rx9060xt-o8g/graphics-card/radeon-graphics-card/radeon-rx-9000-graphics-card",
+          "availability": "unknown",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html",
+        "fields": [
+          "name",
+          "model",
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "MDComputers",
+        "url": "https://mdcomputers.in/custom/catalog/radeon-rx-9000-graphics-card",
+        "fields": [
+          "pricing.offers"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-9060-xt-16gb",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 9060 XT 16GB",
+    "model": "RX 9060 XT 16GB",
+    "nameLowercase": "amd radeon rx 9060 xt 16gb",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "9060",
+      "xt",
+      "16gb"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 4",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 128,
+      "memoryBandwidthGBps": 320,
+      "boardPowerWatts": 160,
+      "recommendedPsuWatts": 450,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 98.3,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Native raster suite; earlier legacy-suite records need calibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1615.0,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 213,
+            "variantSpecific": false,
+            "operatingSystem": "all",
+            "note": "Public submission median; not a controlled test. Memory capacity not separately reported; provisional shared score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 535.4,
+        "productivityScore": 145.99,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 68900,
+      "maxPrice": 69499,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "Sapphire Pulse AMD Radeon RX 9060 XT 16GB GDDR6",
+          "price": 68900,
+          "url": "https://www.vedantcomputers.com/sapphire-radeon-rx-9060-xt-11350-03-20g",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "retailer": "Computech Store",
+          "productName": "Sapphire Pulse AMD Radeon RX 9060 XT 16GB GDDR6",
+          "price": 69499,
+          "url": "https://pcparthunt.com/p/graphics-card-sapphire-9060xt-pulse-16gb",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "name",
+          "model",
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/sapphire-radeon-rx-9060-xt-11350-03-20g",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PC Part Hunt",
+        "url": "https://pcparthunt.com/p/graphics-card-sapphire-9060xt-pulse-16gb",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-9070-gre",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 9070 GRE",
+    "model": "RX 9070 GRE",
+    "nameLowercase": "amd radeon rx 9070 gre",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "9070",
+      "gre"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 4",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 432,
+      "boardPowerWatts": 220,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 120.6,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Native raster suite; earlier legacy-suite records need calibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2374.22,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 6,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Public submission median; not a controlled test. Small sample; provisional."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 656.86,
+        "productivityScore": 214.63,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 68499,
+      "maxPrice": 68499,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Computech Store",
+          "productName": "ASUS Prime Radeon RX 9070 GRE OC Edition 12GB GDDR6 Graphics Card",
+          "price": 68499,
+          "url": "https://computechstore.in/product/asus-prime-radeon-rx-9070-gre-oc-edition-12gb-gddr6-graphics-card/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070-gre.html",
+        "fields": [
+          "name",
+          "model",
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Computech Store",
+        "url": "https://computechstore.in/product-category/asus-amd-graphics-card/",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-9070",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 9070",
+    "model": "RX 9070",
+    "nameLowercase": "amd radeon rx 9070",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "9070"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 4",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 640,
+      "boardPowerWatts": 220,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 140.9,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Native raster suite; earlier legacy-suite records need calibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2840.49,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 90,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Public submission median; not a controlled test. Rendering throughput only, not general productivity."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 767.43,
+        "productivityScore": 256.78,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 88999,
+      "maxPrice": 88999,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Computech Store",
+          "productName": "ASRock RX 9070 Challenger 16GB Graphics Card",
+          "price": 88999,
+          "url": "https://computechstore.in/product-tag/rx-9070-challenger/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+        "fields": [
+          "name",
+          "model",
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Computech Store",
+        "url": "https://computechstore.in/product-category/graphics-card/amd-graphics-card/asrock-amd-graphics-card/",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-rx-9070-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "name": "AMD Radeon RX 9070 XT",
+    "model": "RX 9070 XT",
+    "nameLowercase": "amd radeon rx 9070 xt",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "rx",
+      "9070",
+      "xt"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 4",
+      "vramGB": 16,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 640,
+      "boardPowerWatts": 304,
+      "recommendedPsuWatts": 750,
+      "pcieGeneration": 5,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "FSR",
+        "RSR"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2026-hierarchy",
+          "metric": "averageFPS",
+          "value": 156.6,
+          "unit": "FPS",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "referenceFPS": 183.6,
+            "rayTracing": false,
+            "upscaling": false,
+            "frameGeneration": false,
+            "variantSpecific": true,
+            "note": "Native raster suite; earlier legacy-suite records need calibration."
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 3279.21,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "HIP",
+            "reference": "RTX 4090",
+            "referenceBackend": "OPTIX",
+            "referenceScore": 11062.11,
+            "referenceSampleCount": 526,
+            "sampleCount": 676,
+            "variantSpecific": true,
+            "operatingSystem": "all",
+            "note": "Public submission median; not a controlled test. Rendering throughput only, not general productivity."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 852.94,
+        "productivityScore": 296.44,
+        "scoreVersion": "tom-raster-2026-1080p-blender-4.5.0-4090-corrected-research-v3",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": 107999,
+      "maxPrice": 111000,
+      "availability": "in_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Computech Store",
+          "productName": "Sapphire Pulse AMD Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
+          "price": 107999,
+          "url": "https://computechstore.in/product/sapphire-pulse-amd-radeon-rx-9070-xt/",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "retailer": "PC Studio",
+          "productName": "Sapphire Pulse AMD Radeon RX 9070 XT 16GB GDDR6 Graphics Card",
+          "price": 111000,
+          "url": "https://pcparthunt.com/p/graphics-card-sapphire-9070xt-pulse",
+          "availability": "in_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html",
+        "fields": [
+          "name",
+          "model",
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/specifications/graphics.html",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.memoryBandwidthGBps",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.pcieLanes",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Blender Open Data",
+        "url": "https://opendata.blender.org/benchmarks/query/?blender_version=4.5.0&compute_type=OPTIX&device_name=NVIDIA+GeForce+RTX+4090&group_by=device_name",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PC Part Hunt",
+        "url": "https://pcparthunt.com/p/graphics-card-sapphire-9070xt-pulse",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "PC Part Hunt",
+        "url": "https://pcparthunt.com/p/graphics-card-sapphire-9070xt-pulse",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability",
+          "pricing.minPrice",
+          "pricing.maxPrice"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]

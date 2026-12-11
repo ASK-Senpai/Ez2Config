@@ -1,0 +1,22 @@
+// Merge these clauses inside the existing match /databases/{database}/documents.
+// This fragment is deliberately not a standalone ruleset. Preserve existing
+// user and legacy rules. Every overlapping allow must exclude these roots.
+function isServerOnlyV2(collection) {
+  return collection in [
+    "components_v2", "motherboard_support_v2", "builds_v2", "hardware_metadata"
+  ];
+}
+
+match /components_v2/{document=**} {
+  allow read, write: if false;
+}
+match /motherboard_support_v2/{document=**} {
+  allow read, write: if false;
+}
+match /builds_v2/{document=**} {
+  allow read, write: if false;
+}
+match /hardware_metadata/{document=**} {
+  allow read, write: if false;
+}
+

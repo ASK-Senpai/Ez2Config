@@ -1,0 +1,2914 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "amd-radeon-740m-2800mhz",
+    "category": "vgpu",
+    "brand": "AMD",
+    "name": "AMD Radeon 740M",
+    "model": "740M",
+    "nameLowercase": "amd radeon 740m",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "740m",
+      "2800mhz"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "computeUnits": 4,
+      "executionUnits": null,
+      "graphicsCores": 4,
+      "maxClockMHz": 2800,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 2924,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "Mixed mobile and desktop 740M",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/compare/4536vs4902vs4818vs4926/Radeon-RX-6400-vs-Radeon-760M-vs-Radeon-780M-vs-Radeon-740M",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 14262,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Ryzen 5 8500G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6847996",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 76.91,
+        "productivityScore": 43.59,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8500g.html",
+        "fields": [
+          "name",
+          "specifications.computeUnits",
+          "specifications.graphicsCores",
+          "specifications.maxClockMHz",
+          "specifications.sharedMemory"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.com/Mobile-Grafikkarten-Benchmarkliste.735.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/compare/4536vs4902vs4818vs4926/Radeon-RX-6400-vs-Radeon-760M-vs-Radeon-780M-vs-Radeon-740M",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6847996",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-radeon-760m-2800mhz",
+    "category": "vgpu",
+    "brand": "AMD",
+    "name": "AMD Radeon 760M",
+    "model": "760M",
+    "nameLowercase": "amd radeon 760m",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "760m",
+      "2800mhz"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "computeUnits": 8,
+      "executionUnits": null,
+      "graphicsCores": 8,
+      "maxClockMHz": 2800,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 5274,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "Mixed mobile and desktop 760M",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/compare/4536vs4902vs4818vs4926/Radeon-RX-6400-vs-Radeon-760M-vs-Radeon-780M-vs-Radeon-740M",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 19141,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Ryzen 5 8600G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6990140",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 138.73,
+        "productivityScore": 58.51,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8600g.html",
+        "fields": [
+          "name",
+          "specifications.computeUnits",
+          "specifications.graphicsCores",
+          "specifications.maxClockMHz",
+          "specifications.sharedMemory"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.com/Mobile-Grafikkarten-Benchmarkliste.735.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/compare/4536vs4902vs4818vs4926/Radeon-RX-6400-vs-Radeon-760M-vs-Radeon-780M-vs-Radeon-740M",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6990140",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-radeon-780m-2900mhz",
+    "category": "vgpu",
+    "brand": "AMD",
+    "name": "AMD Radeon 780M",
+    "model": "780M",
+    "nameLowercase": "amd radeon 780m",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "780m",
+      "2900mhz"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 3",
+      "computeUnits": 12,
+      "executionUnits": null,
+      "graphicsCores": 12,
+      "maxClockMHz": 2900,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 6711,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "Mixed mobile and desktop 780M",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/compare/4536vs4902vs4818vs4926/Radeon-RX-6400-vs-Radeon-760M-vs-Radeon-780M-vs-Radeon-740M",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 29773,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Ryzen 7 8700G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6867392",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 176.53,
+        "productivityScore": 91,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700g.html",
+        "fields": [
+          "name",
+          "specifications.computeUnits",
+          "specifications.graphicsCores",
+          "specifications.maxClockMHz",
+          "specifications.sharedMemory"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.com/Mobile-Grafikkarten-Benchmarkliste.735.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/compare/4536vs4902vs4818vs4926/Radeon-RX-6400-vs-Radeon-760M-vs-Radeon-780M-vs-Radeon-740M",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6867392",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-radeon-rdna2-2cu-2200mhz",
+    "category": "vgpu",
+    "brand": "AMD",
+    "name": "AMD Radeon Graphics (RDNA 2, 2 CU)",
+    "model": "Graphics (RDNA 2, 2 CU)",
+    "nameLowercase": "amd radeon graphics (rdna 2, 2 cu)",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "graphics",
+      "rdna",
+      "2",
+      "cu",
+      "rdna2",
+      "2cu",
+      "2200mhz"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "RDNA 2",
+      "computeUnits": 2,
+      "executionUnits": null,
+      "graphicsCores": 2,
+      "maxClockMHz": 2200,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1662,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "Ryzen 5 7600",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+5+7600+6-Core&id=4714",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 6071,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Ryzen 5 7600",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/2358872",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 43.72,
+        "productivityScore": 18.56,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+        "fields": [
+          "name",
+          "specifications.computeUnits",
+          "specifications.graphicsCores",
+          "specifications.maxClockMHz",
+          "specifications.sharedMemory"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/AMD-Radeon-Graphics-Ryzen-7000-GPU-Benchmarks-and-Specs.658599.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html",
+        "fields": [
+          "specifications.computeUnits",
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon+Ryzen+5+7600+6-Core&id=4714",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/2358872",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html",
+        "fields": [
+          "specifications.computeUnits",
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-radeon-vega-7-cezanne-1900mhz",
+    "category": "vgpu",
+    "brand": "AMD",
+    "name": "AMD Radeon Vega 7",
+    "model": "Vega 7",
+    "nameLowercase": "amd radeon vega 7",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "vega",
+      "7",
+      "cezanne",
+      "1900mhz"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "GCN 5 (Vega)",
+      "computeUnits": 7,
+      "executionUnits": null,
+      "graphicsCores": 7,
+      "maxClockMHz": 1900,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 2530,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "Ryzen 5 5600G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Ryzen+5+5600G+with+Radeon+Graphics&id=4406",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 14942,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Ryzen 5 5600G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6640123",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 66.55,
+        "productivityScore": 45.67,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600gt.html",
+        "fields": [
+          "name",
+          "specifications.computeUnits",
+          "specifications.graphicsCores",
+          "specifications.maxClockMHz",
+          "specifications.sharedMemory"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Ryzen+5+5600G+with+Radeon+Graphics&id=4406",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6640123",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600g.html",
+        "fields": [
+          "specifications.computeUnits",
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "amd-radeon-vega-8-cezanne-2000mhz",
+    "category": "vgpu",
+    "brand": "AMD",
+    "name": "AMD Radeon Vega 8",
+    "model": "Vega 8",
+    "nameLowercase": "amd radeon vega 8",
+    "searchTokens": [
+      "amd",
+      "radeon",
+      "vega",
+      "8",
+      "cezanne",
+      "2000mhz"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "GCN 5 (Vega)",
+      "computeUnits": 8,
+      "executionUnits": null,
+      "graphicsCores": 8,
+      "maxClockMHz": 2000,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": "12",
+          "metric": "score",
+          "value": 2693,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "Ryzen 7 5700G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11",
+            "warning": "Source labels this PerformanceTest V12 3D Mark; reference is published G3D Mark with unspecified version. Version comparability unverified."
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Ryzen+7+5700G+with+Radeon+Graphics&id=4405",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 16304,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Ryzen 7 5700G",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6933146",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 70.84,
+        "productivityScore": 49.83,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "AMD",
+        "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700g.html",
+        "fields": [
+          "name",
+          "specifications.computeUnits",
+          "specifications.graphicsCores",
+          "specifications.maxClockMHz",
+          "specifications.sharedMemory"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Ryzen+7+5700G+with+Radeon+Graphics&id=4405",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6933146",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-graphics-xe-lpg-2xe-1800mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel Graphics (2 Xe cores), 1800 MHz",
+    "model": "Intel Graphics (2 Xe cores)",
+    "nameLowercase": "intel graphics (2 xe cores), 1800 mhz",
+    "searchTokens": [
+      "intel",
+      "graphics",
+      "2",
+      "xe",
+      "cores",
+      "1800",
+      "mhz",
+      "lpg",
+      "2xe",
+      "1800mhz"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LPG",
+      "computeUnits": null,
+      "executionUnits": null,
+      "graphicsCores": 2,
+      "maxClockMHz": 1800,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "3dmark-time-spy-graphics",
+          "testVersion": "1.0",
+          "metric": "score",
+          "value": 1149,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-single-test",
+            "benchmarkHostOrFamily": "Core Ultra 5 225",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 36924,
+            "referenceUrl": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://inf.news/en/digital/a61a3e5612a6ff6fb0846575894e3af6.html",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 9530,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core Ultra 5 225",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6002728",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 31.12,
+        "productivityScore": 29.13,
+        "scoreVersion": "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/241070/intel-core-ultra-5-processor-225-20m-cache-up-to-4-90-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.maxClockMHz",
+          "specifications.graphicsCores"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://inf.news/en/digital/a61a3e5612a6ff6fb0846575894e3af6.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6002728",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-graphics-xe-lpg-3xe-2000mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel Graphics (3 Xe cores), 2000 MHz",
+    "model": "Intel Graphics (3 Xe cores)",
+    "nameLowercase": "intel graphics (3 xe cores), 2000 mhz",
+    "searchTokens": [
+      "intel",
+      "graphics",
+      "3",
+      "xe",
+      "cores",
+      "2000",
+      "mhz",
+      "lpg",
+      "3xe",
+      "2000mhz"
+    ],
+    "launchYear": 2025,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LPG",
+      "computeUnits": null,
+      "executionUnits": null,
+      "graphicsCores": 3,
+      "maxClockMHz": 2000,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "3dmark-time-spy-graphics",
+          "testVersion": "1.0",
+          "metric": "score",
+          "value": 1902,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "proxy-anchor-for-estimate",
+            "benchmarkHostOrFamily": "4 Xe core mobile/desktop family median",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 36924,
+            "referenceUrl": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11",
+            "estimatedTarget": true,
+            "derivation": "4-core family Time Spy median multiplied by 3/4; not a measured 3-core result; assumes linear core scaling",
+            "estimateFactor": 0.75
+          },
+          "sourceUrl": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 14707,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core Ultra 5 235",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6758507",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 38.63,
+        "productivityScore": 44.95,
+        "scoreVersion": "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/241674/intel-core-ultra-5-processor-235-24m-cache-up-to-5-00-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.maxClockMHz",
+          "specifications.graphicsCores"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Intel-Arc-Graphics-3-core-iGPU-Arrow-Lake-Benchmarks-and-Specs.942052.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6758507",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-graphics-xe-lpg-4xe-1900mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel Graphics (4 Xe cores), 1900 MHz",
+    "model": "Intel Graphics (4 Xe cores)",
+    "nameLowercase": "intel graphics (4 xe cores), 1900 mhz",
+    "searchTokens": [
+      "intel",
+      "graphics",
+      "4",
+      "xe",
+      "cores",
+      "1900",
+      "mhz",
+      "lpg",
+      "4xe",
+      "1900mhz"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LPG",
+      "computeUnits": null,
+      "executionUnits": null,
+      "graphicsCores": 4,
+      "maxClockMHz": 1900,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "3dmark-time-spy-graphics",
+          "testVersion": "1.0",
+          "metric": "score",
+          "value": 1902,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "4 Xe core mobile/desktop family median",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 36924,
+            "referenceUrl": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 19973,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core Ultra 9 285K",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/4786844",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 51.51,
+        "productivityScore": 61.05,
+        "scoreVersion": "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "3DCenter",
+        "url": "https://www.3dcenter.org/artikel/launch-analyse-intel-arrow-lake",
+        "fields": [
+          "name",
+          "specifications.maxClockMHz",
+          "specifications.graphicsCores"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/4786844",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-graphics-xe-lpg-4xe-2000mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel Graphics (4 Xe cores), 2000 MHz",
+    "model": "Intel Graphics (4 Xe cores)",
+    "nameLowercase": "intel graphics (4 xe cores), 2000 mhz",
+    "searchTokens": [
+      "intel",
+      "graphics",
+      "4",
+      "xe",
+      "cores",
+      "2000",
+      "mhz",
+      "lpg",
+      "4xe",
+      "2000mhz"
+    ],
+    "launchYear": 2024,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LPG",
+      "computeUnits": null,
+      "executionUnits": null,
+      "graphicsCores": 4,
+      "maxClockMHz": 2000,
+      "sharedMemory": true,
+      "rayTracingSupport": true
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "3dmark-time-spy-graphics",
+          "testVersion": "1.0",
+          "metric": "score",
+          "value": 1902,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "4 Xe core mobile/desktop family median",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 36924,
+            "referenceUrl": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 19973,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core Ultra 9 285K",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/4786844",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 51.51,
+        "productivityScore": 61.05,
+        "scoreVersion": "ezconfig-vgpu-provisional-3dmark-time-spy-graphics-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "3DCenter",
+        "url": "https://www.3dcenter.org/artikel/launch-analyse-intel-arrow-lake",
+        "fields": [
+          "name",
+          "specifications.maxClockMHz",
+          "specifications.graphicsCores"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+        "fields": [
+          "specifications.architecture"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.notebookcheck.net/Intel-Graphics-4-Cores-iGPU-Arc-Benchmarks-and-Specs.782932.0.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/4786844",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.gpu-monkey.com/en/benchmark-nvidia_geforce_rtx_4090_founders_edition-3dmark_time_spy_and_fire_strike",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-730-alder-lake-1400mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 730 (Alder Lake, 1400 MHz)",
+    "model": "UHD Graphics 730",
+    "nameLowercase": "intel uhd graphics 730 (alder lake, 1400 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "730",
+      "alder",
+      "lake",
+      "1400",
+      "mhz",
+      "1400mhz"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 24,
+      "graphicsCores": null,
+      "maxClockMHz": 1400,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1545,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 730 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 6030,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i3-12100",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6835430",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 40.64,
+        "productivityScore": 18.43,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/specifications.html?wapkw=12100",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6835430",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-730-alder-lake-1450mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 730 (Alder Lake, 1450 MHz)",
+    "model": "UHD Graphics 730",
+    "nameLowercase": "intel uhd graphics 730 (alder lake, 1450 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "730",
+      "alder",
+      "lake",
+      "1450",
+      "mhz",
+      "1450mhz"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 24,
+      "graphicsCores": null,
+      "maxClockMHz": 1450,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1545,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 730 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 6030,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i3-12100",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6835430",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 40.64,
+        "productivityScore": 18.43,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/specifications.html?wapkw=12100",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6835430",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-730-raptor-lake-1500mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 730 (Raptor Lake, 1500 MHz)",
+    "model": "UHD Graphics 730",
+    "nameLowercase": "intel uhd graphics 730 (raptor lake, 1500 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "730",
+      "raptor",
+      "lake",
+      "1500",
+      "mhz",
+      "1500mhz"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 24,
+      "graphicsCores": null,
+      "maxClockMHz": 1500,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1545,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 730 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 6030,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i3-12100",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6835430",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 40.64,
+        "productivityScore": 18.43,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/specifications.html?wapkw=12100",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6835430",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-730-raptor-lake-1550mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 730 (Raptor Lake, 1550 MHz)",
+    "model": "UHD Graphics 730",
+    "nameLowercase": "intel uhd graphics 730 (raptor lake, 1550 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "730",
+      "raptor",
+      "lake",
+      "1550",
+      "mhz",
+      "1550mhz"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 24,
+      "graphicsCores": null,
+      "maxClockMHz": 1550,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1545,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 730 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 6030,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i3-12100",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6835430",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 40.64,
+        "productivityScore": 18.43,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/specifications.html?wapkw=12100",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+730&id=4379",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6835430",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-alder-lake-1450mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Alder Lake, 1450 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (alder lake, 1450 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "alder",
+      "lake",
+      "1450",
+      "mhz",
+      "1450mhz"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1450,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-alder-lake-1500mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Alder Lake, 1500 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (alder lake, 1500 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "alder",
+      "lake",
+      "1500",
+      "mhz",
+      "1500mhz"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1500,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-alder-lake-1550mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Alder Lake, 1550 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (alder lake, 1550 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "alder",
+      "lake",
+      "1550",
+      "mhz",
+      "1550mhz"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1550,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-raptor-lake-1500mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Raptor Lake, 1500 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (raptor lake, 1500 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "raptor",
+      "lake",
+      "1500",
+      "mhz",
+      "1500mhz"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1500,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-raptor-lake-1550mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Raptor Lake, 1550 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (raptor lake, 1550 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "raptor",
+      "lake",
+      "1550",
+      "mhz",
+      "1550mhz"
+    ],
+    "launchYear": 2023,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1550,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-raptor-lake-1600mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Raptor Lake, 1600 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (raptor lake, 1600 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "raptor",
+      "lake",
+      "1600",
+      "mhz",
+      "1600mhz"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1600,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "intel-uhd-770-raptor-lake-1650mhz",
+    "category": "vgpu",
+    "brand": "Intel",
+    "name": "Intel UHD Graphics 770 (Raptor Lake, 1650 MHz)",
+    "model": "UHD Graphics 770",
+    "nameLowercase": "intel uhd graphics 770 (raptor lake, 1650 mhz)",
+    "searchTokens": [
+      "intel",
+      "uhd",
+      "graphics",
+      "770",
+      "raptor",
+      "lake",
+      "1650",
+      "mhz",
+      "1650mhz"
+    ],
+    "launchYear": 2022,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Xe-LP",
+      "computeUnits": null,
+      "executionUnits": 32,
+      "graphicsCores": null,
+      "maxClockMHz": 1650,
+      "sharedMemory": true,
+      "rayTracingSupport": false
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "passmark-g3d",
+          "testVersion": null,
+          "metric": "score",
+          "value": 1907,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "published-family-aggregate",
+            "benchmarkHostOrFamily": "UHD Graphics 770 family",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 38016,
+            "referenceUrl": "https://www.videocardbenchmark.net/index.php",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+          "collectedAt": "2026-12-11"
+        },
+        {
+          "testId": "geekbench-6-opencl",
+          "testVersion": "6.x",
+          "metric": "score",
+          "value": 8318,
+          "unit": "points",
+          "testConfiguration": {
+            "kind": "single-submission-proxy",
+            "benchmarkHostOrFamily": "Core i7-14700",
+            "referenceHardwareId": "nvidia-geforce-rtx-4090",
+            "referenceValue": 327161,
+            "referenceUrl": "https://browser.geekbench.com/v6/compute/6864220",
+            "approvedForProduction": false,
+            "observationDate": "2026-12-11"
+          },
+          "sourceUrl": "https://browser.geekbench.com/v6/compute/6567972",
+          "collectedAt": "2026-12-11"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 50.16,
+        "productivityScore": 25.42,
+        "scoreVersion": "ezconfig-vgpu-provisional-passmark-g3d-geekbench6-opencl-rtx4090-v1",
+        "calculatedAt": "2026-12-11"
+      }
+    },
+    "pricing": null,
+    "sources": [
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/specifications.html",
+        "fields": [
+          "name",
+          "specifications.executionUnits"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Intel",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "User-provided CPU research / Intel graphics IDs",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000005505/processors.html",
+        "fields": [
+          "specifications.maxClockMHz"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Benchmark publisher",
+        "url": "https://www.videocardbenchmark.net/gpu.php?gpu=Intel+UHD+Graphics+770&id=4473",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6567972",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Gaming reference publisher",
+        "url": "https://www.videocardbenchmark.net/index.php",
+        "fields": [
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      },
+      {
+        "publisher": "Primate Labs Geekbench Browser",
+        "url": "https://browser.geekbench.com/v6/compute/6864220",
+        "fields": [
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11"
+      }
+    ],
+    "updatedAt": "2026-12-11"
+  }
+]

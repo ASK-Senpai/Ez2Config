@@ -1,0 +1,14 @@
+[
+    { "id": "valorant", "name": "Valorant" },
+    { "id": "cs2", "name": "Counter-Strike 2" },
+    { "id": "fortnite", "name": "Fortnite" },
+    { "id": "gta-v-enhanced", "name": "GTA V Enhanced" },
+    { "id": "cyberpunk-2077", "name": "Cyberpunk 2077" },
+    { "id": "rdr2", "name": "Red Dead Redemption 2" },
+    { "id": "apex-legends", "name": "Apex Legends" },
+    { "id": "warzone", "name": "Call of Duty: Warzone" },
+    { "id": "forza-horizon-5", "name": "Forza Horizon 5" },
+    { "id": "black-myth-wukong", "name": "Black Myth: Wukong" },
+    { "id": "genshin-impact", "name": "Genshin Impact" },
+    { "id": "wuthering-waves", "name": "Wuthering Waves" }
+]

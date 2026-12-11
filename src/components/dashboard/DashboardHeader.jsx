@@ -1,7 +1,9 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { Menu, UserRound } from "lucide-react";
+import { Menu } from "lucide-react";
+
+import ProfileDropdown from "./ProfileDropdown";
 
 const pageTitles = {
   "/dashboard": "Dashboard",
@@ -21,56 +23,24 @@ export default function DashboardHeader({
   const title = pageTitles[pathname] || "EZConfig";
 
   return (
-    <header className="
-      sticky top-0 z-30
-      h-16 shrink-0
-      flex items-center justify-between
-      px-4 md:px-8
-      bg-background border-b border-border
-    ">
+    <header className="relative z-30 flex h-16 shrink-0 items-center justify-between border-b border-border bg-surface px-4 md:px-8">
 
       <div className="flex items-center gap-3">
-
         <button
           type="button"
           onClick={onOpenMenu}
-          aria-label="Open navigation"
-          className="md:hidden p-2 text-secondary"
+          aria-label="Open sidebar"
+          className="rounded-md p-2 text-secondary hover:bg-surface-elevated md:hidden"
         >
-          <Menu size={22} strokeWidth={1.7} />
+          <Menu size={22} />
         </button>
 
-        <h1 className="text-sm font-medium">
+        <h2 className="text-sm font-medium md:text-base">
           {title}
-        </h1>
-
+        </h2>
       </div>
 
-      <div className="flex items-center gap-3">
-
-        <div className="hidden sm:block text-right">
-          <p className="text-sm font-medium">
-            {user.name || "User"}
-          </p>
-
-          <p className="text-xs text-muted">
-            {user.email}
-          </p>
-        </div>
-
-        <div className="
-          w-9 h-9 rounded-full
-          bg-surface-elevated border border-border
-          flex items-center justify-center
-        ">
-          <UserRound
-            size={18}
-            strokeWidth={1.7}
-            className="text-secondary"
-          />
-        </div>
-
-      </div>
+      <ProfileDropdown user={user} />
 
     </header>
   );

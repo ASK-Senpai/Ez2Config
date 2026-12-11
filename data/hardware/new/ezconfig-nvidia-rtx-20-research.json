@@ -1,0 +1,1234 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2060-6gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2060 6GB",
+    "model": "RTX 2060 6GB",
+    "nameLowercase": "nvidia geforce rtx 2060 6gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2060",
+      "6gb"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 6,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 336,
+      "boardPowerWatts": 160,
+      "recommendedPsuWatts": 500,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 36.0,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1615.0,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 168,
+            "variantSpecific": false,
+            "note": "Public submission median, not controlled test. RTX 2060 device name does not distinguish 6GB and 12GB variants; shared provisional productivity score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 360.0,
+        "productivityScore": 129.25,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "INNO3D GeForce RTX 2060 Twin X2 OC 6GB",
+          "price": 23399,
+          "url": "https://elitehubs.com/products/inno3d-geforce-rtx-2060-twin-x2-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/inno3d-geforce-rtx-2060-twin-x2-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2060-12gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2060 12GB",
+    "model": "RTX 2060 12GB",
+    "nameLowercase": "nvidia geforce rtx 2060 12gb",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2060",
+      "12gb"
+    ],
+    "launchYear": 2021,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 12,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 192,
+      "memoryBandwidthGBps": 336,
+      "boardPowerWatts": 185,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 36.0,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": false,
+            "device": "RTX 2060 6GB",
+            "note": "Anchor only; not a direct measurement of 12GB variant"
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "techspot-raster-variant-comparison",
+          "testVersion": "2021-12-29",
+          "metric": "relativePerformanceUplift",
+          "value": 4,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "games": 12,
+            "reference": "RTX 2060 6GB",
+            "note": "Approximate published uplift; multiplying anchor by 1.04 is a provisional cross-suite estimate, not direct measurement"
+          },
+          "sourceUrl": "https://www.techspot.com/review/2390-nvidia-geforce-rtx-2060-12gb/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 1615.0,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 168,
+            "variantSpecific": false,
+            "note": "Public submission median, not controlled test. RTX 2060 device name does not distinguish 6GB and 12GB variants; shared provisional productivity score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 374.4,
+        "productivityScore": 129.25,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2-variant-provisional",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "Vedant Computers",
+          "productName": "MSI GeForce RTX 2060 Ventus 12G OC 12GB",
+          "price": 41900,
+          "url": "https://www.vedantcomputers.com/msi-geforce-rtx-2060-ventus-12g-oc-12gb-gddr6-graphics-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Vedant Computers",
+        "url": "https://www.vedantcomputers.com/msi-geforce-rtx-2060-ventus-12g-oc-12gb-gddr6-graphics-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "TechSpot",
+        "url": "https://www.techspot.com/review/2390-nvidia-geforce-rtx-2060-12gb/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "GIGABYTE",
+        "url": "https://www.gigabyte.com/us/Graphics-Card/GV-N2060D6-12GD/sp",
+        "fields": [
+          "specifications.memoryBandwidthGBps",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2060-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2060 Super",
+    "model": "RTX 2060 Super",
+    "nameLowercase": "nvidia geforce rtx 2060 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2060",
+      "super"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 175,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 42.5,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2083.57,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 109,
+            "variantSpecific": false,
+            "note": "Public submission median, not controlled test. RTX 2060 device name does not distinguish 6GB and 12GB variants; shared provisional productivity score."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 425.0,
+        "productivityScore": 166.75,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GALAX GeForce RTX 2060 Super EX White (1-Click OC) 8GB",
+          "price": 26564,
+          "url": "https://elitehubs.com/products/galax-rtx-2060-super-ex-white-1-click-oc-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/galax-rtx-2060-super-ex-white-1-click-oc-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2070",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2070",
+    "model": "RTX 2070",
+    "nameLowercase": "nvidia geforce rtx 2070",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2070"
+    ],
+    "launchYear": 2018,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 185,
+      "recommendedPsuWatts": 550,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 45.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2155.05,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 66,
+            "variantSpecific": true,
+            "note": "Public submission median; systems not standardized."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 453.0,
+        "productivityScore": 172.47,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "MSI GeForce RTX 2070 Ventus 8GB",
+          "price": 38499,
+          "url": "https://elitehubs.com/products/msi-geforce-rtx-2070-ventus-8gb-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/msi-geforce-rtx-2070-ventus-8gb-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2070-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2070 Super",
+    "model": "RTX 2070 Super",
+    "nameLowercase": "nvidia geforce rtx 2070 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2070",
+      "super"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 215,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 50.3,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2279.51,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 104,
+            "variantSpecific": true,
+            "note": "Public submission median; systems not standardized."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 503.0,
+        "productivityScore": 182.43,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GALAX GeForce RTX 2070 Super Blower 8GB",
+          "price": 49102,
+          "url": "https://elitehubs.com/products/galax-rtx-2070-super-blower-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/galax-rtx-2070-super-blower-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2080",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2080",
+    "model": "RTX 2080",
+    "nameLowercase": "nvidia geforce rtx 2080",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2080"
+    ],
+    "launchYear": 2018,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 448,
+      "boardPowerWatts": 225,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 53.5,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2292.64,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 41,
+            "variantSpecific": true,
+            "note": "Public submission median; systems not standardized."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 535.0,
+        "productivityScore": 183.48,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GIGABYTE GeForce RTX 2080 Windforce OC 8GB",
+          "price": 63030,
+          "url": "https://elitehubs.com/products/gigabyte-geforce-rtx-2080-windforce-oc-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/gigabyte-geforce-rtx-2080-windforce-oc-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2080-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2080 Super",
+    "model": "RTX 2080 Super",
+    "nameLowercase": "nvidia geforce rtx 2080 super",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2080",
+      "super"
+    ],
+    "launchYear": 2019,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 8,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 256,
+      "memoryBandwidthGBps": 496,
+      "boardPowerWatts": 250,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 55.8,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2330.04,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 40,
+            "variantSpecific": true,
+            "note": "Public submission median; systems not standardized."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 558.0,
+        "productivityScore": 186.48,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GALAX GeForce RTX 2080 Super Work The Frames Edition 8GB",
+          "price": 84053,
+          "url": "https://elitehubs.com/products/galax-rtx-2080-super-work-the-frames-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/galax-rtx-2080-super-work-the-frames-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "nvidia-rtx-2080-ti",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "name": "NVIDIA GeForce RTX 2080 Ti",
+    "model": "RTX 2080 Ti",
+    "nameLowercase": "nvidia geforce rtx 2080 ti",
+    "searchTokens": [
+      "nvidia",
+      "geforce",
+      "rtx",
+      "2080",
+      "ti"
+    ],
+    "launchYear": 2018,
+    "marketStatus": "unknown",
+    "specifications": {
+      "architecture": "Turing",
+      "vramGB": 11,
+      "memoryType": "GDDR6",
+      "memoryBusBits": 352,
+      "memoryBandwidthGBps": 616,
+      "boardPowerWatts": 260,
+      "recommendedPsuWatts": 650,
+      "pcieGeneration": 3,
+      "pcieLanes": 16,
+      "rayTracingSupport": true,
+      "upscalingTechnologies": [
+        "DLSS"
+      ]
+    },
+    "benchmarks": {
+      "measurements": [
+        {
+          "testId": "tom-hardware-raster",
+          "testVersion": "2022-2024",
+          "metric": "relativeGamingPerformance",
+          "value": 62.5,
+          "unit": "percent",
+          "testConfiguration": {
+            "resolution": "1080p",
+            "preset": "Ultra",
+            "reference": "RTX 4090",
+            "games": 8,
+            "variantSpecific": true
+          },
+          "sourceUrl": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        },
+        {
+          "testId": "blender-cycles",
+          "testVersion": "4.5.0",
+          "metric": "renderingThroughput",
+          "value": 2840.49,
+          "unit": "samples/min",
+          "testConfiguration": {
+            "backend": "OPTIX",
+            "reference": "RTX 4090",
+            "referenceScore": 12495.07,
+            "referenceSampleCount": 526,
+            "sampleCount": 136,
+            "variantSpecific": true,
+            "note": "Public submission median; systems not standardized."
+          },
+          "sourceUrl": "https://lessworklab.com/gpu-ladder/",
+          "collectedAt": "2026-12-11T00:00:00Z"
+        }
+      ],
+      "normalized": {
+        "gamingScore": 625.0,
+        "productivityScore": 227.33,
+        "scoreVersion": "tom-raster-2022-24-blender-4.5.0-4090-research-v2",
+        "calculatedAt": "2026-12-11T00:00:00Z"
+      }
+    },
+    "pricing": {
+      "currency": "INR",
+      "minPrice": null,
+      "maxPrice": null,
+      "availability": "out_of_stock",
+      "lastCheckedAt": "2026-12-11T00:00:00Z",
+      "offers": [
+        {
+          "retailer": "EliteHubs",
+          "productName": "GALAX GeForce RTX 2080 Ti Blower Edition 11GB",
+          "price": 95000,
+          "url": "https://elitehubs.com/products/galax-rtx-2080ti-blower-graphic-card",
+          "availability": "out_of_stock",
+          "checkedAt": "2026-12-11T00:00:00Z"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NVIDIA",
+        "url": "https://www.nvidia.com/en-in/geforce/graphics-cards/compare/",
+        "fields": [
+          "specifications.architecture",
+          "specifications.vramGB",
+          "specifications.memoryType",
+          "specifications.memoryBusBits",
+          "specifications.boardPowerWatts",
+          "specifications.recommendedPsuWatts",
+          "specifications.pcieGeneration",
+          "specifications.rayTracingSupport",
+          "specifications.upscalingTechnologies"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.gamingScore",
+          "specifications.memoryBandwidthGBps"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "LessWork Lab / Blender Open Data",
+        "url": "https://lessworklab.com/gpu-ladder/",
+        "fields": [
+          "benchmarks.measurements",
+          "benchmarks.normalized.productivityScore"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "EliteHubs",
+        "url": "https://elitehubs.com/products/galax-rtx-2080ti-blower-graphic-card",
+        "fields": [
+          "pricing.offers",
+          "pricing.availability"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      },
+      {
+        "publisher": "Wikipedia / GeForce RTX 20 series",
+        "url": "https://en.wikipedia.org/wiki/GeForce_RTX_20_series",
+        "fields": [
+          "launchYear",
+          "specifications.pcieLanes"
+        ],
+        "verifiedAt": "2026-12-11T00:00:00Z"
+      }
+    ],
+    "updatedAt": "2026-12-11T00:00:00Z"
+  }
+]
