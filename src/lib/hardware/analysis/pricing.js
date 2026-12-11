@@ -1,5 +1,5 @@
 import { isPositive, getScore } from "./common.js";
-import { availableOffers, summarizeBuildValue } from "./value.js";
+import { availableOffers, recordedPriceRange, summarizeBuildValue } from "./value.js";
 
 const categories = [
     "cpu",
@@ -39,8 +39,7 @@ export function canonicalRetailer(name) {
 function analyzeComponent(component) {
     const pricing = component.pricing ?? {};
     const offers = availableOffers(component);
-    const minPrice = offers[0]?.price ?? null;
-    const maxPrice = offers.at(-1)?.price ?? null;
+    const { minPrice, maxPrice } = recordedPriceRange(component, offers);
     const recordedOffers = (pricing.offers ?? []).map((offer) => ({
         ...offer, retailer: canonicalRetailer(offer.retailer)
     }));
@@ -52,6 +51,7 @@ function analyzeComponent(component) {
         minPrice,
         maxPrice,
         availability: pricing.availability ?? "unknown",
+        priceSummaryOnly: pricing.basis === "recorded-in-stock-summary",
         bestOffer: offers[0] ?? null,
         recordedOffers,
         availableOffers: recordedOffers.filter((offer) => offer.availability === "in-stock"),

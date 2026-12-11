@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 import { cache } from "react";
-import { componentValueRatings, createValueDistribution } from "@/lib/hardware/analysis/value";
+import { componentValueRatings, createValueDistribution, summarizeRecordedPrices } from "@/lib/hardware/analysis/value";
 import { publicComponent } from "@/lib/hardware/catalogue-projection.mjs";
 import { firestoreHardware, hardwareProvider } from "@/server/repositories/hardware.repository";
 
@@ -72,7 +72,7 @@ function projectHardware(item, research, restricted = false) {
     if (restricted) {
         const { normalized, sources } = licensedCpuData(item);
         component.benchmarks = { normalized };
-        component.pricing = { currency: "INR", minPrice: null, maxPrice: null, availability: "unknown", offers: [] };
+        component.pricing = summarizeRecordedPrices(component);
         return { ...component, sources, approvedForProduction: false, researchRestricted: true };
     }
     if (!research && item.approvedForProduction !== false) return component;

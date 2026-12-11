@@ -9,9 +9,33 @@ export function availableOffers(component) {
         offer.availability === "in-stock" && isPositive(offer.price)).sort((a, b) => a.price - b.price);
 }
 
+export function recordedPriceRange(component, offers = availableOffers(component)) {
+    if (offers.length) return { minPrice: offers[0].price, maxPrice: offers.at(-1).price };
+    const pricing = component?.pricing;
+    if (pricing?.basis !== "recorded-in-stock-summary" || pricing.currency !== "INR"
+        || pricing.availability !== "in-stock" || !isPositive(pricing.minPrice)) {
+        return { minPrice: null, maxPrice: null };
+    }
+    return {
+        minPrice: pricing.minPrice,
+        maxPrice: isPositive(pricing.maxPrice) && pricing.maxPrice >= pricing.minPrice
+            ? pricing.maxPrice : pricing.minPrice
+    };
+}
+
+export function summarizeRecordedPrices(component) {
+    const { minPrice, maxPrice } = recordedPriceRange(component);
+    return {
+        currency: "INR", minPrice, maxPrice,
+        availability: minPrice !== null ? "in-stock" : "unknown",
+        basis: "recorded-in-stock-summary",
+        offers: []
+    };
+}
+
 function efficiency(component, metric) {
     const score = getScore(component, metric + "Score");
-    const price = availableOffers(component)[0]?.price;
+    const { minPrice: price } = recordedPriceRange(component);
     return score !== null && isPositive(price) ? score / price * 1000 : null;
 }
 

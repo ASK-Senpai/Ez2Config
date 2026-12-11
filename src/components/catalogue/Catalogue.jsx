@@ -156,7 +156,7 @@ export function ComponentDetails({ item, related }) {
             <div>{item.category === "vgpu" ? <Link href={`/components/cpu?igpu=${item.id}`} className={link}>View Compatible Processors</Link>
                 : <AddToBuild category={item.category} id={item.id} />}</div>
         </header>
-        {item.researchRestricted && <p className="text-sm text-muted">Pending research scores and retailer observations are private.</p>}
+        {item.researchRestricted && <p className="text-sm text-muted">Prices are recorded estimates. Retailer listings and restricted benchmark data are private.</p>}
         <section className={card}><h2 className="mb-3 font-semibold">Overview</h2>
             <p className="text-sm text-secondary">{getComponentSpecificationSummary(item.category, item.specifications).join(" · ") || "No summary specifications available."}</p>
         </section>

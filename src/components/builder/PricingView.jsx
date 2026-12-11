@@ -87,7 +87,9 @@ export default function PricingView({ pricing }) {
                             <p className="text-xs text-muted">{retailer.pricedComponents}/{retailer.selectedComponents} selected parts · {retailer.complete ? "Complete coverage" : "Partial subtotal"}</p>
                         </article>)}
                     </div>
-                ) : <p className="text-sm text-muted">No reported in-stock offers.</p>}
+                ) : <p className="text-sm text-muted">{pricing.components.some((item) => item.priceSummaryOnly)
+                    ? "Retailer listings are private."
+                    : "No reported in-stock offers."}</p>}
             </section>
             <section>
                 <h3 className="mb-3 font-medium">Component Prices</h3>
