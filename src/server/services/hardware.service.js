@@ -5,8 +5,11 @@ import path from "node:path";
 
 import { cache } from "react";
 import { componentValueRatings, createValueDistribution, summarizeRecordedPrices } from "@/lib/hardware/analysis/value";
-import { publicComponent } from "@/lib/hardware/catalogue-projection.mjs";
+import { projectBenchmarkMeasurements, publicComponent } from "@/lib/hardware/catalogue-projection.mjs";
 import { firestoreHardware, hardwareProvider } from "@/server/repositories/hardware.repository";
+import {
+    activeGraphicsRelease, graphicsBenchmarkSources, graphicsCategories, hasApprovedGraphicsBenchmarks
+} from "@/server/repositories/graphics-benchmark-release";
 
 export const categories = [
     "cpu",
@@ -44,7 +47,7 @@ function licensedCpuData(item) {
     if (original?.scoreVersion === licensedCpuMethods.productivity
         && item.benchmarks.measurements?.length
         && item.benchmarks.measurements.every((entry) => entry.testConfiguration?.sourceId === "blender-open-data"
-            && entry.sourceUrl.startsWith("https://opendata.blender.org/"))) {
+            && entry.sourceUrl?.startsWith("https://opendata.blender.org/"))) {
         normalized.productivityScore = original.productivityScore;
         normalized.productivityScoreVersion = licensedCpuMethods.productivity;
         sources.push({ publisher: "Blender Open Data · CC0 1.0", url: "https://opendata.blender.org/download/", verifiedAt: null });
@@ -67,31 +70,45 @@ async function loadResearch() {
     return researchPromise;
 }
 
-function projectHardware(item, research, restricted = false) {
-    const component = publicComponent(item, null);
-    if (restricted) {
-        const { normalized, sources } = licensedCpuData(item);
-        component.benchmarks = { normalized };
-        component.pricing = summarizeRecordedPrices(component);
-        return { ...component, sources, approvedForProduction: false, researchRestricted: true };
-    }
-    if (!research && item.approvedForProduction !== false) return component;
-
-    const gamingIndex = research?.gamingIndices[item.id] ?? item.gamingIndex;
+function projectHardware(item, research, restricted, metadata, researchMode) {
+    const approvedGraphics = restricted && hasApprovedGraphicsBenchmarks(item, metadata);
+    const researchBenchmarks = restricted && researchMode && !approvedGraphics
+        && (item.category === "cpu" || graphicsCategories.includes(item.category));
+    const component = publicComponent(item, null, {
+        includeMeasurements: !restricted || approvedGraphics || researchBenchmarks
+    });
+    const gamingIndex = research?.gamingIndices?.[item.id] ?? item.gamingIndex;
     const normalized = component.benchmarks.normalized;
-    if (normalized.scoreVersion) {
-        // Existing consumers compare one version key for both metrics.
-        // Require both research methods to match before treating scores as comparable.
-        normalized.scoreVersion = JSON.stringify([
-            "research", normalized.scoreVersion, gamingIndex?.scoreVersion ?? null
-        ]);
-        normalized.productivityScoreVersion = item.benchmarks.normalized.scoreVersion;
-        normalized.gamingScoreVersion = gamingIndex?.scoreVersion ?? item.benchmarks.normalized.scoreVersion;
+    if (gamingIndex?.scoreVersion && !normalized.gamingScoreVersion
+        && gamingIndex.normalizedValue === normalized.gamingScore) {
+        normalized.gamingScoreVersion = gamingIndex.scoreVersion;
+    }
+    if (restricted) {
+        component.pricing = summarizeRecordedPrices(component);
+        if (approvedGraphics || researchBenchmarks) {
+            const sources = new Map(graphicsBenchmarkSources(item).map((source) => [source.url, source]));
+            for (const { testId, sourceUrl } of component.benchmarks.measurements) {
+                if (sourceUrl && !sources.has(sourceUrl)) sources.set(sourceUrl, { publisher: testId, url: sourceUrl });
+            }
+            return { ...component, approvedForProduction: false, researchRestricted: true,
+                researchBenchmarks, sources: [...sources.values()] };
+        }
+        const { normalized, sources } = licensedCpuData(item);
+        component.benchmarks = {
+            normalized,
+            ...(normalized.productivityScore != null ? { measurements: projectBenchmarkMeasurements(item) } : {})
+        };
+        return { ...component, sources, approvedForProduction: false, researchRestricted: true };
     }
     return {
         ...component,
-        approvedForProduction: false
+        ...(research && item.category === "cpu" ? { researchBenchmarks: true } : {}),
+        approvedForProduction: research ? false : item.approvedForProduction ?? null
     };
+}
+
+function isResearchRestricted(category, metadata) {
+    return metadata ? metadata.visibility === "private-research" : graphicsCategories.includes(category);
 }
 
 async function loadCategory(category) {
@@ -104,8 +121,7 @@ async function loadCategory(category) {
         return {
             records: await firestoreHardware.listCategory(category, metadata),
             selectableMotherboardIds: new Set(metadata.activeMotherboardIds),
-            research: null, version: metadata.version,
-            restricted: metadata.visibility === "private-research" && process.env.NODE_ENV !== "development"
+            research: null, version: metadata.version, metadata
         };
     }
 
@@ -208,14 +224,18 @@ const projectedCategories = new Map();
 
 export const getCatalogueCategory = cache(async function getCatalogueCategory(category) {
     const loaded = await loadCategory(category);
+    const restricted = isResearchRestricted(category, loaded.metadata);
+    const researchMode = process.env.HARDWARE_RESEARCH_MODE === "true";
     const version = loaded.version ?? "local-final-v2";
+    const releaseId = activeGraphicsRelease(loaded.metadata)?.id ?? null;
     const previous = projectedCategories.get(category);
-    if (previous?.version === version && previous.restricted === loaded.restricted) return previous.records;
+    if (previous?.version === version && previous.restricted === restricted && previous.researchMode === researchMode
+        && previous.releaseId === releaseId) return previous.records;
 
     const rows = loaded.records.filter((item) =>
         category === "vgpu" ? item.category === category : isSelectable(item, category, loaded.selectableMotherboardIds));
     const records = rows.map((item) => ({
-        ...projectHardware(item, loaded.research, loaded.restricted),
+        ...projectHardware(item, loaded.research, restricted, loaded.metadata, researchMode),
         launchYear: item.launchYear ?? null,
         searchTokens: item.searchTokens ?? []
     }));
@@ -223,13 +243,37 @@ export const getCatalogueCategory = cache(async function getCatalogueCategory(ca
         const references = createValueDistribution(records);
         for (const item of records) item.valueRatings = componentValueRatings(item, references, version);
     }
-    projectedCategories.set(category, { version, restricted: loaded.restricted, records });
+    projectedCategories.set(category, { version, restricted, researchMode, releaseId, records });
     return records;
 });
 
 export async function getHardwareById(category, id) {
     if (!categories.includes(category) || typeof id !== "string" || !/^[a-z0-9-]{1,150}$/.test(id)) return null;
     return (await getCatalogueCategory(category)).find((item) => item.id === id) ?? null;
+}
+
+// Resolve selected records without building the full category value distribution.
+export async function getSelectedHardwareById(category, id, catalogue = null) {
+    if (!categories.includes(category) || typeof id !== "string" || !/^[a-z0-9-]{1,150}$/.test(id)) return null;
+
+    let item;
+    let research;
+    let metadata;
+    if (hardwareProvider() === "firestore") {
+        metadata = catalogue ?? await firestoreHardware.getCatalogueMetadata();
+        item = await firestoreHardware.getHardwareById(category, id, metadata);
+    } else {
+        const loaded = await loadCategory(category);
+        item = loaded.records.find((record) => record.id === id &&
+            (category === "vgpu" ? record.category === category
+                : isSelectable(record, category, loaded.selectableMotherboardIds)));
+        research = loaded.research;
+    }
+    if (!item) return null;
+
+    const restricted = isResearchRestricted(category, metadata);
+    const projected = projectHardware(item, research, restricted, metadata, process.env.HARDWARE_RESEARCH_MODE === "true");
+    return { ...projected, launchYear: item.launchYear ?? null, sources: projected.sources ?? item.sources ?? [] };
 }
 
 export async function getCatalogueComponentDetails(category, id) {

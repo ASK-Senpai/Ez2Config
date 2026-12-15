@@ -12,6 +12,7 @@ import RecentBuilds from "./RecentBuilds";
 export default function DashboardOverview({
   user,
   builds,
+  buildsUnavailable,
   buildCount = builds.length,
 }) {
   const firstName = user.name?.trim().split(" ")[0] || "User";
@@ -81,9 +82,8 @@ export default function DashboardOverview({
       </section>
 
       {/* Saved builds */}
-      <RecentBuilds builds={builds} />
+      <RecentBuilds builds={builds} retryHref={buildsUnavailable ? "/dashboard" : null} />
 
-      {/* Upcoming tools */}
       <section>
 
         <h2 className="text-lg font-medium mb-5">
@@ -113,7 +113,7 @@ export default function DashboardOverview({
             </div>
 
             <span className="text-xs text-muted shrink-0">
-              <Link href="/compare" className="text-xs text-accent hover:underline">Compare builds</Link>
+              <Link href="/components" className="text-xs text-accent hover:underline">Explore Components</Link>
             </span>
           </div>
 
@@ -138,7 +138,7 @@ export default function DashboardOverview({
             </div>
 
             <span className="text-xs text-muted shrink-0">
-              Coming soon
+              <Link href="/compare" className="text-xs text-accent hover:underline">Compare Builds</Link>
             </span>
           </div>
 

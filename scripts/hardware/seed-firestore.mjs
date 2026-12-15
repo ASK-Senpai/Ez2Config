@@ -86,7 +86,7 @@ export async function planSeed(version) {
                 `Invalid, duplicate or unapproved offer: ${record.id}`);
                 offerKeys.add(key);
             }
-            const projected = publicComponent(record, approved);
+            const projected = publicComponent(record, approved, { includeMeasurements: true });
             const sourceIds = new Set(record.benchmarks?.measurements.map(
                 (measurement) => measurement.testConfiguration.sourceId
             ));
@@ -268,7 +268,7 @@ async function applyResearch(project, plan) {
     console.log(JSON.stringify({ project, counts, supportCount, version: plan.metadata.version, visibility: plan.metadata.visibility }, null, 2));
 }
 
-function projectFromEnvironment() {
+export function projectFromEnvironment() {
     for (const file of [".env.local", ".env"]) {
         try {
             process.loadEnvFile(new URL(file, root));

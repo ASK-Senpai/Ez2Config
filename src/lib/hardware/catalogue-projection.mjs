@@ -118,7 +118,25 @@ function projectOffers(offers) {
         });
 }
 
-export function publicComponent(item, approvedOffers) {
+export function projectBenchmarkMeasurements(item) {
+    const fields = ["resolution", "preset", "reference", "referenceScore", "referenceFPS",
+        "referenceHardwareId", "referenceValue", "estimateFactor", "backend", "games", "sampleCount",
+        "referenceSampleCount", "variantSpecific", "device", "note"];
+    return (Array.isArray(item.benchmarks?.measurements) ? item.benchmarks.measurements : [])
+        .filter((entry) => typeof entry.testId === "string" && Number.isFinite(entry.value))
+        .slice(0, 8)
+        .map(({ metric, testId, testVersion, value, unit, testConfiguration, sourceUrl }) => ({
+            metric, testId, testVersion: testVersion ?? null, value, unit,
+            sourceUrl: typeof sourceUrl === "string" && sourceUrl.startsWith("https://") ? sourceUrl : null,
+            testConfiguration: Object.fromEntries(fields.flatMap((field) => {
+                const setting = testConfiguration?.[field];
+                if (typeof setting === "string") return [[field, setting.slice(0, 200)]];
+                return typeof setting === "boolean" || Number.isFinite(setting) ? [[field, setting]] : [];
+            }))
+        }));
+}
+
+export function publicComponent(item, approvedOffers, { includeMeasurements = false } = {}) {
     const normalized = item.benchmarks?.normalized;
     const retainedOffers = (item.pricing?.offers ?? []).filter((offer) =>
         approvedOffers === null || approvedOffers.has(priceApprovalKey({
@@ -136,10 +154,13 @@ export function publicComponent(item, approvedOffers) {
         model: item.model,
         specifications: publicSpecifications(item),
         benchmarks: {
+            ...(includeMeasurements ? { measurements: projectBenchmarkMeasurements(item) } : {}),
             normalized: normalized ? {
                 gamingScore: normalized.gamingScore ?? null,
                 productivityScore: normalized.productivityScore ?? null,
                 scoreVersion: normalized.scoreVersion ?? null,
+                gamingScoreVersion: normalized.gamingScoreVersion ?? null,
+                productivityScoreVersion: normalized.productivityScoreVersion ?? null,
                 calculatedAt: normalized.calculatedAt ?? null
             } : {}
         },

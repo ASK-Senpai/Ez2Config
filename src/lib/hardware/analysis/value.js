@@ -1,5 +1,5 @@
-import { getRating, getScore, isPositive } from "./common.js";
-import { getMetricVersion } from "./ratings.js";
+import { getRating, isPositive } from "./common.js";
+import { resolveBenchmark } from "./ratings.js";
 import { ratingPolicy, weightedRating } from "./rating-policy.js";
 
 export const valueMetrics = ["gaming", "productivity"];
@@ -33,23 +33,21 @@ export function summarizeRecordedPrices(component) {
     };
 }
 
-function efficiency(component, metric) {
-    const score = getScore(component, metric + "Score");
+function efficiency(component, benchmark) {
     const { minPrice: price } = recordedPriceRange(component);
-    return score !== null && isPositive(price) ? score / price * 1000 : null;
+    return benchmark.available && isPositive(price) ? benchmark.relativePercent / price * 1000 : null;
 }
 
-function groupKey(component, metric) {
-    const method = getMetricVersion(component, metric);
-    return ["cpu", "gpu"].includes(component?.category) && method
-        ? JSON.stringify([component.category, metric, method]) : null;
+function groupKey(component, benchmark) {
+    return ["cpu", "gpu"].includes(component?.category) ? benchmark.comparisonKey : null;
 }
 
 export function createValueDistribution(components) {
     const groups = new Map();
     for (const component of components) for (const metric of valueMetrics) {
-        const key = groupKey(component, metric);
-        const value = efficiency(component, metric);
+        const benchmark = resolveBenchmark(component, metric);
+        const key = groupKey(component, benchmark);
+        const value = efficiency(component, benchmark);
         if (key && value !== null) {
             if (!groups.has(key)) groups.set(key, []);
             groups.get(key).push(value);
@@ -60,9 +58,10 @@ export function createValueDistribution(components) {
 
 export function componentValueRatings(component, groups, version) {
     const ratings = Object.fromEntries(valueMetrics.map((metric) => {
-        const key = groupKey(component, metric);
+        const benchmark = resolveBenchmark(component, metric);
+        const key = groupKey(component, benchmark);
         const peers = groups.get(key) ?? [];
-        const value = efficiency(component, metric);
+        const value = efficiency(component, benchmark);
         const score = peers.length >= 5 && value !== null
             ? Math.min(99, Math.round(peers.reduce((sum, peer) =>
                 sum + (peer < value ? 1 : peer === value ? 0.5 : 0), 0) / peers.length * 100))

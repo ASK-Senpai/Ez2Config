@@ -207,7 +207,9 @@ export default function BuildComparison() {
     }, [active, first, second, request]);
     const shown = active && result?.request === request ? result : null;
     const reports = useMemo(() => shown?.reports?.map((report) => ({
-        ...report, analysis: analyzeBuild(report.components, report.integratedGraphics, options)
+        ...report, analysis: analyzeBuild(report.components, report.integratedGraphics, {
+            ...options, compatibility: report.compatibility
+        })
     })), [shown, options]);
     return <main className="mx-auto max-w-6xl space-y-5">
         <header><h1 className="text-2xl font-semibold">Compare Builds</h1><p className="mt-1 text-sm text-secondary">Compare current hardware, recorded prices and compatibility under the same analysis settings.</p></header>

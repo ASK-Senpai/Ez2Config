@@ -4,9 +4,9 @@ import {
     isPositive,
     clamp,
     getRating,
-    getScore,
     getEffectiveGPU
 } from "./common";
+import { resolveBenchmark } from "./ratings.js";
 
 const labels = {
     cores: "CPU cores",
@@ -143,9 +143,11 @@ export function analyzeApplications(build, integratedGraphics) {
 
         // Productivity benchmarks remain separate from workload suitability ratings.
         if (profile.id === "blender") {
+            const cpuRating = resolveBenchmark(build.cpu, "productivity");
+            const gpuRating = resolveBenchmark(gpu, "productivity");
             result.productivityReference = {
-                cpu: getScore(build.cpu, "productivityScore"),
-                gpu: getScore(gpu, "productivityScore")
+                cpu: cpuRating.available ? cpuRating.benchmarkScore : null,
+                gpu: gpuRating.available ? gpuRating.benchmarkScore : null
             };
         }
 

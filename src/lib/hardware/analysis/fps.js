@@ -3,10 +3,9 @@ import calibration from "./game-calibration.json" with { type: "json" };
 
 import {
     isPositive,
-    getScore,
     getEffectiveGPU
 } from "./common.js";
-import { getMetricVersion } from "./ratings.js";
+import { benchmarkUnavailableMessage, resolveBenchmark } from "./ratings.js";
 import { getGameReference } from "./game-references.js";
 
 export const resolutions = [
@@ -98,10 +97,10 @@ export function estimateFPS(
     }
 
     const ramGB = build.ram.specifications?.capacityGB;
-    const cpuScore = getScore(build.cpu, "gamingScore");
-    const gpuScore = getScore(gpu, "gamingScore");
-    const cpuVersion = getMetricVersion(build.cpu, "gaming");
-    const gpuVersion = getMetricVersion(gpu, "gaming");
+    const cpuBenchmark = resolveBenchmark(build.cpu, "gaming");
+    const gpuBenchmark = resolveBenchmark(gpu, "gaming");
+    const { benchmarkScore: cpuScore, benchmarkVersion: cpuVersion } = cpuBenchmark;
+    const { benchmarkScore: gpuScore, benchmarkVersion: gpuVersion } = gpuBenchmark;
 
     const matching = references.filter((entry) =>
         entry.approved === true &&
@@ -155,13 +154,14 @@ export function estimateFPS(
         : null;
 
     if (
-        !isPositive(cpuScore) ||
-        !isPositive(gpuScore) ||
+        !cpuBenchmark.available ||
+        !gpuBenchmark.available ||
         !cpuVersion ||
         !gpuVersion
     ) {
         return unavailable(
-            blockedReason ?? "Gaming benchmark data is unavailable."
+            blockedReason ?? benchmarkUnavailableMessage(cpuBenchmark.reason ?? gpuBenchmark.reason)
+                ?? "Gaming benchmark data is unavailable."
         );
     }
 

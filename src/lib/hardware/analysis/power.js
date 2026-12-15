@@ -6,7 +6,7 @@ const standardPSUSizes = [
     1300, 1500, 1600, 2000
 ];
 
-export function analyzePower(build) {
+export function analyzePower(build, quantities = {}) {
     const cpu = build.cpu?.specifications;
     const gpu = build.gpu?.specifications;
     const ram = build.ram?.specifications;
@@ -71,9 +71,9 @@ export function analyzePower(build) {
         const type = String(storage?.storageType ?? "").toLowerCase();
 
         if (type.includes("hdd")) {
-            add("Storage", 15, "allowance");
+            add("Storage", 15 * (quantities.storage ?? 1), "allowance");
         } else if (type.includes("ssd")) {
-            add("Storage", 10, "allowance");
+            add("Storage", 10 * (quantities.storage ?? 1), "allowance");
         } else {
             missing.push("Storage type");
         }

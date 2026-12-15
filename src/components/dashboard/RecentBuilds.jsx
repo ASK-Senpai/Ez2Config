@@ -11,6 +11,7 @@ export default function RecentBuilds({
   builds = [],
   showViewAll = true,
   title = "Recent builds",
+  retryHref = null,
 }) {
   return (
     <section>
@@ -20,7 +21,7 @@ export default function RecentBuilds({
           {title}
         </h2>
 
-        {showViewAll && builds.length > 0 && (
+        {showViewAll && (builds.length > 0 || retryHref) && (
           <Link
             href="/builds"
             className="inline-flex items-center gap-2
@@ -33,7 +34,16 @@ export default function RecentBuilds({
         )}
       </div>
 
-      {builds.length === 0 ? (
+      {retryHref && (
+        <div className="mb-4 flex flex-wrap items-center gap-3 text-sm">
+          <p role="alert" className="text-error">Unable to load {builds.length ? "all recent builds" : "builds"}.</p>
+          <form action={retryHref}>
+            <button type="submit" className="text-accent hover:underline">Retry</button>
+          </form>
+        </div>
+      )}
+
+      {builds.length === 0 && !retryHref && (
 
         /* Empty state */
         <div className="
@@ -63,8 +73,9 @@ export default function RecentBuilds({
           </Link>
         </div>
 
-      ) : (
+      )}
 
+      {builds.length > 0 && (
         /* Saved builds list */
         <div className="border border-border rounded-lg">
 

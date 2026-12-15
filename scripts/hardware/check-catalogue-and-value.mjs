@@ -8,12 +8,24 @@ import { filterCatalogue, formatSpecification } from "../../src/lib/hardware/cat
 import { formatPrice } from "../../src/lib/hardware/builder.js";
 
 const offer = (price, retailer = "MDComputers", availability = "in-stock") => ({ price, retailer, availability });
-function part(category, index, price, method = "reference-method") {
+const cpuGamingMethod = "fpshq-cpu-gaming-2026.10.10-div10-v1";
+const cpuProductivityMethod = "blender-cycles-4.5.0-cpu-v1-c6ff025790e6-a2eb802906-amd-ryzen-7800x3d";
+const gpuMethod = "tom-raster-2022-24-blender-4.5.0-4090-research-v2";
+
+function part(category, index, price, method = category === "cpu" ? cpuProductivityMethod : gpuMethod) {
+    const normalized = { gamingScore: 10 * index, productivityScore: 20 * index, scoreVersion: method };
+    if (category === "cpu" && method === cpuProductivityMethod) normalized.gamingScoreVersion = cpuGamingMethod;
+    const measurements = category === "gpu" ? [
+        { testId: "tom-hardware-raster", testVersion: "2022-2024", metric: "relativeGamingPerformance", value: index,
+            unit: "percent", testConfiguration: { resolution: "1080p", preset: "Ultra", reference: "RTX 4090" } },
+        { testId: "blender-cycles", testVersion: "4.5.0", metric: "renderingThroughput", value: index * 12495.07 / 50,
+            unit: "samples/min", testConfiguration: { backend: "OPTIX", reference: "RTX 4090", referenceScore: 12495.07 } }
+    ] : [];
     return {
         id: category + "-" + index, category, brand: "Test", name: category + " " + index,
         model: String(index), searchTokens: ["fixture"], launchYear: 2025,
         specifications: {}, pricing: { minPrice: price, offers: price === null ? [] : [offer(price)] },
-        benchmarks: { normalized: { gamingScore: 10 * index, productivityScore: 20 * index, scoreVersion: method } }
+        benchmarks: { normalized, measurements }
     };
 }
 const cpus = [1, 2, 3, 4, 5, 6].map((i) => part("cpu", i, 2000));
@@ -50,12 +62,14 @@ assert.equal(analyzePricing({ ...system, storage: part("storage", 1, null) }).to
 assert.equal(formatPrice(1234567), "₹12,34,567");
 assert.equal(formatPrice(null), "N/A");
 
-const method = "fpshq-cpu-gaming-2026.10.10-div10-v1";
-const example = part("cpu", 63, 10000, method);
+const example = part("cpu", 63, 10000, cpuGamingMethod);
 assert.equal(calculatePerformanceRating(example, "gaming").score, 63);
 assert.equal(analyzePerformance({ cpu: example }).overall.gaming.score, null);
-const syntheticGpu = part("gpu", 77, 10000, "tom-raster-2022-24-blender-4.5.0-4090-research-v2");
-assert.equal(analyzePerformance({ cpu: example, gpu: syntheticGpu }).overall.gaming.score, 72);
+const syntheticGpu = part("gpu", 77, 10000);
+assert.equal(analyzePerformance({ cpu: example, gpu: syntheticGpu }).overall.gaming.score, null);
+assert.equal(analyzePerformance({ ...system, cpu: example, gpu: syntheticGpu }).overall.gaming.score, 72);
+assert.equal(analyzePerformance({ ...system, cpu: example, gpu: syntheticGpu }, null, { status: "incompatible" })
+    .overall.gaming.score, null);
 const rating = (score, comparisonKey = "same-reference", confidence = "Medium") => ({ score, comparisonKey, confidence });
 assert.equal(compareRatings(rating(75), rating(73)), "Tie");
 assert.equal(compareRatings(rating(75), rating(72)), "A");

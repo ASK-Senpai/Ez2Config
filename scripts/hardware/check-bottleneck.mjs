@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { publicComponent } from "../../src/lib/hardware/catalogue-projection.mjs";
 import { checkCompatibility } from "../../src/lib/hardware/compatibility.js";
-import { getMetricVersion } from "../../src/lib/hardware/analysis/ratings.js";
+import { resolveBenchmark } from "../../src/lib/hardware/analysis/ratings.js";
 import {
     analyzeWorkloadBottleneck, bottleneckWorkload, compareCapacities
 } from "../../src/lib/hardware/analysis/workload-bottleneck.js";
@@ -15,12 +15,11 @@ const records = new Map(["cpu", "gpu", "vgpu", "ram", "psu"].flatMap(read).map((
 function component(id) {
     const item = records.get(id);
     assert(item, id);
-    const projected = publicComponent(item, null);
+    const projected = publicComponent(item, null, { includeMeasurements: true });
     const scores = projected.benchmarks.normalized;
     if (scores.scoreVersion) {
         const gameMethod = gamingIndices[id]?.scoreVersion;
-        scores.gamingScoreVersion = gameMethod ?? scores.scoreVersion;
-        scores.scoreVersion = JSON.stringify(["research", scores.scoreVersion, gameMethod ?? null]);
+        scores.gamingScoreVersion = gameMethod ?? null;
     }
     return projected;
 }
@@ -28,7 +27,7 @@ function component(id) {
 for (const reference of [model.cpuReference, model.gpuReference]) {
     const item = component(reference.id);
     assert.equal(item.benchmarks.normalized.gamingScore, reference.gamingScore);
-    assert.equal(getMetricVersion(item, "gaming"), reference.method);
+    assert.equal(resolveBenchmark(item, "gaming").benchmarkVersion, reference.method);
 }
 const anchor = records.get(model.graphicsAnchor.id);
 assert(anchor.benchmarks.measurements.some((m) =>
@@ -38,7 +37,7 @@ assert.equal(anchor.benchmarks.normalized.gamingScore, model.graphicsSuites["leg
 const suites = Object.values(model.graphicsSuites);
 const requiredMethods = [...records.values()].filter((r) => ["gpu", "vgpu"].includes(r.category));
 for (const item of requiredMethods) {
-    const method = getMetricVersion(component(item.id), "gaming");
+    const method = resolveBenchmark(component(item.id), "gaming").benchmarkVersion;
     assert.equal(suites.filter((suite) => suite.methods.includes(method)).length, 1, item.id);
 }
 const rtx5090 = records.get("nvidia-rtx-5090");
@@ -113,11 +112,28 @@ assert.match(analyzeWorkloadBottleneck({ cpu }, null, "1080p").explanation,
 const invalidGpu = structuredClone(gpu);
 invalidGpu.benchmarks.normalized.gamingScore = 0;
 assert.match(analyzeWorkloadBottleneck({ cpu, gpu: invalidGpu }, null, "1080p").explanation,
-    /Gaming score unavailable for.*5090/);
+    /5090.*No benchmark score/);
 invalidGpu.benchmarks.normalized.gamingScore = 1000;
 invalidGpu.benchmarks.normalized.gamingScoreVersion = "unmapped-method";
 assert.match(analyzeWorkloadBottleneck({ cpu, gpu: invalidGpu }, null, "1080p").explanation,
-    /GPU reference relationship.*unmapped-method/);
+    /5090.*methodology is unsupported/);
+
+const rtx3060 = { ...component(model.gpuReference.id), gamingIndex: null, approvedForProduction: false };
+const gaming = resolveBenchmark(rtx3060, "gaming");
+const productivity = resolveBenchmark(rtx3060, "productivity");
+assert.equal(gaming.relativePercent, 46.9);
+assert.equal(gaming.score, 47);
+assert(Math.abs(productivity.relativePercent - 17.247) < 0.001);
+assert.equal(productivity.score, 17);
+assert.equal(productivity.measurement.testConfiguration.variantSpecific, false);
+assert.equal(productivity.provisional, true);
+const i5 = component(model.cpuReference.id);
+assert.equal(resolveBenchmark(i5, "gaming").score, 54);
+assert.equal(resolveBenchmark(i5, "productivity").score, 25);
+assert.equal(analyzeWorkloadBottleneck({ cpu: i5, gpu: rtx3060 }, null, "1080p")
+    .methodology.assumedReferenceBalance, true);
+const privateGpu = { ...rtx3060, researchRestricted: true, benchmarks: { normalized: {} } };
+assert.equal(resolveBenchmark(privateGpu, "gaming").reason, "publication-restricted");
 
 // Synthetic fixtures exercise the calibrated path without importing fictional measurements.
 const workload = {

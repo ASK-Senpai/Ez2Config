@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 
 import { analyzeBuild } from "@/lib/hardware/analysis";
+import { benchmarkUnavailableMessage } from "@/lib/hardware/analysis/ratings";
 import PricingView from "./PricingView";
 import RatingValue from "./RatingValue";
 
@@ -46,9 +47,12 @@ function PerformanceRating({ label, rating }) {
                     >
                         <div className="h-full bg-accent" style={{ width: `${rating.score}%` }} />
                     </div>
-                    <p className="mt-1 text-xs text-muted">Estimated rating</p>
+                    <p className="mt-1 text-xs text-muted">
+                        {rating.provisional ? "Provisional benchmark data" : "Estimated rating"}
+                    </p>
                 </div>
             )}
+            {rating.reason && <p className="mt-1 text-xs text-muted">{benchmarkUnavailableMessage(rating.reason)}</p>}
         </div>
     );
 }
@@ -56,15 +60,19 @@ function PerformanceRating({ label, rating }) {
 function PerformanceView({ performance }) {
     const groups = [
         { title: "Processor", ratings: performance.ratings.cpu },
-        { title: "Graphics", ratings: performance.ratings.gpu }
+        { title: performance.graphicsType === "integrated" ? "Integrated graphics" : "Graphics", ratings: performance.ratings.gpu }
     ];
 
     return (
         <div className="grid gap-4 md:grid-cols-2">
+            <p className="text-xs text-muted md:col-span-2">
+                Performance ratings are estimates based on available benchmark data. Actual performance may vary.
+            </p>
             <section className="grid grid-cols-2 gap-4 rounded-md border border-border p-4 md:col-span-2">
                 <div><h3 className="mb-2 text-sm text-secondary">Build gaming suitability</h3><RatingValue rating={performance.overall.gaming} label="Build gaming suitability" bar /></div>
                 <div><h3 className="mb-2 text-sm text-secondary">Build productivity suitability</h3><RatingValue rating={performance.overall.productivity} label="Build productivity suitability" bar /></div>
-                <p className="col-span-2 text-xs text-muted">Estimated from separate CPU and graphics ratings. Individual games and applications have their own requirements.</p>
+                <p className="col-span-2 text-xs text-muted">{performance.reason ??
+                    "Weighted estimate from separate CPU and graphics ratings. Individual games and applications have their own requirements."}</p>
             </section>
             {groups.map((group) => (
                 <section key={group.title} className="rounded-md border border-border p-4">
@@ -77,11 +85,28 @@ function PerformanceView({ performance }) {
                         <summary className="cursor-pointer">Benchmark methodology</summary>
                         {Object.entries(group.ratings).map(([metric, rating]) => (
                             <div key={metric} className="mt-2 break-words">
-                                <p>{metric === "gaming" ? "GScore" : "PScore"} {display(rating.benchmarkScore)}</p>
-                                {rating.benchmarkVersion && <p>{rating.benchmarkVersion}</p>}
-                                {rating.reference
-                                    ? <p>Scale {rating.scaleVersion}. A score of {rating.reference.referenceScore} on this benchmark sets 100.</p>
-                                    : rating.benchmarkScore !== null && <p>No comparable reference scale for this method.</p>}
+                                <p>{metric === "gaming" ? "Gaming" : "Productivity"} stored index {display(rating.benchmarkScore)}</p>
+                                {rating.methodology && <p>{rating.methodology}</p>}
+                                {rating.benchmarkVersion && <p>Stored methodology {rating.benchmarkVersion}</p>}
+                                {rating.reference && (
+                                    <p>{rating.relativePercent.toFixed(2)}% of {rating.reference.referenceId}.
+                                        Reference index {rating.reference.referenceScore}. Confidence {rating.confidence.toLowerCase()}.</p>
+                                )}
+                                {rating.measurement && (
+                                    <>
+                                        <p>{rating.measurement.testId} {rating.measurement.testVersion} · {rating.measurement.value} {rating.measurement.unit}
+                                            {rating.measurement.testConfiguration?.resolution && ` · ${rating.measurement.testConfiguration.resolution}`}
+                                            {rating.measurement.testConfiguration?.backend && ` · ${rating.measurement.testConfiguration.backend}`}
+                                            {rating.measurement.testConfiguration?.sampleCount && ` · ${rating.measurement.testConfiguration.sampleCount} samples`}</p>
+                                        {rating.measurement.testConfiguration?.variantSpecific === false && <p>Measurement is shared or based on a different variant.</p>}
+                                        {rating.measurement.testConfiguration?.note && <p>{rating.measurement.testConfiguration.note}</p>}
+                                        {rating.measurement.sourceUrl && (
+                                            <a className="underline" href={rating.measurement.sourceUrl} target="_blank" rel="noreferrer">
+                                                {rating.sourcePublisher ?? "Benchmark source"}
+                                            </a>
+                                        )}
+                                    </>
+                                )}
                             </div>
                         ))}
                     </details>

@@ -36,6 +36,91 @@ Only CPU, GPU and vGPU documents carry benchmark objects. Other categories use n
 
 Normalized gaming and productivity scores start null. The RTX 4090 reference ID and target GPU score 1000 are constants, not collected measurements. Do not populate the RTX 4090 score or other normalized scores until the benchmark pipeline and reference measurements are established. CPU gaming, CPU productivity, GPU gaming and GPU productivity normalization scales must be explicitly defined later; separate normalized scales are not inherently comparable. Never infer a bottleneck simply by dividing unrelated CPU and GPU scores. Scores must have a reproducible version and calculation date. A later FPS engine must use workload/resolution-specific evidence and disclose uncertainty. No fabricated FPS or benchmark values.
 
+### Runtime benchmark interpretation
+
+`src/lib/hardware/analysis/ratings.js` resolves
+`benchmarks.normalized.gamingScore`, `productivityScore` and `scoreVersion`
+against the relevant evidence in `benchmarks.measurements`. A verified
+separate CPU gaming method may come from the CPU provenance record. A
+null legacy `gamingIndex` on a GPU has no effect. The resolver keeps the
+stored index, measurement, runtime method, comparison group, uncapped
+relative percentage and rounded 0–100 display rating separate.
+
+| Group | Reference and calculation |
+| --- | --- |
+| CPU | The existing FPSHQ gaming reference is 1,000. The main Blender 4.5.0 CPU display reference is 2,500.56. Separate provisional CPU cohorts keep their own references in `performance-scales.json`. |
+| Dedicated GPU gaming | The explicitly registered 2022–24 Tom's Hardware 1080p Ultra raster methods use their recorded relative percent against an RTX 4090. The 2026 suite uses its 183.6 FPS RTX 4090 result and stays in a separate comparison group. Stored index 1,000 represents 100%. |
+| Dedicated GPU productivity | The registered Blender Cycles methods use rendering throughput divided by their recorded RTX 4090 reference, times 100. The supported references are 12,495.07 and 11,062.11 samples/min for Blender 4.5.0 and 11,571 for the provisional cross-version Blender 3.4.0 cohort. Backend and source cohort are retained. This is a rendering indicator. |
+| Integrated graphics | The existing PassMark G3D or Time Spy Graphics gaming and Geekbench 6 OpenCL productivity cohorts retain their own display scales. Their estimates do not use the dedicated GPU display method. |
+
+For example, the RTX 3060 12GB has a gaming index of 469, backed by a
+46.9% raster measurement, and a productivity index of 172.47, backed
+by 2,155.05 / 12,495.07 samples/min, or about 17.247%. The resulting
+display ratings are 47 and 17. The Blender median is shared across device
+variants. Imported variant-adjusted raster scores remain provisional and
+are grouped separately from direct measurements. Above-reference
+percentages remain available for like-for-like comparison even when the
+display reaches 100. Unknown methods, missing evidence, inconsistent
+values and publication restrictions have separate unavailable reasons.
+
+System Analysis, catalogue, Compare Builds, FPS, value, gaming balance and
+AI context use this resolver. Overall build suitability is a weighted
+heuristic of separate component display ratings (35% CPU / 65% graphics
+for gaming, 50% / 50% for productivity). It requires a complete build,
+both ratings and no confirmed compatibility or power issue. In-stock
+recorded prices and method-specific comparisons govern value calculations.
+
+The existing `native-raster-balance-v1` heuristic models CPU capacity
+against the i5-12400F and GPU capacity against the RTX 3060 through the
+matching suite's RTX 4090 anchor. Equal capacity for that reference pair
+at 1080p is an assumption. The model uses its existing fixed and pixel
+cost terms for 1440p and 4K. Those results have low confidence and do
+not describe measured utilization, FPS or FPS loss. The paired workload
+calibration table currently contains no measured profiles. Game FPS
+still requires separate game-specific evidence.
+
+The 1080p reference pair appears as **Reference baseline** in the Builder.
+AI context flags the assumed balance and omits the numerical imbalance
+for that reference pair.
+
+The local audit covered all 76 dedicated GPUs and 21 integrated GPUs.
+All 97 records resolved both metrics from the local evidence. The
+dedicated gaming entries include six variant estimates. Method or
+measurement metadata marked 18 dedicated gaming and 55 dedicated
+productivity results provisional, independent of the catalogue's research
+publication status. All 21 integrated results are provisional for both
+metrics. The private-research production projection excludes those
+graphics benchmarks regardless of local resolution success. See
+[Firestore V2](FIRESTORE_V2.md) for the publication requirements.
+
+### Graphics source review
+
+`HARDWARE_RESEARCH_MODE=true` exposes the existing research-based ratings
+through the college project's Free tools. Methodology, attribution,
+reference values and variant uncertainty remain part of the results.
+Commercial publication remains a separate approval process.
+[Server configuration](FIRESTORE_V2.md#college-project-research-mode)
+
+- Dedicated gaming relies on Tom's Hardware raster testing and some
+  TechSpot variant comparisons. The repository has no commercial reuse
+  sign-off for those data. Preserve the 2022–24 and 2026 suite distinction
+  and treat adjusted variants as estimates. Obtain the applicable
+  permission or use commissioned or directly measured results with
+  documented redistribution rights. [Future terms](https://futureplc.com/terms-conditions/) · [TechSpot terms](https://www.techspot.com/terms.html)
+- Dedicated rendering primarily uses LessWork Lab aggregates. Some
+  records use RenderJuice or CPU-Compare. The checkout does not document
+  reuse rights for those derived data or trace each value to an official
+  snapshot. The official Blender Open Data archive offers CC0 data.
+  Recompute a separate release candidate directly from that archive with
+  matching Blender version, backend, reference and sample selection.
+  Shared device medians remain provisional. [Blender Open Data license](https://opendata.blender.org/download/)
+- Integrated graphics relies on Geekbench Browser OpenCL plus PassMark
+  G3D or third-party Time Spy results. The repository has no signed-off
+  redistribution rights for these inputs. Obtain a license covering the
+  data and its intended display or replace the methodology with reproducible
+  tests whose results can be published. Review UL and the originating
+  publisher for Time Spy. [PassMark data licensing](https://www.passmark.com/services/market-analysis.php) · [Geekbench 6 terms](https://www.primatelabs.com/legal/eula-v6.html)
+
 ## Pricing contract
 
 Purchasable components have INR pricing; vGPU pricing is null. Retail offers must identify the actual matching product, retailer, amount, product URL, availability and check date. For a reference GPU, offers may represent verified cards using that GPU, clearly identified by productName. Do not use prices from another GPU, RAM kit size, CPU suffix or different product. Use positive numeric INR prices for verified offers and null if unknown. Availability values: `in-stock`, `out-of-stock`, `limited`, `unknown`. Min and max prices are derived from eligible verified in-stock/limited offers, not fabricated estimates or MSRP converted from USD. Empty eligible offers produce null min/max prices. Price freshness and matching policies will be defined during scraper implementation. Avoid unbounded price history in component documents; current offers only.

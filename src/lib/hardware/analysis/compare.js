@@ -10,7 +10,9 @@ export function compareRatings(a, b) {
     if (!Number.isFinite(a?.score) || !Number.isFinite(b?.score)) return "Unavailable";
     if (!a.comparisonKey || a.comparisonKey !== b.comparisonKey) return "Different methods";
     const uncertain = a.confidence === "Low" || b.confidence === "Low";
-    return compareNumbers(a.score, b.score, { tolerance: uncertain ? ratingPolicy.estimatedTie : ratingPolicy.tie });
+    return compareNumbers(a.relativePercent ?? a.score, b.relativePercent ?? b.score, {
+        tolerance: uncertain ? ratingPolicy.estimatedTie : ratingPolicy.tie
+    });
 }
 
 export function compareGame(a, b) {

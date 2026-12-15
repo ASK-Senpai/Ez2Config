@@ -12,17 +12,19 @@ export const metadata = {
 };
 
 async function DashboardContent() {
-  await requireAuth();
-
-  const [user, legacyBuilds, legacyBuildCount, session] = await Promise.all([
+  const session = await requireAuth();
+  const [user, legacyBuilds, legacyBuildCount, currentBuilds, currentBuildCount] = await Promise.all([
     getUserProfile(),
-    getUserBuilds(5),
-    getUserBuildCount(),
-    requireAuth(),
+    getUserBuilds(5).catch(() => null),
+    getUserBuildCount().catch(() => null),
+    buildRepository.recent(session.uid, 5).catch(() => null),
+    buildRepository.count(session.uid).catch(() => null),
   ]);
-  const result = await buildRepository.list(session.uid, { limit: 5 })
-    .catch(() => null);
-  const builds = [...(result?.items ?? []).map((item) => ({ id: item.id, name: item.name, totalPrice: item.pricingSnapshot.knownMinimum, updatedAt: item.updatedAt, href: `/builds/${item.id}` })), ...legacyBuilds]
+  const currentRows = (currentBuilds ?? []).map((item) => ({
+    id: item.id, name: item.name, totalPrice: item.pricingSnapshot?.knownMinimum ?? null,
+    updatedAt: item.updatedAt, href: `/builds/${item.id}`
+  }));
+  const builds = [...currentRows, ...(legacyBuilds ?? [])]
     .sort((a, b) => (b.updatedAt ?? "").localeCompare(a.updatedAt ?? ""))
     .slice(0, 5);
 
@@ -30,7 +32,8 @@ async function DashboardContent() {
     <DashboardOverview
       user={user}
       builds={builds}
-      buildCount={result ? result.total + legacyBuildCount : null}
+      buildsUnavailable={currentBuilds === null || legacyBuilds === null}
+      buildCount={currentBuildCount === null || legacyBuildCount === null ? null : currentBuildCount + legacyBuildCount}
     />
   );
 }

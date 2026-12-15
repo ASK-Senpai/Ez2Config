@@ -38,7 +38,7 @@ function BuildCard({ build, onAction }) {
             <dl className="grid gap-1 text-sm text-secondary">
                 <div><dt className="inline">{partial ? "Partial price" : "Known price"}: </dt><dd className="inline font-medium text-foreground">{formatPrice(snapshot?.knownMinimum)}</dd></div>
                 <div><dt className="inline">Compatibility: </dt><dd className="inline">{compatibilityLabels[build.compatibilityStatus] ?? "Unknown"}</dd></div>
-                <div><dt className="inline">Updated: </dt><dd className="inline"><time dateTime={build.updatedAt}>{new Date(build.updatedAt).toLocaleDateString("en-IN", { dateStyle: "medium" })}</time></dd></div>
+                {build.updatedAt && <div><dt className="inline">Updated: </dt><dd className="inline"><time dateTime={build.updatedAt}>{new Date(build.updatedAt).toLocaleDateString("en-IN", { dateStyle: "medium" })}</time></dd></div>}
             </dl>
             <div className="flex flex-wrap items-start gap-2 border-t border-border pt-4">
                 <Link className={modalButton} href={`/builds/${build.id}`}>View Report</Link>
@@ -63,7 +63,7 @@ function BuildCard({ build, onAction }) {
     );
 }
 
-export default function BuildsList() {
+export default function BuildsList({ hasLegacyBuilds = false, legacyUnavailable = false }) {
     const router = useRouter();
     const [builds, setBuilds] = useState([]);
     const [query, setQuery] = useState("");
@@ -71,6 +71,7 @@ export default function BuildsList() {
     const [error, setError] = useState("");
     const [notice, setNotice] = useState("");
     const [loading, setLoading] = useState(true);
+    const [request, setRequest] = useState(0);
     const [dialog, setDialog] = useState(null);
 
     useEffect(() => {
@@ -81,19 +82,26 @@ export default function BuildsList() {
                 const data = await response.json();
                 if (!response.ok) throw new Error(data.error ?? "Unable to load builds.");
                 if (!controller.signal.aborted) setBuilds(data.items);
-            } catch (reason) {
-                if (!controller.signal.aborted) setError(reason.message);
+            } catch {
+                if (!controller.signal.aborted) setError("Unable to load builds.");
             } finally {
                 if (!controller.signal.aborted) setLoading(false);
             }
         }
         load();
         return () => controller.abort();
-    }, []);
+    }, [request]);
 
     const visible = useMemo(() => builds
         .filter((item) => item.name.toLowerCase().includes(query.trim().toLowerCase()))
-        .sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : b.updatedAt.localeCompare(a.updatedAt)), [builds, query, sort]);
+        .sort((a, b) => sort === "name" ? a.name.localeCompare(b.name)
+            : (b.updatedAt ?? "").localeCompare(a.updatedAt ?? "")), [builds, query, sort]);
+
+    function retry() {
+        setError("");
+        setLoading(true);
+        setRequest((previous) => previous + 1);
+    }
 
     function deleted(id) {
         setBuilds((items) => items.filter((item) => item.id !== id));
@@ -122,11 +130,16 @@ export default function BuildsList() {
                     <option value="updated">Recently updated</option><option value="name">Name</option>
                 </select>
             </div>
-            {error && <p role="alert" className="text-sm text-error">{error}</p>}
             {notice && <p role="status" className="rounded-md border border-border bg-surface p-3 text-sm text-accent">{notice}</p>}
-            {loading ? <p role="status" className="text-sm text-secondary">Loading builds...</p> : !visible.length ? (
+            {loading ? <p role="status" className="text-sm text-secondary">Loading builds...</p> : error ? (
+                <div className="flex flex-wrap items-center gap-3 rounded-lg border border-border p-4 text-sm">
+                    <p role="alert" className="text-error">{error}</p>
+                    <button type="button" onClick={retry} className={modalButton}>Retry</button>
+                </div>
+            ) : !visible.length ? (
                 <p className="rounded-lg border border-border p-8 text-center text-sm text-secondary">
-                    {query.trim() ? "No matching builds." : "No saved builds yet."}
+                    {query.trim() && builds.length ? "No matching builds."
+                        : hasLegacyBuilds || legacyUnavailable ? "No current builds." : "No saved builds yet."}
                 </p>
             ) : (
                 <div className="grid gap-4 md:grid-cols-2">

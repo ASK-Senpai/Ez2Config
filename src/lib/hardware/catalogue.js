@@ -120,7 +120,10 @@ export function filterCatalogue(records, filters, query) {
     function metric(item) {
         if (kind === "price-low" || kind === "price-high") return item.pricing?.minPrice;
         if (kind === "year") return item.launchYear;
-        if (allowedScores.includes(kind)) return scoreForSort(item, kind)?.score;
+        if (allowedScores.includes(kind)) {
+            const rating = scoreForSort(item, kind);
+            return rating?.relativePercent ?? rating?.score;
+        }
         return null;
     }
     selected.sort((a, b) => {

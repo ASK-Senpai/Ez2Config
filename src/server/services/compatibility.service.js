@@ -29,9 +29,9 @@ async function loadSupport() {
     return supportCache;
 }
 
-export async function getCpuSupport(cpuId, motherboardId) {
+export async function getCpuSupport(cpuId, motherboardId, catalogue = null) {
     const cpu = hardwareProvider() === "firestore"
-        ? await firestoreHardware.getCpuSupport(cpuId)
+        ? await firestoreHardware.getCpuSupport(cpuId, catalogue)
         : (await loadSupport()).find((entry) => entry.cpuId === cpuId);
     const links = (cpu?.verifiedLinks ?? []).filter((link) =>
         link.cpuId === cpuId && link.motherboardId === motherboardId

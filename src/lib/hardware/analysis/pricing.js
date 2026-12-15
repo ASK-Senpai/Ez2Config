@@ -1,4 +1,5 @@
-import { isPositive, getScore } from "./common.js";
+import { isPositive } from "./common.js";
+import { resolveBenchmark } from "./ratings.js";
 import { availableOffers, recordedPriceRange, summarizeBuildValue } from "./value.js";
 
 const categories = [
@@ -43,6 +44,8 @@ function analyzeComponent(component) {
     const recordedOffers = (pricing.offers ?? []).map((offer) => ({
         ...offer, retailer: canonicalRetailer(offer.retailer)
     }));
+    const gaming = resolveBenchmark(component, "gaming");
+    const productivity = resolveBenchmark(component, "productivity");
 
     return {
         id: component.id,
@@ -61,11 +64,11 @@ function analyzeComponent(component) {
             : null,
         value: {
             productivity: valuePerThousand(
-                getScore(component, "productivityScore"),
+                productivity.available ? productivity.benchmarkScore : null,
                 minPrice
             ),
             gaming: valuePerThousand(
-                getScore(component, "gamingScore"),
+                gaming.available ? gaming.benchmarkScore : null,
                 minPrice
             )
         },
@@ -73,16 +76,16 @@ function analyzeComponent(component) {
     };
 }
 
-export function analyzePricing(build, analysis = null) {
+export function analyzePricing(build, analysis = null, quantities = {}) {
     const components = categories
         .map((category) => build[category])
         .filter(Boolean)
         .map(analyzeComponent);
     const priced = components.filter((item) => item.minPrice !== null);
     const missingPrices = components.filter((item) => item.minPrice === null);
-    const knownMinimum = priced.reduce((total, item) => total + item.minPrice, 0);
+    const knownMinimum = priced.reduce((total, item) => total + item.minPrice * (quantities[item.category] ?? 1), 0);
     const knownMaximum = priced.reduce(
-        (total, item) => total + (item.maxPrice ?? item.minPrice),
+        (total, item) => total + (item.maxPrice ?? item.minPrice) * (quantities[item.category] ?? 1),
         0
     );
     const required = ["cpu", "motherboard", "ram", "storage", "psu"];
@@ -109,7 +112,7 @@ export function analyzePricing(build, analysis = null) {
             const existing = retailerItems.get(component.id);
 
             if (!existing || offer.price < existing.price) {
-                retailerItems.set(component.id, offer);
+                retailerItems.set(component.id, { ...offer, quantity: quantities[component.category] ?? 1 });
             }
         }
     }
@@ -118,7 +121,7 @@ export function analyzePricing(build, analysis = null) {
 
     for (const [retailer, items] of retailers) {
         const offers = [...items.values()];
-        const subtotal = offers.reduce((total, offer) => total + offer.price, 0);
+        const subtotal = offers.reduce((total, offer) => total + offer.price * offer.quantity, 0);
 
         retailerTotals.push({
             retailer,

@@ -55,13 +55,23 @@ export default function BottleneckPanel({ build, integratedGraphics, compatibili
             </div>
 
             <div className="space-y-4" aria-live="polite">
+                {result.scores && (
+                    <dl className="grid grid-cols-2 gap-3 text-sm">
+                        {Object.entries(result.scores).map(([device, info]) => (
+                            <div key={device}>
+                                <dt className="text-secondary">{device.toUpperCase()} gaming rating</dt>
+                                <dd>{info.rating === null ? "Unavailable" : `${info.rating}/100`}</dd>
+                            </div>
+                        ))}
+                    </dl>
+                )}
                 {available && (
                     <>
                         <dl className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
                             <div>
                                 <dt className="text-secondary">Estimated imbalance</dt>
-                                <dd className={`text-xl font-semibold ${severityColor[result.severity]}`}>
-                                    {score}%
+                                <dd className={`text-lg font-semibold ${severityColor[result.severity]}`}>
+                                    {methodology.assumedReferenceBalance ? "Reference baseline" : `${score}%`}
                                 </dd>
                             </div>
                             <div><dt className="text-secondary">Limiting component</dt><dd>{limitingComponent}</dd></div>
@@ -81,7 +91,7 @@ export default function BottleneckPanel({ build, integratedGraphics, compatibili
                 )}
                 <p className="text-sm text-secondary">{result.explanation}</p>
                 {result.recommendation && <p className="text-sm text-secondary">{result.recommendation}</p>}
-                {provisional && <p className="text-xs text-muted">Low confidence. The estimate depends on an assumed baseline and can vary by game.</p>}
+                {provisional && <p className="text-xs text-muted">Low confidence. The 1080p reference balance and the change in graphics load at other resolutions are modeled assumptions.</p>}
                 {available && safetyIssues.length > 0 && (
                     <p className="text-xs text-warning">
                         The build has unresolved hardware or power compatibility checks. See the Compatibility panel before using this configuration.
@@ -94,7 +104,7 @@ export default function BottleneckPanel({ build, integratedGraphics, compatibili
                 <p>Imbalance is one minus the smaller capacity divided by the larger capacity, expressed as a percentage. It describes modeled balance rather than hardware utilization or FPS loss.</p>
                 {result.scores && Object.entries(result.scores).map(([device, info]) => (
                     <p className="break-words" key={device}>
-                        {device.toUpperCase()} gaming score: {info.value ?? "Unavailable"} · {info.method ?? "Unknown method"}
+                        {device.toUpperCase()} stored gaming index {info.value ?? "Unavailable"} · {info.method ?? "Unknown method"}
                     </p>
                 ))}
                 {available && (

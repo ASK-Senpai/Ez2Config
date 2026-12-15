@@ -2,9 +2,14 @@ import "server-only";
 
 import { adminDb } from "@/server/firebase/admin";
 import { HARDWARE_CATEGORIES } from "@/lib/hardware/schema";
+import { activeGraphicsRelease, graphicsCategories } from "./graphics-benchmark-release";
 
 const pageSize = 100;
 const maxCategorySize = 2000;
+
+function sameCatalogue(left, right) {
+    return left.version === right.version && activeGraphicsRelease(left)?.id === activeGraphicsRelease(right)?.id;
+}
 
 export class CatalogueUnavailable extends Error {}
 
@@ -51,29 +56,30 @@ export function createFirestoreHardwareRepository(db) {
     async function checkedDocument(ref, metadata) {
         const snapshot = await ref.get();
         const current = await getCatalogueMetadata();
-        if (current.version !== metadata.version) throw new CatalogueUnavailable("Catalogue changed.");
+        if (!sameCatalogue(current, metadata)) throw new CatalogueUnavailable("Catalogue changed.");
         const data = snapshot.data();
         return data?.catalogueVersion === metadata.version ? data : null;
     }
 
     return {
         getCatalogueMetadata,
-        async getHardwareById(category, id) {
+        async getHardwareById(category, id, catalogue = null) {
             if (typeof id !== "string" || !/^[a-z0-9-]{1,150}$/.test(id)) return null;
-            const metadata = await getCatalogueMetadata();
+            const metadata = catalogue ?? await getCatalogueMetadata();
             const data = await checkedDocument(items(category).doc(id), metadata);
             if (category === "motherboard" && !metadata.activeMotherboardIds.includes(id)) return null;
             return data?.id === id && data.category === category ? data : null;
         },
-        async getCpuSupport(cpuId) {
+        async getCpuSupport(cpuId, catalogue = null) {
             if (typeof cpuId !== "string" || !/^[a-z0-9-]{1,150}$/.test(cpuId)) return null;
-            const metadata = await getCatalogueMetadata();
+            const metadata = catalogue ?? await getCatalogueMetadata();
             return checkedDocument(db.collection("motherboard_support_v2").doc(cpuId), metadata);
         },
         async listCategory(category, metadata) {
             const collection = items(category);
             const cached = cache.get(category);
-            if (cached?.version === metadata.version) return cached.records;
+            const releaseId = graphicsCategories.includes(category) ? activeGraphicsRelease(metadata)?.id : undefined;
+            if (cached?.version === metadata.version && cached.releaseId === releaseId) return cached.records;
 
             const records = (async () => {
                 const result = [];
@@ -87,12 +93,12 @@ export function createFirestoreHardwareRepository(db) {
                     cursor = snapshot.docs.at(-1);
                 }
                 const current = await getCatalogueMetadata();
-                if (result.length !== metadata.counts[category] || current.version !== metadata.version) {
+                if (result.length !== metadata.counts[category] || !sameCatalogue(current, metadata)) {
                     throw new CatalogueUnavailable("Catalogue changed or is incomplete.");
                 }
                 return result;
             })();
-            const entry = { version: metadata.version, records };
+            const entry = { version: metadata.version, releaseId, records };
             cache.set(category, entry);
             try {
                 return await records;

@@ -25,7 +25,7 @@ function hasValue(values, expected) {
     return values.some((value) => normalize(value) === target);
 }
 
-function checkM2Storage(board, storage, addIssue, pass) {
+function checkM2Storage(board, storage, addIssue, pass, quantity) {
     const slots = Array.isArray(board.m2Slots) ? board.m2Slots : [];
     const protocol = normalize(storage.interface);
     const formFactor = normalize(storage.formFactor);
@@ -59,6 +59,11 @@ function checkM2Storage(board, storage, addIssue, pass) {
         return;
     }
 
+    if (matches.length < quantity) {
+        addIssue("unverified", "M2_QUANTITY_UNKNOWN", "Verify sufficient matching M.2 slots for all selected drives.");
+        return;
+    }
+
     const laneLimited = expectedProtocol === "nvme"
         && positiveNumber(storage.pcieLanes)
         && matches.every((slot) => positiveNumber(slot.pcieLanes)
@@ -79,7 +84,7 @@ function checkM2Storage(board, storage, addIssue, pass) {
     );
 }
 
-export function checkCompatibility(build, cpuSupport = null) {
+export function checkCompatibility(build, cpuSupport = null, quantities = {}) {
     const issues = [];
     const passed = [];
     const cpu = build.cpu?.specifications;
@@ -185,21 +190,24 @@ export function checkCompatibility(build, cpuSupport = null) {
 
     // Storage connectivity uses the V2 M.2 slot records.
     if (board && storage) {
+        const quantity = quantities.storage ?? 1;
         const protocol = normalize(storage.interface);
         const formFactor = normalize(storage.formFactor);
 
         if (protocol.includes("sata") && formFactor.includes("m.2")) {
-            checkM2Storage(board, storage, addIssue, pass);
+            checkM2Storage(board, storage, addIssue, pass, quantity);
         } else if (protocol.includes("sata")) {
             if (board.sataPorts === 0) {
                 addIssue("error", "SATA_UNSUPPORTED", "The motherboard has no SATA ports.");
+            } else if (positiveNumber(board.sataPorts) && board.sataPorts < quantity) {
+                addIssue("error", "SATA_PORT_COUNT", "The selected drives exceed the number of listed SATA ports.");
             } else if (positiveNumber(board.sataPorts)) {
                 pass("SATA_SUPPORTED", "SATA connectivity is available.");
             } else {
                 addIssue("unverified", "SATA_UNKNOWN", "SATA connectivity could not be verified.");
             }
         } else if (protocol.includes("nvme") || formFactor.includes("m.2")) {
-            checkM2Storage(board, storage, addIssue, pass);
+            checkM2Storage(board, storage, addIssue, pass, quantity);
         } else {
             addIssue("unverified", "STORAGE_INTERFACE_UNKNOWN", "Storage interface compatibility could not be verified.");
         }

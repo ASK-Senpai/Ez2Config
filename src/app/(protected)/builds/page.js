@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Plus } from "lucide-react";
 
 import { getUserBuilds } from "@/server/services/build.service";
+import { requireAuth } from "@/server/auth/requireAuth";
 import RecentBuilds from "@/components/dashboard/RecentBuilds";
 import BuildsList from "@/components/builds/BuildsList";
 
@@ -11,7 +12,8 @@ export const metadata = {
 };
 
 async function BuildsContent() {
-  const builds = await getUserBuilds(50);
+  await requireAuth();
+  const builds = await getUserBuilds(50).catch(() => null);
   return (
     <div className="max-w-6xl mx-auto space-y-10">
 
@@ -43,12 +45,13 @@ async function BuildsContent() {
         </Link>
       </section>
 
-      <BuildsList />
+      <BuildsList hasLegacyBuilds={Boolean(builds?.length)} legacyUnavailable={builds === null} />
 
-      {builds.length > 0 && <RecentBuilds
-        builds={builds}
+      {(builds === null || builds.length > 0) && <RecentBuilds
+        builds={builds ?? []}
         showViewAll={false}
         title="Legacy builds (read-only)"
+        retryHref={builds === null ? "/builds" : null}
       />}
 
     </div>

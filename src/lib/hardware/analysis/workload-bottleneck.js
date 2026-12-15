@@ -1,5 +1,5 @@
-import { clamp, getEffectiveGPU, getScore, isPositive } from "./common.js";
-import { getMetricVersion } from "./ratings.js";
+import { clamp, getEffectiveGPU, isPositive } from "./common.js";
+import { benchmarkUnavailableMessage, resolveBenchmark } from "./ratings.js";
 import references from "./workload-calibration.json" with { type: "json" };
 import balanceModel from "./bottleneck-model.json" with { type: "json" };
 
@@ -37,11 +37,12 @@ export function compareCapacities(cpu, gpu, provisional = false) {
 }
 
 function resolveCapacity(profile, component) {
-    const version = getMetricVersion(component, "gaming");
+    const benchmark = resolveBenchmark(component, "gaming");
+    const version = benchmark.benchmarkVersion;
     if (profile.gamingScoreVersion && profile.gamingScoreVersion !== version) return null;
     if (profile.id === component.id) return profile.capacity;
 
-    const score = getScore(component, "gamingScore");
+    const score = benchmark.available ? benchmark.benchmarkScore : null;
     if (!profile.gamingScoreVersion || !isPositive(profile.referenceScore)
         || !isPositive(profile.minGamingScore) || !isPositive(profile.maxGamingScore)
         || !isPositive(score) || score < profile.minGamingScore || score > profile.maxGamingScore
@@ -173,11 +174,16 @@ export function estimateGamingBalance(cpu, gpu, resolution, {
     }
     if (!bottleneckResolutions.includes(resolution)) return unavailable(["Select a supported resolution."]);
 
-    const benchmark = (component) => ({
-        name: component.name ?? component.id,
-        value: getScore(component, "gamingScore"),
-        method: getMetricVersion(component, "gaming")
-    });
+    const benchmark = (component) => {
+        const rating = resolveBenchmark(component, "gaming");
+        return {
+            name: component.name ?? component.id,
+            value: rating.benchmarkScore,
+            rating: rating.score,
+            method: rating.benchmarkVersion,
+            reason: rating.reason
+        };
+    };
     const scores = { cpu: benchmark(cpu), gpu: benchmark(gpu) };
     const measured = findCalibratedPair(cpu, gpu, resolution, { calibrations, workload, ramId });
     const integrated = gpu.category === "vgpu";
@@ -206,8 +212,8 @@ export function estimateGamingBalance(cpu, gpu, resolution, {
     }
 
     if (workload !== model.workload) return unavailable([`No paired capacity references for ${workload}.`], scores);
-    const missingScores = Object.values(scores).filter(({ value }) => value === null)
-        .map(({ name }) => `Gaming score unavailable for ${name}.`);
+    const missingScores = Object.values(scores).filter(({ reason }) => reason)
+        .map(({ name, reason }) => `${name}: ${benchmarkUnavailableMessage(reason)}`);
     if (missingScores.length) return unavailable(missingScores, scores);
 
     const modeled = getModeledCapacities(scores, resolution, model);
@@ -217,12 +223,19 @@ export function estimateGamingBalance(cpu, gpu, resolution, {
     if (!result) return unavailable(["One or both modeled capacities are invalid."], scores);
 
     const { assumptions, cpuReference, gpuReference, graphicsAnchor } = model;
+    const assumedReferenceBalance = cpu.id === cpuReference.id && gpu.id === gpuReference.id
+        && resolution === model.referenceResolution;
+    const description = describe(result.limitingComponent, result.severity, integrated);
+    if (assumedReferenceBalance) {
+        description.explanation = "The model assumes equal gaming capacities for this reference pair at 1080p.";
+    }
     return {
         ...result, available: true, confidence: "Low",
         cpuRelativeCapacity: modeled.cpuCapacity, gpuRelativeCapacity: modeled.gpuCapacity,
-        ...describe(result.limitingComponent, result.severity, integrated),
+        ...description,
         methodology: {
             mode: "Provisional hardware balance", version: model.version, workload, resolution,
+            assumedReferenceBalance,
             cpuReference, gpuReference, graphicsAnchor: modeled.crossSuite ? graphicsAnchor : null,
             anchorEvidence: modeled.anchorEvidence, baselineAnchorEvidence: modeled.baselineAnchorEvidence,
             gpuCost: modeled.gpuCost,

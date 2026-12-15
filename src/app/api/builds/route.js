@@ -21,7 +21,7 @@ export async function GET(request) {
         const catalogueAvailable = await isCatalogueAvailable();
         const lookups = new Map();
         async function componentNames(build) {
-            const named = await Promise.all(Object.entries(build.components).map(async ([category, id]) => {
+            const named = await Promise.all(Object.entries(build.components ?? {}).map(async ([category, id]) => {
                 if (!id) return [category, null];
                 const savedName = build.componentNames?.[category];
                 if (savedName || !catalogueAvailable) return [category, savedName ?? null];

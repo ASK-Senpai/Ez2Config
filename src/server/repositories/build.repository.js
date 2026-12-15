@@ -37,6 +37,9 @@ const localBuilds = {
     async count(userId) {
         return (await readStore()).filter((build) => build.userId === userId).length;
     },
+    async recent(userId, limit) {
+        return (await localBuilds.list(userId, { limit })).items;
+    },
     async create(userId, build) {
         return serializeWrite(async () => {
             const builds = await readStore();
@@ -51,7 +54,7 @@ const localBuilds = {
         const limit = Math.min(50, Math.max(1, pagination.limit ?? 20));
         const builds = (await readStore())
             .filter((build) => build.userId === userId)
-            .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+            .sort((a, b) => (b.updatedAt ?? "").localeCompare(a.updatedAt ?? ""));
         return { items: builds.slice((page - 1) * limit, page * limit), total: builds.length, page, limit };
     },
     async get(userId, buildId) {
@@ -81,16 +84,29 @@ const localBuilds = {
 
 export class BuildConflict extends Error {}
 
+function isoTimestamp(value) {
+    const date = typeof value === "string" ? new Date(value) : value?.toDate?.();
+    return date instanceof Date && Number.isFinite(date.getTime()) ? date.toISOString() : null;
+}
+
+function logBuildReadFailure(operation, error) {
+    console.error("Saved builds could not be read", {
+        operation,
+        code: Number.isInteger(error?.code) ? error.code : null,
+        indexRequired: Number(error?.code) === 9 && /requires an index/i.test(error?.message ?? "")
+    });
+}
+
 function serialize(snapshot) {
     const data = snapshot.data();
     return {
         ...data,
         id: snapshot.id,
-        createdAt: data.createdAt.toDate().toISOString(),
-        updatedAt: data.updatedAt.toDate().toISOString(),
+        createdAt: isoTimestamp(data.createdAt),
+        updatedAt: isoTimestamp(data.updatedAt),
         pricingSnapshot: {
             ...data.pricingSnapshot,
-            calculatedAt: data.pricingSnapshot.calculatedAt.toDate().toISOString()
+            calculatedAt: isoTimestamp(data.pricingSnapshot?.calculatedAt)
         }
     };
 }
@@ -98,6 +114,7 @@ function serialize(snapshot) {
 export function createFirestoreBuildRepository(db) {
     const collection = db.collection("builds_v2");
     const owned = (userId) => collection.where("userId", "==", userId);
+    const ordered = (userId) => owned(userId).orderBy("updatedAt", "desc");
     const byId = (id) => collection.doc(id);
     const isOwner = (snapshot, userId) => Boolean(userId) && snapshot.data()?.userId === userId;
 
@@ -133,17 +150,20 @@ export function createFirestoreBuildRepository(db) {
         async count(userId) {
             return (await owned(userId).count().get()).data().count;
         },
+        async recent(userId, limit) {
+            const snapshot = await ordered(userId).limit(limit).get();
+            return snapshot.docs.map(serialize);
+        },
         async list(userId, { page = 1, limit = 20 } = {}) {
             if (!Number.isSafeInteger(page) || page < 1 || page > 100
                 || !Number.isSafeInteger(limit) || limit < 1 || limit > 50) {
                 throw new RangeError("Invalid pagination.");
             }
-            const query = owned(userId);
             const [snapshot, count] = await Promise.all([
-                query.orderBy("updatedAt", "desc").offset((page - 1) * limit).limit(limit).get(),
-                query.count().get()
+                ordered(userId).offset((page - 1) * limit).limit(limit).get(),
+                this.count(userId)
             ]);
-            return { items: snapshot.docs.map(serialize), total: count.data().count, page, limit };
+            return { items: snapshot.docs.map(serialize), total: count, page, limit };
         },
         async get(userId, id) {
             const snapshot = await byId(id).get();
@@ -154,7 +174,7 @@ export function createFirestoreBuildRepository(db) {
             const updated = await db.runTransaction(async (transaction) => {
                 const snapshot = await transaction.get(ref);
                 if (!isOwner(snapshot, userId)) return false;
-                if (expectedUpdatedAt && serialize(snapshot).updatedAt !== expectedUpdatedAt) {
+                if (expectedUpdatedAt && isoTimestamp(snapshot.data().updatedAt) !== expectedUpdatedAt) {
                     throw new BuildConflict();
                 }
                 const changes = Object.keys(build).length === 1 && Object.hasOwn(build, "name")
@@ -182,14 +202,36 @@ function provider(userId) {
         ?? (process.env.NODE_ENV === "development" ? "local" : "firestore");
     if (source === "local" && process.env.NODE_ENV === "development") return localBuilds;
     if (source === "firestore") return createFirestoreBuildRepository(adminDb);
-    throw new Error("Build storage unavailable.");
+    throw new Error("Invalid BUILD_DATA_SOURCE.");
 }
 
 export const buildRepository = {
     create: (uid, ...args) => provider(uid).create(uid, ...args),
-    list: (uid, ...args) => provider(uid).list(uid, ...args),
+    async list(uid, ...args) {
+        try {
+            return await provider(uid).list(uid, ...args);
+        } catch (error) {
+            logBuildReadFailure("builds_v2.list", error);
+            throw error;
+        }
+    },
     get: (uid, ...args) => provider(uid).get(uid, ...args),
+    async recent(uid, limit) {
+        try {
+            return await provider(uid).recent(uid, limit);
+        } catch (error) {
+            logBuildReadFailure("builds_v2.recent", error);
+            throw error;
+        }
+    },
     update: (uid, ...args) => provider(uid).update(uid, ...args),
     delete: (uid, ...args) => provider(uid).delete(uid, ...args),
-    count: (uid) => provider(uid).count(uid)
+    async count(uid) {
+        try {
+            return await provider(uid).count(uid);
+        } catch (error) {
+            logBuildReadFailure("builds_v2.count", error);
+            throw error;
+        }
+    }
 };

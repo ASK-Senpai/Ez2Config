@@ -3,7 +3,8 @@
 // user and legacy rules. Every overlapping allow must exclude these roots.
 function isServerOnlyV2(collection) {
   return collection in [
-    "components_v2", "motherboard_support_v2", "builds_v2", "hardware_metadata", "billing_test", "billing_live"
+    "components_v2", "motherboard_support_v2", "builds_v2", "hardware_metadata", "billing_test", "billing_live",
+    "ai_reports", "ai_usage", "ai_global_usage", "ai_generation_jobs"
   ];
 }
 
@@ -23,6 +24,18 @@ match /billing_test/{document=**} {
   allow read, write: if false;
 }
 match /billing_live/{document=**} {
+  allow read, write: if false;
+}
+match /ai_reports/{document=**} {
+  allow read, write: if false;
+}
+match /ai_usage/{document=**} {
+  allow read, write: if false;
+}
+match /ai_global_usage/{document=**} {
+  allow read, write: if false;
+}
+match /ai_generation_jobs/{document=**} {
   allow read, write: if false;
 }
 
