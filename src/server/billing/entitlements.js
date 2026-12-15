@@ -43,6 +43,7 @@ function describeMembership(agreement, payment, payments) {
 
   return {
     subscriptionId: agreement.subscriptionId,
+    paymentId: payment.paymentId,
     name: agreement.planName,
     amountPaise: agreement.amountPaise,
     status,
@@ -117,13 +118,15 @@ export async function getBillingStatus(uid) {
       payments: payments.map((item) => ({
         id: item.paymentId,
         invoiceId: item.invoiceId,
+        invoiceUrl: item.invoiceUrl ?? null,
+        currency: item.currency,
         date: item.paidAt ?? item.periodStart,
         amountPaise: item.amountPaise,
         amountRefunded: item.amountRefunded,
         refunds: item.refunds ?? [],
       })),
     };
-  }).filter((item) => item.payments.length || terminalStatuses.has(item.status))
+  }).filter((item) => item.payments.length > 0)
     .sort((a, b) => (b.payments[0]?.date ?? 0) - (a.payments[0]?.date ?? 0));
 
   return {

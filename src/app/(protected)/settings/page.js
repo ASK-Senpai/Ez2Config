@@ -17,11 +17,12 @@ export const metadata = {
   description: "Manage your EZConfig account.",
 };
 
-async function SettingsContent() {
+async function SettingsContent({ searchParams }) {
   const user = await getUserProfile();
-  const [billing, configuration] = await Promise.all([
+  const [billing, configuration, query] = await Promise.all([
     getBillingStatus(user.uid).catch(() => null),
     getCheckoutConfiguration(),
+    searchParams,
   ]);
 
   return (
@@ -40,6 +41,7 @@ async function SettingsContent() {
         <BillingPanel
           key={user.uid + ":" + configuration.mode}
           initialStatus={billing}
+          startUpgrade={query?.upgrade === "1"}
           configuration={configuration}
           brandName={business.name}
         />
@@ -104,7 +106,7 @@ async function SettingsContent() {
   );
 }
 
-export default function SettingsPage() {
+export default function SettingsPage({ searchParams }) {
   return (
     <Suspense
       fallback={
@@ -113,7 +115,7 @@ export default function SettingsPage() {
         </p>
       }
     >
-      <SettingsContent />
+      <SettingsContent searchParams={searchParams} />
     </Suspense>
   );
 }

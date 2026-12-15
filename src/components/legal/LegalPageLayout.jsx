@@ -36,7 +36,7 @@ export default function LegalPageLayout({ title, description, sections, currentP
           <p className="leading-relaxed text-secondary">{description}</p>
           {billingMode === "test" && (
             <p className="text-sm text-secondary">
-              Razorpay Test Mode uses simulated subscription payments. No real money is charged, and AI features remain coming soon.
+              Test environment — no real money will be charged.
             </p>
           )}
           {(policies.effectiveDate || policies.lastUpdatedDate) && (

@@ -63,7 +63,7 @@ export function billingHandler(action, handler) {
       const user = await getSession();
       if (!user) throw new BillingError(401, "Sign in to manage your subscription.");
       if (billingMode || action !== "status") await rateLimit(user.uid, action, requestLimits[action]);
-      const body = action === "verify" ? parseJson(await readBody(request, 2048)) : undefined;
+      const body = ["create", "verify"].includes(action) ? parseJson(await readBody(request, 2048)) : undefined;
       return billingResponse(await handler(user, body));
     } catch (error) {
       return billingFailure(error, action);

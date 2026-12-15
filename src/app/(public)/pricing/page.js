@@ -41,11 +41,15 @@ async function CheckoutLink() {
     session ? getBillingStatus(session.uid).catch(() => null) : null,
   ]);
 
-  let label = configuration.mode === "test" ? "Test Checkout" : "Upgrade to Premium";
-  if (billing?.membership || billing?.canCancel) label = "Manage Subscription";
+  let label = "Upgrade to Premium";
+  let startUpgrade = true;
+  if (billing?.membership || billing?.canCancel) {
+    label = "Manage Subscription";
+    startUpgrade = false;
+  }
   else if (billing?.attempt) {
-    label = billing.attempt.canResume && configuration.enabled ? "Continue Checkout"
-      : billing.attempt.status === "verification_pending" ? "View Pending Verification" : "View Billing Status";
+    startUpgrade = billing.attempt.canResume && configuration.enabled;
+    label = startUpgrade ? "Complete Payment" : "View Billing Status";
   } else if (!configuration.enabled || (session && !billing?.canCheckout)) {
     return <p className="text-sm text-secondary">Payment service currently unavailable.</p>;
   }
@@ -54,12 +58,14 @@ async function CheckoutLink() {
     <>
       {configuration.enabled && (
         <p className="text-sm text-secondary">
-          {configuration.mode === "test" && <><strong className="text-foreground">Test Mode.</strong> No real money is charged.{" "}</>}
-          {configuration.monthlyPrice}/month in {configuration.currency} for {configuration.cycles} billing cycles. Authorize recurring charges through Razorpay. You can cancel future renewals in Account Settings.
+          Up to {configuration.cycles} monthly payments with automatic renewal unless cancelled earlier. Cancel in Account Settings.
         </p>
       )}
+      {configuration.enabled && configuration.mode === "test" && (
+        <p className="text-sm text-secondary">Test environment — no real money will be charged.</p>
+      )}
       <Link
-        href={session ? "/settings#billing" : "/login?next=billing"}
+        href={session ? startUpgrade ? "/settings?upgrade=1#billing" : "/settings#billing" : "/login?next=upgrade"}
         className="inline-flex rounded-md bg-accent px-4 py-2.5 text-sm font-medium text-black hover:bg-accent-hover"
       >
         {label}
@@ -102,7 +108,7 @@ export default function PricingPage() {
             <h2 className="text-xl font-medium">{premium.name}</h2>
             <p className="text-3xl font-semibold text-accent">{premium.monthlyPrice || "Price unavailable"}{premium.monthlyPrice && <span className="text-base font-normal text-secondary">/month</span>}</p>
             <p className="text-secondary">{premium.description} through a monthly digital subscription.</p>
-            <p className="text-secondary">Includes all Free features plus the planned Premium-only AI features below.</p>
+            <p className="text-secondary">Includes the PC building and analysis tools on Free. Premium AI features are coming soon.</p>
             <div className="mt-auto space-y-3 border-t border-border pt-4">
               <Suspense fallback={<p className="text-sm text-secondary">Checking checkout availability...</p>}>
                 <CheckoutLink />

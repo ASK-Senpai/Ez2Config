@@ -56,7 +56,8 @@ async function billingRequest(action, body, signal) {
   const response = await fetch(`/api/billing/subscription/${action}`, {
     method: action === "status" ? "GET" : "POST",
     cache: "no-store",
-    signal,
+    signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(15000)])
+      : AbortSignal.timeout(action === "create" ? 30000 : 15000),
     ...(body && { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
   });
   const data = await response.json().catch(() => null);
@@ -90,9 +91,10 @@ function BillingHistory({ history }) {
           <ul className="mt-2 space-y-2">
             {agreement.payments.map((payment) => (
               <li key={payment.id} className="break-all border-t border-border pt-2 text-secondary">
-                <p>{day(payment.date)} · {money(payment.amountPaise)} · {payment.amountRefunded >= payment.amountPaise
+                <p>{day(payment.date)} · {money(payment.amountPaise)} {payment.currency} · {payment.amountRefunded >= payment.amountPaise
                   ? "Fully refunded" : payment.amountRefunded ? "Partially refunded" : "Captured"}</p>
                 <p>Payment {payment.id} · Invoice {payment.invoiceId}</p>
+                {payment.invoiceUrl && <a href={payment.invoiceUrl} rel="noreferrer" target="_blank" className="text-accent hover:underline">View Razorpay invoice</a>}
                 {payment.refunds.map((refund) => (
                   <p key={refund.id}>Refund {refund.id} · {money(refund.amountPaise)}</p>
                 ))}
@@ -105,28 +107,37 @@ function BillingHistory({ history }) {
   );
 }
 
-export default function BillingPanel({ initialStatus, configuration, brandName }) {
+export default function BillingPanel({ initialStatus, configuration, brandName, startUpgrade }) {
   const [billing, setBilling] = useState(initialStatus);
   const [busy, setBusy] = useState("");
   const [message, setMessage] = useState("");
-  const [confirming, setConfirming] = useState(false);
+  const [confirming, setConfirming] = useState(Boolean(startUpgrade && configuration.enabled &&
+    (initialStatus?.canCheckout || initialStatus?.attempt?.canResume)));
   const [confirmingCancel, setConfirmingCancel] = useState(false);
   const [confirmationPending, setConfirmationPending] = useState(false);
+  const [checkAfterDismissal, setCheckAfterDismissal] = useState(false);
+  const [activation, setActivation] = useState(null);
+  const checkoutSubscription = useRef(null);
   const pending = useRef(false);
-  const { mode, available, enabled, cycles, monthlyPrice, currency, planName } = configuration;
+  const { mode, available, enabled, cycles, monthlyPrice, amountPaise, currency, planName } = configuration;
   const testMode = mode === "test" && available;
   const membership = billing?.membership;
   const attempt = billing?.attempt;
-  const checkoutLabel = testMode ? "Test Checkout" : "Upgrade to Premium";
+  const canPurchase = enabled && (billing?.canCheckout || attempt?.canResume);
   const awaitingVerification = confirmationPending || billing?.status === "verification_pending";
 
+  const shouldPoll = awaitingVerification || checkAfterDismissal;
+
   useEffect(() => {
-    if (!awaitingVerification) return;
+    if (!shouldPoll) return;
     const controller = new AbortController();
     let timer;
 
     function schedule(index) {
-      if (index >= pollDelays.length) return;
+      if (index >= pollDelays.length) {
+        setCheckAfterDismissal(false);
+        return;
+      }
       timer = setTimeout(async () => {
         if (pending.current) {
           schedule(index + 1);
@@ -142,7 +153,16 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
           setBilling(status);
           if (status.membership) {
             setConfirmationPending(false);
-            setMessage("Billing updated. Your verified membership is shown above.");
+            setCheckAfterDismissal(false);
+            if (status.membership.subscriptionId === checkoutSubscription.current) {
+              setActivation(status.membership);
+              setMessage("");
+            }
+            return;
+          }
+          if (!status.attempt && status.status === "free") {
+            setConfirmationPending(false);
+            setCheckAfterDismissal(false);
             return;
           }
         } catch {
@@ -157,7 +177,7 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
       clearTimeout(timer);
       controller.abort();
     };
-  }, [awaitingVerification, mode]);
+  }, [shouldPoll, mode]);
 
   function release() {
     pending.current = false;
@@ -168,13 +188,16 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
     if (pending.current) return;
     pending.current = true;
     setConfirming(false);
+    setCheckAfterDismissal(false);
+    setActivation(null);
     setMessage("");
     setBusy("Loading Razorpay...");
     try {
       await loadCheckout();
       setBusy("Preparing checkout...");
-      const session = await billingRequest("create");
+      const session = await billingRequest("create", { mode, amountPaise, cycles, planName });
       if (session.mode !== mode) throw new Error("Billing configuration changed. Reload this page.");
+      checkoutSubscription.current = session.subscriptionId;
       setBilling(session.billing);
       setBusy("Checkout open");
 
@@ -184,7 +207,7 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
         key: session.keyId,
         subscription_id: session.subscriptionId,
         name: brandName,
-        description: `${planName} monthly digital subscription${testMode ? " (Test Mode)" : ""}`,
+        description: `${planName} monthly digital subscription`,
         image: new URL("/logo.ico", window.location.origin).href,
         prefill: session.prefill,
         theme: { color: "#22c55e" },
@@ -193,14 +216,15 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
           ondismiss() {
             if (verifying) return;
             release();
-            setMessage(failed ? "Payment failed. You can retry checkout." : "Checkout closed.");
+            setMessage(failed ? "Payment unsuccessful. You can retry checkout." : "Checkout closed.");
+            setCheckAfterDismissal(!failed);
           },
         },
         handler: async (result) => {
           if (verifying) return;
           verifying = true;
           pending.current = true;
-          setBusy("Verifying payment...");
+          setBusy("Confirming your payment...");
           try {
             const status = await billingRequest("verify", {
               razorpay_payment_id: result.razorpay_payment_id,
@@ -210,9 +234,10 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
             if (status.mode !== mode) throw new Error("Billing configuration changed. Reload this page.");
             setBilling(status);
             setConfirmationPending(!status.paymentVerified && !status.membership);
-            setMessage(status.paymentVerified
-              ? status.membership ? "Payment verified. Your membership is active." : "Payment verified. Access follows the confirmed paid period."
-              : "Payment verification is pending.");
+            if (status.membershipActivated) setActivation(status.membership);
+            setMessage(status.membershipActivated ? "" : status.paymentVerified
+              ? "Payment confirmed. Access follows the verified paid period."
+              : "Payment verification pending.");
           } catch (error) {
             setConfirmationPending(true);
             setMessage(error.message + " Use Refresh Billing to check your payment.");
@@ -223,7 +248,7 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
       });
       modal.on("payment.failed", () => {
         failed = true;
-        setMessage("The payment failed. Close checkout to try again.");
+        setMessage("Payment unsuccessful. Close checkout to try again.");
       });
       modal.open();
     } catch (error) {
@@ -262,11 +287,11 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
   return (
     <section id="billing" className="scroll-mt-24 rounded-lg border border-border bg-surface p-5 md:p-6">
       <h2 className="font-medium">Billing and subscription</h2>
-      {testMode && <p className="mt-2 text-sm text-secondary">Test Mode. No real money is charged.</p>}
+      {testMode && <p className="mt-2 text-sm text-secondary">Test environment — no real money will be charged.</p>}
 
       {billing ? (
         <dl className="my-4 grid gap-3 text-sm sm:grid-cols-2">
-          <div><dt className="text-secondary">Current plan</dt><dd>{membership?.name ?? "Free"}</dd></div>
+          <div><dt className="text-secondary">Current plan</dt><dd>{membership ? testMode ? "Premium (simulated)" : "Premium" : "Free"}</dd></div>
           <div><dt className="text-secondary">Current price</dt><dd>{money(membership?.amountPaise ?? 0)}/month</dd></div>
           <div><dt className="text-secondary">Status</dt><dd>{statusLabels[membership?.status ?? "free"]}</dd></div>
           {membership && <>
@@ -282,7 +307,7 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
       ) : <p className="my-4 text-sm text-secondary">Could not load billing. Refresh billing to try again.</p>}
 
       {awaitingVerification ? (
-        <p className="my-4 text-sm text-secondary">Payment verification pending. Your current plan stays in place while Razorpay confirms the charge and invoice.</p>
+        <p className="my-4 text-sm text-secondary">Confirming your payment. You can leave this page. Your account will update once the payment is verified.</p>
       ) : attempt && (
         <p className="my-4 text-sm text-secondary">
           {statusLabels[attempt.status]}. Premium access starts after payment verification.
@@ -291,8 +316,8 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
 
       {!enabled && <p className="my-4 text-sm text-secondary">Payment service currently unavailable for new purchases.</p>}
       <div className="flex flex-wrap items-center gap-3">
-        {enabled && !awaitingVerification && (billing?.canCheckout || attempt?.canResume) && (
-          <Button disabled={Boolean(busy)} onClick={() => setConfirming(true)}>{attempt ? "Continue Checkout" : checkoutLabel}</Button>
+        {canPurchase && !awaitingVerification && (
+          <Button disabled={Boolean(busy)} onClick={() => setConfirming(true)}>{attempt ? "Complete Payment" : "Upgrade to Premium"}</Button>
         )}
         {billing?.canCancel && <Button variant="outline" disabled={Boolean(busy)} onClick={() => setConfirmingCancel(true)}>
           {membership ? "Cancel Subscription" : "Stop Future Renewals"}
@@ -302,19 +327,25 @@ export default function BillingPanel({ initialStatus, configuration, brandName }
         <Link href="/contact#support" className="text-sm text-accent hover:underline">Billing Support</Link>
       </div>
       {(busy || message) && <p role="status" className="mt-3 text-sm text-secondary">{busy || message}</p>}
+      {activation && membership?.paymentId === activation.paymentId && (
+        <div role="status" className="mt-4 rounded-md border border-accent/40 p-3 text-sm">
+          <p className="font-medium">Premium activated{testMode && " (simulated purchase)"}</p>
+          <p className="mt-1 text-secondary">{activation.name} · {money(activation.amountPaise)} paid · {statusLabels[membership.status]}</p>
+          <p className="text-secondary">Access from {day(activation.paidPeriodStart)} to {day(activation.paidAccessEnds)}.</p>
+        </div>
+      )}
       <BillingHistory history={billing?.history ?? []} />
 
-      {confirming && (
-        <Modal title={checkoutLabel} submitLabel="Continue to Razorpay" onClose={() => setConfirming(false)} onSubmit={openCheckout}>
+      {confirming && canPurchase && !awaitingVerification && (
+        <Modal title="Upgrade to Premium" submitLabel="Continue to Payment" onClose={() => setConfirming(false)} onSubmit={openCheckout}>
           <p className="text-sm text-secondary">
-            {planName} is {monthlyPrice} per month in {currency} for {cycles} billing cycles. Review the recurring charges in Razorpay before authorizing payment. {testMode && "This is a simulation. No real money is charged."}
+            <strong>{planName}</strong> · {monthlyPrice} per month ({currency}). Up to {cycles} automatic monthly payments unless cancelled earlier.
           </p>
-          <p className="text-sm text-secondary">You can cancel eligible renewals from Account Settings. AI features are coming soon.</p>
+          <p className="text-sm text-secondary">Cancel future renewals in Account Settings. AI features are coming soon.</p>
+          {testMode && <p className="text-sm text-secondary">Test environment — no real money will be charged.</p>}
           <p className="flex flex-wrap gap-3 text-sm text-accent">
-            <Link href="/terms-and-conditions" className="hover:underline">Terms</Link>
-            <Link href="/privacy-policy" className="hover:underline">Privacy</Link>
+            <Link href="/terms-and-conditions" className="hover:underline">Terms and Conditions</Link>
             <Link href="/refund-policy" className="hover:underline">Cancellation and refunds</Link>
-            <Link href="/shipping-policy" className="hover:underline">Digital delivery</Link>
           </p>
         </Modal>
       )}

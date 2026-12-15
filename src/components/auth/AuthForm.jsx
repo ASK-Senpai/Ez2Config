@@ -51,7 +51,8 @@ function getErrorMessage(error) {
 }
 
 export default function AuthForm({ mode = "login", next }) {
-  const destination = next === "billing" ? "/settings#billing" : "/dashboard";
+  const destination = next === "upgrade" ? "/settings?upgrade=1#billing"
+    : next === "billing" ? "/settings#billing" : "/dashboard";
   const isRegister = mode === "register";
 
   const [loading, setLoading] = useState(null);
@@ -288,7 +289,7 @@ export default function AuthForm({ mode = "login", next }) {
           : "Don't have an account? "}
 
         <Link
-          href={(isRegister ? "/login" : "/register") + (next === "billing" ? "?next=billing" : "")}
+          href={(isRegister ? "/login" : "/register") + (next === "upgrade" ? "?next=upgrade" : next === "billing" ? "?next=billing" : "")}
           className="text-accent hover:underline"
         >
           {isRegister ? "Log in" : "Sign up"}

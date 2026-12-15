@@ -8,7 +8,7 @@ export const metadata = {
 
 async function LoginForm({ searchParams }) {
   const { next } = await searchParams;
-  return <AuthForm mode="login" next={next === "billing" ? "billing" : undefined} />;
+  return <AuthForm mode="login" next={next === "upgrade" || next === "billing" ? next : undefined} />;
 }
 
 export default function LoginPage({ searchParams }) {

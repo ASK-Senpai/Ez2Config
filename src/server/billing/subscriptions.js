@@ -78,9 +78,14 @@ async function recoverReservation(client, accountRef, reservation) {
   throw new BillingError(409, "The earlier checkout could not be confirmed. Try again shortly or contact support.");
 }
 
-export async function createCheckout(user) {
+export async function createCheckout(user, acceptedTerms) {
   const configuration = await getCheckoutConfiguration();
   if (!configuration.enabled) throw new BillingError(503, "Payment service currently unavailable.");
+  // Compare the terms shown in the dialog with current server configuration.
+  if (acceptedTerms?.mode !== configuration.mode || acceptedTerms.amountPaise !== checkout.amountPaise ||
+      acceptedTerms.cycles !== checkout.cycles || acceptedTerms.planName !== checkout.name) {
+    throw new BillingError(409, "Subscription terms changed. Reload the page and review them before paying.");
+  }
   const { accounts, subscriptions, payments } = billingCollections();
   const client = razorpay();
   const accountRef = accounts.doc(user.uid);
@@ -195,8 +200,11 @@ export async function verifyCheckout(user, body) {
       transaction.update(ref, { confirmationPaymentId: paymentId });
     }
   });
-  const result = await reconcileSubscription(client, id, { uid: user.uid, paymentId, fromCheckout: true });
-  return { ...(await getBillingStatus(user.uid)), paymentVerified: result.verified };
+  const result = await reconcileSubscription(client, id, { uid: user.uid, paymentId });
+  const billing = await getBillingStatus(user.uid);
+  return { ...billing, paymentVerified: result.verified, membershipActivated: Boolean(
+    result.verified && billing.membership?.subscriptionId === id && billing.membership.paymentId === paymentId
+  ) };
 }
 
 export async function refreshSubscription(user) {

@@ -79,6 +79,7 @@ export async function getCheckoutConfiguration() {
     enabled: reason === null,
     planName: checkout.name,
     monthlyPrice: checkout.monthlyPrice,
+    amountPaise: checkout.amountPaise,
     currency: checkout.currency,
     period: checkout.period,
     cycles,

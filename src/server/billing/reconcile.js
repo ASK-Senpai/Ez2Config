@@ -19,6 +19,16 @@ export function providerState(subscription) {
   };
 }
 
+function invoiceUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && url.hostname === "rzp.io" && !url.username && !url.password
+      ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
 function isPaidInvoice(invoice, record) {
   return providerId(invoice.id, "inv_") && invoice.status === "paid" &&
     (!invoice.subscription_id || invoice.subscription_id === record.subscriptionId) &&
@@ -72,6 +82,7 @@ async function loadCharge(client, record, provider, options, payments) {
     subscriptionId: record.subscriptionId,
     paymentId,
     invoiceId: invoice.id,
+    invoiceUrl: invoiceUrl(invoice.short_url),
     amountPaise: payment.amount,
     amountRefunded: payment.status === "refunded" ? payment.amount : 0,
     currency: payment.currency,
@@ -150,10 +161,10 @@ export async function reconcileSubscription(client, subscriptionId, options = {}
         }
       }
       transaction.set(ref, {
-        ...state,
-        confirmationPaymentId: charge || terminalStatuses.has(provider.status) ? null
-          : options.fromCheckout ? options.paymentId : record.confirmationPaymentId ?? null,
-        cancellationAt: terminalStatuses.has(provider.status) ? null
+        ...(!terminalStatuses.has(record.providerStatus) || terminalStatuses.has(provider.status) ? state : {}),
+        confirmationPaymentId: charge || terminalStatuses.has(provider.status) || terminalStatuses.has(record.providerStatus)
+          ? null : record.confirmationPaymentId ?? null,
+        cancellationAt: terminalStatuses.has(provider.status) || terminalStatuses.has(record.providerStatus) ? null
           : record.cancellationAt ?? null,
         updatedAt: timestamp(),
       }, { merge: true });
