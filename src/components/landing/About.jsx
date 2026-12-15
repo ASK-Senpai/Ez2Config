@@ -1,4 +1,6 @@
+import Link from "next/link";
 import Container from "@/components/ui/Container";
+import { business } from "@/lib/config/business";
 
 export default function About() {
   return (
@@ -35,21 +37,14 @@ export default function About() {
             </p>
 
             <p>
-              EZConfig is a web application being developed
-              to bring these tools together in one place,
-              helping users plan a PC build based on their
-              requirements and budget.
+              {business.name} brings these tools together so you can plan a build that fits your requirements and budget.
             </p>
 
             <p>
-              Performance results will be estimated using
-              benchmark data and predefined calculations,
-              rather than actual hardware testing.
+              Performance results use benchmark data and hardware models. Component prices come from independent retailers for reference. Any hardware purchases are made directly with those retailers.
             </p>
 
-            <p className="text-sm text-muted">
-              Currently under development.
-            </p>
+            <Link href="/about" className="text-accent hover:underline">About {business.name}</Link>
           </div>
 
         </div>

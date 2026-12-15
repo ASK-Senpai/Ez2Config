@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Container from "@/components/ui/Container";
+import { pricing } from "@/lib/config/pricing";
 
 export default function Hero() {
   return (
@@ -35,7 +36,7 @@ export default function Hero() {
             you buy.
           </p>
 
-          <div className="mt-8 flex justify-center">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-5">
             <Link
               href="/register"
               className="
@@ -62,6 +63,9 @@ export default function Hero() {
               >
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
+            </Link>
+            <Link href="/pricing" className="text-sm text-accent hover:underline">
+              {pricing.premium.monthlyPrice ? `Premium coming soon · ${pricing.premium.monthlyPrice}/month` : "See pricing"}
             </Link>
           </div>
 

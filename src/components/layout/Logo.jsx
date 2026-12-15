@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function Logo({ href = "/" }) {
+export default function Logo({ href = "/", name = "EZ2Config" }) {
   return (
     <Link href={href} className="inline-flex items-center gap-2">
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -13,7 +13,7 @@ export default function Logo({ href = "/" }) {
       />
 
       <span className="text-xl font-semibold tracking-tight">
-        EZConfig
+        {name}
       </span>
     </Link>
   );

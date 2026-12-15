@@ -1,6 +1,7 @@
 import "server-only";
 
 import nodemailer from "nodemailer";
+import { business } from "@/lib/config/business";
 
 function getTransporter() {
   const email = process.env.SMTP_EMAIL;
@@ -27,27 +28,29 @@ function getTransporter() {
 export async function sendContactEmail({
   name,
   email,
+  category,
   message,
 }) {
   const transporter = getTransporter();
 
   const result = await transporter.sendMail({
     from: {
-      name: "EZConfig Contact",
+      name: `${business.name} Contact`,
       address: process.env.SMTP_EMAIL,
     },
 
-    to: "asksenpai.dev@gmail.com",
+    to: business.supportEmail,
 
-    replyTo: email,
+    replyTo: { address: email },
 
-    subject: "New EZConfig contact inquiry",
+    subject: `${business.name} enquiry — ${category}`,
 
     text: [
       "New contact form submission",
       "",
       `Name: ${name}`,
       `Email: ${email}`,
+      `Category: ${category}`,
       "",
       "Message:",
       message,

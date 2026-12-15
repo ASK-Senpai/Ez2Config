@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+
+import { enquiryCategories } from "@/lib/config/contact";
 
 import {
   CheckCircle2,
@@ -40,28 +43,24 @@ export default function ContactForm() {
         body: JSON.stringify({
           name: formData.get("name"),
           email: formData.get("email"),
+          category: formData.get("category"),
           message: formData.get("message"),
           website: formData.get("website"),
         }),
       });
 
-      const data = await response.json();
+      const data = await response.json().catch(() => null);
 
-      if (!response.ok || !data.success) {
-        throw new Error(
-          data.message || "Unable to send message."
-        );
+      if (!response.ok || !data?.success) {
+        setError(data?.message || "We could not send your message. Please try again or email customer support.");
+        return;
       }
 
-      setSuccess(
-        "Your message has been sent successfully."
-      );
+      setSuccess(data.message);
 
       form.reset();
-    } catch (error) {
-      setError(
-        error.message || "Something went wrong."
-      );
+    } catch {
+      setError("We could not reach the contact service. Please try again or email customer support.");
     } finally {
       setLoading(false);
     }
@@ -94,6 +93,14 @@ export default function ContactForm() {
         required
         disabled={loading}
       />
+
+      <label className="flex flex-col gap-2 text-sm font-medium">
+        Enquiry category
+        <select name="category" defaultValue="" required disabled={loading} className="min-h-11 rounded-md border border-border bg-surface px-3 text-foreground">
+          <option value="" disabled>Choose a category</option>
+          {enquiryCategories.map((category) => <option key={category} value={category}>{category}</option>)}
+        </select>
+      </label>
 
       <Textarea
         label="Message"
@@ -170,6 +177,9 @@ export default function ContactForm() {
         {loading ? "Sending message..." : "Send message"}
       </Button>
 
+      <p className="text-sm leading-relaxed text-secondary">
+        We use these details to respond to your enquiry. See our <Link href="/privacy-policy" className="text-accent hover:underline">Privacy Policy</Link>. Keep passwords, OTPs and payment credentials out of your message.
+      </p>
     </form>
   );
 }

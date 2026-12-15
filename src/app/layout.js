@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import { business } from "@/lib/config/business";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "EZConfig",
+  title: business.name,
   description: "PC Builder and Hardware Analysis System",
 };
 

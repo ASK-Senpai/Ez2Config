@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Container from "@/components/ui/Container";
 
 const features = [
@@ -27,9 +28,9 @@ const features = [
       "Compare component prices and understand the total cost and value of your PC build.",
   },
   {
-    title: "AI recommendations",
+    title: "Save and compare builds",
     description:
-      "Get explanations of performance results and suggestions for improving your configuration.",
+      "Keep your configurations and compare alternatives before choosing a build.",
   },
 ];
 
@@ -50,9 +51,7 @@ export default function Features() {
           </h2>
 
           <p className="mt-4 text-secondary leading-relaxed">
-            We are developing tools to help you make better
-            hardware decisions, from component selection
-            to performance analysis.
+            Use the Free tools to choose components, review compatibility and compare estimated performance for your build.
           </p>
         </div>
 
@@ -89,6 +88,10 @@ export default function Features() {
             </article>
           ))}
         </div>
+
+        <p className="mt-6 max-w-2xl leading-relaxed text-secondary">
+          AI features are coming soon. The Basic AI Summary is planned for both plans, with advanced analysis planned for Premium. <Link href="/pricing" className="text-accent hover:underline">Compare Free and Premium</Link>.
+        </p>
 
       </Container>
     </section>

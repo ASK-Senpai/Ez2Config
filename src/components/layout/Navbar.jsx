@@ -8,15 +8,11 @@ import Logo from "@/components/layout/Logo";
 import Container from "@/components/ui/Container";
 import LogoutButton from "@/components/auth/LogoutButton";
 
-const links = [
-  { name: "Home", href: "/" },
-  { name: "Features", href: "/#features" },
-  { name: "About", href: "/#about" },
-  { name: "Contact", href: "/contact" },
-];
+import { publicLinks } from "@/lib/config/public-links";
 
 export default function Navbar({
   isAuthenticated = false,
+  brandName,
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -26,30 +22,30 @@ export default function Navbar({
       <Container className="flex h-[72px] items-center justify-between">
 
         {/* Logo */}
-        <Logo />
+        <Logo name={brandName} />
 
         {/* Desktop navigation */}
-        <nav className="hidden md:flex items-center gap-8">
-          {links.map((link) => (
+        <nav className="hidden lg:flex items-center gap-6">
+          {publicLinks.map(([name, href]) => (
             <Link
-              key={link.name}
-              href={link.href}
+              key={name}
+              href={href}
               className={`
                 text-sm transition-colors duration-150
                 ${
-                  pathname === link.href
+                  pathname === href
                     ? "text-foreground"
                     : "text-secondary hover:text-foreground"
                 }
               `}
             >
-              {link.name}
+              {name}
             </Link>
           ))}
         </nav>
 
         {/* Desktop authentication links */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-3">
 
           {isAuthenticated ? (
             <>
@@ -101,7 +97,7 @@ export default function Navbar({
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden p-2 text-foreground"
+          className="lg:hidden p-2 text-foreground"
         >
           <svg
             width="24"
@@ -127,21 +123,21 @@ export default function Navbar({
       {menuOpen && (
         <nav
           id="mobile-navigation"
-          className="md:hidden border-t border-border"
+          className="lg:hidden border-t border-border"
         >
           <Container className="flex flex-col gap-5 py-6">
 
-            {links.map((link) => (
+            {publicLinks.map(([name, href]) => (
               <Link
-                key={link.name}
-                href={link.href}
+                key={name}
+                href={href}
                 onClick={() => setMenuOpen(false)}
                 className="
                   text-sm text-secondary
                   hover:text-foreground
                 "
               >
-                {link.name}
+                {name}
               </Link>
             ))}
 
