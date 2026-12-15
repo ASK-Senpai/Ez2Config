@@ -1,20 +1,20 @@
 import "server-only";
 
-function plannedFeature(requiresPremium, requiresGroq, quotaGroup) {
+function feature(requiresPremium, requiresGroq, quotaGroup, implemented = false) {
   return Object.freeze({
     requiresAuthentication: true,
     requiresPremium,
     requiresGroq,
     quotaGroup,
-    implemented: false,
+    implemented,
   });
 }
 
 export const AI_FEATURES = Object.freeze({
-  basic_summary: plannedFeature(false, true, "basic"),
-  advanced_report: plannedFeature(true, true, "advanced"),
-  future_proof_rating: plannedFeature(true, false, null),
-  upgrade_suggestions: plannedFeature(true, true, "advanced"),
-  build_optimizer: plannedFeature(true, false, "optimizer"),
-  advanced_comparison: plannedFeature(true, true, "advanced"),
+  basic_summary: feature(false, true, "basic", true),
+  advanced_report: feature(true, true, "advanced", true),
+  future_proof_rating: feature(true, false, null, true),
+  upgrade_suggestions: feature(true, true, "advanced"),
+  build_optimizer: feature(true, false, "optimizer", true),
+  advanced_comparison: feature(true, true, "advanced", true),
 });

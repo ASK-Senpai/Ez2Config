@@ -9,6 +9,10 @@ import ComponentSelector from "./ComponentSelector";
 import BuildSummary from "./BuildSummary";
 import CompatibilityPanel from "./CompatibilityPanel";
 import AnalysisPanel from "./AnalysisPanel";
+import AiBuildSummary from "./AiBuildSummary";
+import FutureProofPanel from "./FutureProofPanel";
+import AdvancedAiReport from "./AdvancedAiReport";
+import BuildOptimizer from "./BuildOptimizer";
 import BuildActions from "./BuildActions";
 import BottleneckPanel from "./BottleneckPanel";
 import Modal from "@/components/ui/Modal";
@@ -20,14 +24,15 @@ import {
     getGraphicsStatus
 } from "@/lib/hardware/builder";
 
-export default function PCBuilder() {
+export default function PCBuilder({ initialPremiumAccess = "unavailable" }) {
     const params = useSearchParams();
     const buildId = params.get("buildId");
     return <BuilderEditor key={buildId ?? "new"} requestedBuildId={buildId}
-        addCategory={params.get("addCategory")} addId={params.get("addId")} />;
+        addCategory={params.get("addCategory")} addId={params.get("addId")}
+        initialPremiumAccess={initialPremiumAccess} />;
 }
 
-function BuilderEditor({ requestedBuildId, addCategory, addId }) {
+function BuilderEditor({ requestedBuildId, addCategory, addId, initialPremiumAccess }) {
     const workspace = useBuilderWorkspace();
     const router = useRouter();
     const [initialDraft] = useState(() => {
@@ -49,7 +54,7 @@ function BuilderEditor({ requestedBuildId, addCategory, addId }) {
     const graphics = getGraphicsStatus(build);
     const graphicsId = graphics.type === "integrated" ? graphics.id : null;
     const buildKey = componentSlots
-        .map((slot) => build[slot.key]?.id ?? "-")
+        .map((slot) => build[slot.key] ? `${build[slot.key].id}x${build[slot.key].quantity ?? 1}` : "-")
         .join(":");
     const handleCompatibilityResult = useCallback((result) => {
         setCompatibilitySnapshot({ key: buildKey, result });
@@ -57,6 +62,12 @@ function BuilderEditor({ requestedBuildId, addCategory, addId }) {
     const compatibility = compatibilitySnapshot?.key === buildKey
         ? compatibilitySnapshot.result
         : null;
+    const analysisComponents = Object.fromEntries(componentSlots.flatMap(({ key }) => {
+        const component = build[key];
+        const id = component?.id ?? unavailable[key];
+        return id ? [[key, component?.quantity > 1 ? { id, quantity: component.quantity } : id]] : [];
+    }));
+    const analysisContextKey = JSON.stringify([build, integratedGraphics?.id === graphicsId ? integratedGraphics : null, compatibility]);
 
     useEffect(() => {
         if (!requestedBuildId || initialDraft) return;
@@ -200,6 +211,13 @@ function BuilderEditor({ requestedBuildId, addCategory, addId }) {
         setActiveSlot(null);
     }
 
+    function applyOptimizedBuild(components) {
+        setBuild({ ...createEmptyBuild(), ...components });
+        setUnavailable({});
+        setCompatibilitySnapshot(null);
+        setActiveSlot(null);
+    }
+
     if (!restored) {
         return loadError
             ? <p role="alert" className="text-error">{loadError}</p>
@@ -278,10 +296,37 @@ function BuilderEditor({ requestedBuildId, addCategory, addId }) {
                     compatibility={compatibility}
                         resolution={analysisOptions.resolution}
                         preset={analysisOptions.preset}
+                        quantities={Object.fromEntries(Object.entries(build).map(([category, item]) => [category, item?.quantity ?? 1]))}
                         onResolutionChange={(resolution) => setAnalysisOptions((current) => ({ ...current, resolution }))}
                         onPresetChange={(preset) => setAnalysisOptions((current) => ({ ...current, preset }))}
                 />
             </div>
+
+            <AiBuildSummary
+                components={analysisComponents}
+                preferences={analysisOptions}
+                contextKey={analysisContextKey}
+            />
+            <FutureProofPanel
+                components={analysisComponents}
+                preferences={analysisOptions}
+                contextKey={analysisContextKey}
+                initialAccess={initialPremiumAccess}
+            />
+            <AdvancedAiReport
+                components={analysisComponents}
+                preferences={analysisOptions}
+                contextKey={analysisContextKey}
+                initialAccess={initialPremiumAccess}
+            />
+            <BuildOptimizer
+                initialAccess={initialPremiumAccess}
+                components={build}
+                build={build}
+                preferences={analysisOptions}
+                contextKey={analysisContextKey}
+                onApply={applyOptimizedBuild}
+            />
 
             {activeSlot && (
                 <ComponentSelector

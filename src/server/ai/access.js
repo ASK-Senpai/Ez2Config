@@ -16,10 +16,10 @@ export async function authorizeAiFeature(featureId) {
 
   const session = await getSession();
   if (!session?.uid) throw new AiError("authentication_required");
-  assertAiEnabled();
+  const feature = AI_FEATURES[featureId];
+  if (feature.requiresGroq && !feature.requiresPremium) assertAiEnabled();
   await limitAiRequests(session.uid);
 
-  const feature = AI_FEATURES[featureId];
   const { entitlement, paidAccessEnds } = await getPremiumEntitlement(session.uid)
     .catch(() => { throw new AiError("access_unavailable"); });
 
@@ -28,6 +28,7 @@ export async function authorizeAiFeature(featureId) {
       (billingMode === "test" && entitlement === "test_premium"));
 
   if (feature.requiresPremium && !premium) throw new AiError("premium_required");
+  if (feature.requiresGroq && feature.requiresPremium) assertAiEnabled();
   if (!feature.implemented) throw new AiError("feature_not_implemented");
 
   return { uid: session.uid, tier: premium ? "premium" : "free", billingEnvironment: premium ? billingMode : null, feature };

@@ -47,7 +47,7 @@ export function getBuildSummary(build) {
             Number.isFinite(price) &&
             price > 0
         ) {
-            subtotal += price;
+            subtotal += price * (Number.isSafeInteger(component.quantity) && component.quantity > 0 ? component.quantity : 1);
         } else {
             missingPrices++;
         }

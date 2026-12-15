@@ -7,9 +7,9 @@ import { getAiModel } from "./config";
 import { AiError } from "./errors";
 import { canonicalJson, fingerprint } from "./fingerprint";
 import { prepareGroqRequest } from "./groq";
-import { cachedReport, reportContent, reportIdentity } from "./reports";
+import { cachedReport, reportContent, reportIdentity, restoreReportHistory } from "./reports";
 import { beginGeneration, finishGeneration, reserveGeneration } from "./reservations";
-import { usageWindows } from "./usage";
+import { getAiUsage, usageWindows } from "./usage";
 
 function validateBuildIds(buildIds) {
   if (!Array.isArray(buildIds) || buildIds.length > 12 ||
@@ -25,7 +25,7 @@ function validVersion(value) {
 // Only feature-specific server code may supply handlers, prompts or schemas.
 export async function getOrGenerateAiReport({
   featureId, reportType, versions, buildIds = [], loadContext, validate,
-  operation = "primary", groq, calculate,
+  operation = "primary", groq, calculate, includeUsage = false,
 }) {
   const access = await authorizeAiFeature(featureId);
 
@@ -51,7 +51,13 @@ export async function getOrGenerateAiReport({
 
   const usesGroq = access.feature.requiresGroq || explanation;
   const group = explanation ? "advanced" : access.feature.quotaGroup;
-  const model = usesGroq ? getAiModel(access.tier) : null;
+  const modelTier = featureId === "basic_summary" ? "free" : access.tier;
+  const model = usesGroq ? getAiModel(modelTier) : null;
+  async function response(result) {
+    if (!includeUsage) return result;
+    const usage = await getAiUsage(access, group).catch(() => null);
+    return { ...result, usage };
+  }
   const inputs = {
     reportType, operation, model,
     promptVersion: versions.prompt, schemaVersion: versions.schema, methodologyVersion: versions.methodology,
@@ -62,17 +68,24 @@ export async function getOrGenerateAiReport({
 
   const identity = reportIdentity(access, featureId, inputs);
   const cached = cachedReport(await identity.ref.get(), identity, access, validate);
-  if (cached) return { state: "cached", report: cached };
+  if (cached) {
+    await restoreReportHistory(identity.ref);
+    return response({ state: "cached", report: cached });
+  }
 
   if (!usesGroq && typeof calculate !== "function") throw new AiError("ai_configuration_unavailable");
   const provider = usesGroq ? prepareGroqRequest({
-    tier: access.tier, systemPrompt: groq?.systemPrompt, schema: groq?.schema, validate,
+    tier: modelTier, systemPrompt: groq?.systemPrompt, schema: groq?.schema,
+    schemaName: groq?.schemaName, validate,
     context: { hardware: hardwareContext, analysis: analysisInputs },
   }) : null;
 
   // Recheck the cache within the reservation transaction to handle concurrent saves.
   const reservation = await reserveGeneration({ access, identity, group, provider, validate });
-  if (reservation.state !== "reserved") return reservation;
+  if (reservation.state !== "reserved") {
+    if (reservation.state === "cached") await restoreReportHistory(identity.ref);
+    return response(reservation);
+  }
 
   const { lease } = reservation;
   let usedTokens;
@@ -93,11 +106,20 @@ export async function getOrGenerateAiReport({
       tier: access.tier, billingEnvironment: access.billingEnvironment,
       buildIds: [...new Set(buildIds)], ...inputs,
       freshness: JSON.parse(freshnessJson), cacheUntil,
+      history: {
+        hidden: false,
+        title: null,
+        sourceBuilds: builds.map((build) => ({
+          id: build.id,
+          name: typeof build.name === "string" ? build.name : null,
+          revision: fingerprint({ components: build.components ?? {}, analysisOptions: build.analysisOptions ?? {} }),
+        })),
+      },
       content: reportContent(result.content, validate),
     };
     if (!(await finishGeneration(lease, { report, usedTokens }))) throw new AiError("reservation_expired");
     const saved = await identity.ref.get();
-    return { state: "generated", report: saved.data() };
+    return response({ state: "generated", report: saved.data() });
   } catch (error) {
     const retryAt = error instanceof AiError && error.code === "provider_rate_limited" ? error.retryAt : undefined;
     // If finalization itself is unavailable, the lease still expires. A

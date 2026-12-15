@@ -8,7 +8,7 @@ export const metadata = {
 
 async function RegisterForm({ searchParams }) {
   const { next } = await searchParams;
-  return <AuthForm mode="register" next={next === "upgrade" || next === "billing" ? next : undefined} />;
+  return <AuthForm mode="register" next={next === "upgrade" || next === "billing" || next === "compare" ? next : undefined} />;
 }
 
 export default function RegisterPage({ searchParams }) {

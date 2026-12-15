@@ -2,6 +2,13 @@ import "server-only";
 
 const errors = {
   invalid_analysis_input: [400, "The analysis inputs are invalid."],
+  report_not_found: [404, "This report was not found."],
+  report_unavailable: [403, "This report is not available for the current account or deployment."],
+  invalid_report_title: [400, "Enter a title between 1 and 100 characters."],
+  optimizer_incomplete_build: [422, "Select all required components before optimizing."],
+  optimizer_incomplete_price: [422, "A complete recorded build price is required to set the optimization budget."],
+  optimizer_invalid_budget: [422, "The adjusted budget must be greater than zero."],
+  optimizer_timeout: [503, "The search ran out of time before confirming a complete build. Try again."],
   hardware_unavailable: [503, "Hardware catalogue data is temporarily unavailable."],
   context_too_large: [422, "The selected analysis context exceeds the size limit."],
   build_not_found: [404, "A saved build was not found."],

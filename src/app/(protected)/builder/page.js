@@ -3,13 +3,14 @@ import { Suspense } from "react";
 
 import PCBuilder from "@/components/builder/PCBuilder";
 import { requireAuth } from "@/server/auth/requireAuth";
+import { getBillingStatus } from "@/server/billing/entitlements";
 
 export const metadata = {
     title: "PC Builder | EZConfig"
 };
 
 async function BuilderContent() {
-    await requireAuth();
+    const user = await requireAuth();
 
     if (!(await isCatalogueAvailable())) {
         return (
@@ -22,7 +23,9 @@ async function BuilderContent() {
         );
     }
 
-    return <PCBuilder />;
+    const billing = await getBillingStatus(user.uid).catch(() => null);
+    const premiumAccess = billing ? billing.membership ? "premium" : "free" : "unavailable";
+    return <PCBuilder initialPremiumAccess={premiumAccess} />;
 }
 
 export default function BuilderPage() {

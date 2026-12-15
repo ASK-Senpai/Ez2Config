@@ -4,11 +4,19 @@ import { adminDb } from "@/server/firebase/admin";
 import { AiError } from "./errors";
 import { canonicalJson, fingerprint } from "./fingerprint";
 
+export const aiReports = () => adminDb.collection("ai_reports");
+export const aiReport = (id) => aiReports().doc(id);
+
 export function reportIdentity(access, featureId, input) {
   const reportFingerprint = fingerprint({ featureId, ...input });
   const jobId = fingerprint([access.uid, featureId, reportFingerprint]);
   const id = fingerprint([jobId, access.tier, access.billingEnvironment]);
-  return { reportFingerprint, jobId, id, ref: adminDb.collection("ai_reports").doc(id) };
+  return { reportFingerprint, jobId, id, ref: aiReport(id) };
+}
+
+export async function restoreReportHistory(ref) {
+  const snapshot = await ref.get();
+  if (snapshot.data()?.history?.hidden === true) await ref.update({ "history.hidden": false });
 }
 
 export function cachedReport(snapshot, identity, access, validate, now = Date.now()) {

@@ -6,6 +6,7 @@ import { activeGraphicsRelease, graphicsCategories } from "./graphics-benchmark-
 
 const pageSize = 100;
 const maxCategorySize = 2000;
+const catalogueCacheMs = 300_000;
 
 function sameCatalogue(left, right) {
     return left.version === right.version && activeGraphicsRelease(left)?.id === activeGraphicsRelease(right)?.id;
@@ -79,7 +80,8 @@ export function createFirestoreHardwareRepository(db) {
             const collection = items(category);
             const cached = cache.get(category);
             const releaseId = graphicsCategories.includes(category) ? activeGraphicsRelease(metadata)?.id : undefined;
-            if (cached?.version === metadata.version && cached.releaseId === releaseId) return cached.records;
+            if (cached?.version === metadata.version && cached.releaseId === releaseId
+                && cached.expiresAt > Date.now()) return cached.records;
 
             const records = (async () => {
                 const result = [];
@@ -98,7 +100,7 @@ export function createFirestoreHardwareRepository(db) {
                 }
                 return result;
             })();
-            const entry = { version: metadata.version, releaseId, records };
+            const entry = { version: metadata.version, releaseId, records, expiresAt: Date.now() + catalogueCacheMs };
             cache.set(category, entry);
             try {
                 return await records;

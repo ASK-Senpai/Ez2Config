@@ -33,20 +33,6 @@ const statusStyles = {
     }
 };
 
-function issueMessage(issue) {
-    if (issue.code !== "BIOS_CHECK") return issue.message;
-
-    const details = issue.message.match(/\((.*)\)/)?.[1];
-    if (!details) return "Verify the motherboard revision and installed BIOS before installation.";
-
-    const requirements = details.split(", ").map((item) => {
-        const match = item.match(/^(.*?):\s*BIOS\s+(.+)$/);
-        return match ? `${match[1]}: ${match[2]}` : item.replace(/^BIOS\s+/, "Any revision: ");
-    });
-
-    return `Minimum BIOS by revision: ${requirements.join("; ")}. Verify the motherboard revision and installed BIOS.`;
-}
-
 export default function CompatibilityPanel({ build, onResultChange }) {
     const [verification, setVerification] = useState(null);
     const cpuId = build.cpu?.id;
@@ -148,7 +134,7 @@ export default function CompatibilityPanel({ build, onResultChange }) {
                                     {group.issues.map((issue) => (
                                         <div key={issue.code} className={`flex items-start gap-2 text-xs ${group.color}`}>
                                             <group.Icon size={14} className="mt-0.5 shrink-0" />
-                                            <p>{issueMessage(issue)}</p>
+                                            <p>{issue.message}</p>
                                         </div>
                                     ))}
                                 </div>

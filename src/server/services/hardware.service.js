@@ -29,13 +29,13 @@ const licensedCpuMethods = {
     productivity: "blender-cycles-4.5.0-cpu-v1-c6ff025790e6-a2eb802906-amd-ryzen-7800x3d"
 };
 
-function licensedCpuData(item) {
+function licensedCpuData(item, gamingIndex) {
     const normalized = {};
     const sources = [];
     if (item.category !== "cpu") return { normalized, sources };
     const original = item.benchmarks?.normalized;
-    if (item.gamingIndex?.scoreVersion === licensedCpuMethods.gaming
-        && item.gamingIndex.normalizedValue === original?.gamingScore) {
+    if (gamingIndex?.scoreVersion === licensedCpuMethods.gaming
+        && gamingIndex.normalizedValue === original?.gamingScore) {
         normalized.gamingScore = original.gamingScore;
         normalized.gamingScoreVersion = licensedCpuMethods.gaming;
         sources.push({
@@ -93,7 +93,7 @@ function projectHardware(item, research, restricted, metadata, researchMode) {
             return { ...component, approvedForProduction: false, researchRestricted: true,
                 researchBenchmarks, sources: [...sources.values()] };
         }
-        const { normalized, sources } = licensedCpuData(item);
+        const { normalized, sources } = licensedCpuData(item, gamingIndex);
         component.benchmarks = {
             normalized,
             ...(normalized.productivityScore != null ? { measurements: projectBenchmarkMeasurements(item) } : {})
@@ -230,7 +230,7 @@ export const getCatalogueCategory = cache(async function getCatalogueCategory(ca
     const releaseId = activeGraphicsRelease(loaded.metadata)?.id ?? null;
     const previous = projectedCategories.get(category);
     if (previous?.version === version && previous.restricted === restricted && previous.researchMode === researchMode
-        && previous.releaseId === releaseId) return previous.records;
+        && previous.releaseId === releaseId && previous.sourceRecords === loaded.records) return previous.records;
 
     const rows = loaded.records.filter((item) =>
         category === "vgpu" ? item.category === category : isSelectable(item, category, loaded.selectableMotherboardIds));
@@ -243,7 +243,7 @@ export const getCatalogueCategory = cache(async function getCatalogueCategory(ca
         const references = createValueDistribution(records);
         for (const item of records) item.valueRatings = componentValueRatings(item, references, version);
     }
-    projectedCategories.set(category, { version, restricted, researchMode, releaseId, records });
+    projectedCategories.set(category, { version, restricted, researchMode, releaseId, sourceRecords: loaded.records, records });
     return records;
 });
 
@@ -253,7 +253,7 @@ export async function getHardwareById(category, id) {
 }
 
 // Resolve selected records without building the full category value distribution.
-export async function getSelectedHardwareById(category, id, catalogue = null) {
+export async function getSelectedHardwareById(category, id, catalogue = null, { allowResearch = true } = {}) {
     if (!categories.includes(category) || typeof id !== "string" || !/^[a-z0-9-]{1,150}$/.test(id)) return null;
 
     let item;
@@ -271,8 +271,9 @@ export async function getSelectedHardwareById(category, id, catalogue = null) {
     }
     if (!item) return null;
 
-    const restricted = isResearchRestricted(category, metadata);
-    const projected = projectHardware(item, research, restricted, metadata, process.env.HARDWARE_RESEARCH_MODE === "true");
+    const restricted = isResearchRestricted(category, metadata) || (!allowResearch && Boolean(research));
+    const projected = projectHardware(item, research, restricted, metadata,
+        allowResearch && process.env.HARDWARE_RESEARCH_MODE === "true");
     return { ...projected, launchYear: item.launchYear ?? null, sources: projected.sources ?? item.sources ?? [] };
 }
 

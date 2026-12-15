@@ -9,6 +9,7 @@ import {
   Layers,
   Database,
   GitCompare,
+  FileText,
   Settings,
   PanelLeft,
   House,
@@ -46,6 +47,12 @@ const navigation = [
     name: "Compare",
     href: "/compare",
     icon: GitCompare,
+    available: true,
+  },
+  {
+    name: "My Reports",
+    href: "/reports",
+    icon: FileText,
     available: true,
   },
 ];

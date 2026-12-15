@@ -7,6 +7,7 @@ import { presets, resolutions } from "@/lib/hardware/analysis/fps";
 import { buildVerdict, compareGame, compareRatings } from "@/lib/hardware/analysis/compare";
 import { analyzeBuild } from "@/lib/hardware/analysis";
 import RatingValue from "@/components/builder/RatingValue";
+import AdvancedAiComparison from "./AdvancedAiComparison";
 
 const panel = "rounded-lg border border-border bg-surface p-4 sm:p-5";
 const control = "min-w-0 rounded-md border border-border bg-surface p-2 text-sm";
@@ -173,11 +174,12 @@ export function ComparisonResults({ a, b }) {
     );
 }
 
-export default function BuildComparison() {
+export default function BuildComparison({ initialPremiumAccess = "unavailable" }) {
     const params = useSearchParams();
     const [builds, setBuilds] = useState(null);
     const [first, setFirst] = useState(params.get("first") ?? "");
     const [second, setSecond] = useState(params.get("second") ?? "");
+    const [third, setThird] = useState(params.get("third") ?? "");
     const [options, setOptions] = useState({ resolution: "1080p", preset: "high" });
     const [request, setRequest] = useState(null);
     const [result, setResult] = useState(null);
@@ -196,6 +198,8 @@ export default function BuildComparison() {
         return () => { controller.abort(); channel?.close(); };
     }, []);
     const valid = first && second && first !== second && [first, second].every((id) => builds?.some((item) => item.id === id));
+    const selectedBuildIds = useMemo(() => builds ? [...new Set([first, second, third]
+        .filter((id) => id && builds.some((item) => item.id === id)))] : [], [builds, first, second, third]);
     const active = Boolean(valid && request?.first === first && request?.second === second);
     useEffect(() => {
         if (!active) return;
@@ -216,12 +220,12 @@ export default function BuildComparison() {
         {error && <p role="alert" className="text-error">{error}</p>}
         {!builds && !error && <p role="status" className="text-secondary">Loading saved builds…</p>}
         {builds?.length < 2 && <p className="text-sm text-muted">Save at least two builds to compare them.</p>}
-        <div className="grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
-            {[[first, setFirst, second, "A"], [second, setSecond, first, "B"]].map(([value, setter, other, label]) => (
+        <div className="grid gap-3 sm:grid-cols-[1fr_1fr_1fr_auto]">
+            {[[first, setFirst, [second, third], "A"], [second, setSecond, [first, third], "B"], [third, setThird, [first, second], "C (optional)"]].map(([value, setter, others, label]) => (
                 <select key={label} aria-label={"Build " + label} value={builds?.some((x) => x.id === value) ? value : ""}
-                    onChange={(event) => { setter(event.target.value); setRequest(null); }} className={control}>
-                    <option value="">Select build {label}</option>
-                    {builds?.map((item) => <option key={item.id} value={item.id} disabled={item.id === other}>{item.name}</option>)}
+                    onChange={(event) => { setter(event.target.value); if (label !== "C (optional)") setRequest(null); }} className={control}>
+                    <option value="">{label.startsWith("C") ? "Optional build C" : "Select build " + label}</option>
+                    {builds?.map((item) => <option key={item.id} value={item.id} disabled={others.includes(item.id)}>{item.name}</option>)}
                 </select>
             ))}
             <button type="button" disabled={!valid || (active && !shown)}
@@ -239,5 +243,6 @@ export default function BuildComparison() {
         {active && !shown && <p role="status" className="text-sm text-secondary">Calculating comparison…</p>}
         {shown?.error && <p role="alert" className="text-error">{shown.error}</p>}
         {reports && <ComparisonResults a={reports[0]} b={reports[1]} />}
+        <AdvancedAiComparison selectedBuildIds={selectedBuildIds} builds={builds ?? []} resolution={options.resolution} initialAccess={initialPremiumAccess} />
     </main>;
 }

@@ -181,9 +181,16 @@ export async function finishGeneration(lease, { report, usedTokens, retryAt, not
       }
     });
     if (report) {
+      const previousHistory = previous?.data()?.history ?? {};
       transaction.set(lease.identity.ref, {
         ...report,
         createdAt: previous.data()?.createdAt ?? timestamp(),
+        history: {
+          ...previousHistory,
+          ...report.history,
+          hidden: false,
+          title: previousHistory.title ?? report.history?.title ?? null,
+        },
         updatedAt: timestamp(),
       });
     }

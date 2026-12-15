@@ -49,6 +49,11 @@ export function componentContext(record, quantity, detailed) {
     component.launchYear = Number.isInteger(record.launchYear) ? record.launchYear : null;
     component.provenance = (Array.isArray(record.sources) ? record.sources : []).slice(0, 2)
       .map(({ publisher }) => compactValue(publisher)).filter(Boolean);
+    if (category === "motherboard") {
+      const supported = raw?.supportedCpuIds;
+      component.documentedCpuCount = Array.isArray(supported) && (supported.length || raw.cpuSupportListComplete)
+        ? supported.length : null;
+    }
   }
   if (["cpu", "gpu", "vgpu"].includes(category)) {
     if (record.researchBenchmarks) component.researchBenchmarks = true;

@@ -90,7 +90,7 @@ export default function Features() {
         </div>
 
         <p className="mt-6 max-w-2xl leading-relaxed text-secondary">
-          AI features are coming soon. The Basic AI Summary is planned for both plans, with advanced analysis planned for Premium. <Link href="/pricing" className="text-accent hover:underline">Compare Free and Premium</Link>.
+          Basic AI Summary is available to Free and Premium accounts when AI generation is enabled. Premium adds Future-Proof Rating, advanced reports, build optimization and AI build comparison. <Link href="/pricing" className="text-accent hover:underline">Compare Free and Premium</Link>.
         </p>
 
       </Container>

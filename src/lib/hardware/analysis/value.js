@@ -24,12 +24,14 @@ export function recordedPriceRange(component, offers = availableOffers(component
 }
 
 export function summarizeRecordedPrices(component) {
-    const { minPrice, maxPrice } = recordedPriceRange(component);
+    const offers = availableOffers(component);
+    const { minPrice, maxPrice } = recordedPriceRange(component, offers);
     return {
         currency: "INR", minPrice, maxPrice,
         availability: minPrice !== null ? "in-stock" : "unknown",
         basis: "recorded-in-stock-summary",
-        offers: []
+        offers: [],
+        lastCheckedAt: offers[0]?.checkedAt ?? component?.pricing?.lastCheckedAt ?? null
     };
 }
 

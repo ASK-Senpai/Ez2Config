@@ -11,6 +11,7 @@ const pageTitles = {
   "/builds": "My builds",
   "/components": "Components",
   "/compare": "Compare",
+  "/reports": "My Reports",
   "/settings": "Settings",
 };
 

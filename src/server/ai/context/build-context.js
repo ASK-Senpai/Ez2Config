@@ -14,38 +14,28 @@ import { normalizePreferences, normalizeSelections, validateContextRequest } fro
 import { buildForAnalysis, compactValue, componentContext } from "./hardware-context";
 import { analysisContext } from "./analysis-context";
 
-const contextVersion = 3;
+const contextVersion = 4;
 const byteLimits = { summary: 6500, detailed: 17_000 };
 
-async function loadHardware(selections) {
+async function loadHardware(selections, allowResearch) {
   if (Object.keys(selections).length === 0) {
     return { resolved: [], records: {}, integratedGraphics: null, cpuSupport: null };
   }
   const catalogue = hardwareProvider() === "firestore" ? await firestoreHardware.getCatalogueMetadata() : null;
   const resolved = await Promise.all(Object.entries(selections).map(async ([category, { id }]) =>
-    [category, await getSelectedHardwareById(category, id, catalogue)]
+    [category, await getSelectedHardwareById(category, id, catalogue, { allowResearch })]
   ));
   const records = Object.fromEntries(resolved.filter(([, record]) => record));
   const cpu = records.cpu?.specifications;
   const integratedGraphics = !selections.gpu && cpu?.hasIntegratedGraphics === true && cpu.integratedGraphicsId
-    ? await getSelectedHardwareById("vgpu", cpu.integratedGraphicsId, catalogue) : null;
+    ? await getSelectedHardwareById("vgpu", cpu.integratedGraphicsId, catalogue, { allowResearch }) : null;
   const cpuSupport = records.cpu && records.motherboard
     ? await getCpuSupport(records.cpu.id, records.motherboard.id, catalogue) : null;
   return { resolved, records, integratedGraphics, cpuSupport };
 }
 
-export async function buildHardwareAnalysisContext(request) {
-  const session = await getSession();
-  if (!session?.uid) throw new AiError("authentication_required");
-  const projection = validateContextRequest(request);
+export function analyzeResolvedHardware({ selections, preferences, hardware, projection = "detailed", now = Date.now() }) {
   const detailed = projection === "detailed";
-
-  const saved = request.savedBuildId ? await buildRepository.get(session.uid, request.savedBuildId) : null;
-  if (request.savedBuildId && !saved) throw new AiError("build_not_found");
-
-  const selections = normalizeSelections(saved ? saved.components : request.components);
-  const preferences = normalizePreferences(request.preferences, saved?.analysisOptions);
-  const hardware = await loadHardware(selections).catch(() => { throw new AiError("hardware_unavailable"); });
   const { resolved, records, integratedGraphics, cpuSupport } = hardware;
   const quantities = Object.fromEntries(Object.entries(selections).map(([category, item]) => [category, item.quantity]));
   const build = buildForAnalysis(records, quantities);
@@ -71,15 +61,7 @@ export async function buildHardwareAnalysisContext(request) {
         severity, code, ...(detailed ? { message: compactValue(message) } : {}),
       })),
     ],
-    cpuSupport: cpuSupport && {
-      status: cpuSupport.status,
-      ...(detailed ? {
-        minimumBiosVersions: compactValue(cpuSupport.minimumBiosVersions),
-        revisions: cpuSupport.revisionRequirements.slice(0, 8).map(({ boardRevision, minimumBios }) => ({
-          boardRevision: compactValue(boardRevision), minimumBios: compactValue(minimumBios),
-        })),
-      } : {}),
-    },
+    cpuSupport: cpuSupport?.status ?? null,
   };
   if (graphics === "integrated-profile-unavailable") {
     validation.issues.push({ severity: "unverified", code: "INTEGRATED_GRAPHICS_PROFILE_UNAVAILABLE" });
@@ -90,28 +72,9 @@ export async function buildHardwareAnalysisContext(request) {
     [category, componentContext(record, quantities[category] ?? 1, detailed)]
   ));
   const { analysis, pricing, observations } = analysisContext({
-    build, records, integratedGraphics, quantities, compatibility, preferences, complete, detailed, now: Date.now(),
+    build, records, integratedGraphics, quantities, compatibility, preferences, complete, detailed, now,
   });
 
-  const buildInputs = {
-    selections,
-    integratedGraphicsId: integratedGraphics?.id ?? null,
-    specificationFingerprint: fingerprint(Object.fromEntries(Object.entries(allRecords).map(([category, record]) => [
-      category, (detailed ? components[category] : componentContext(record, quantities[category] ?? 1, true)).specifications,
-    ]))),
-    benchmarkFingerprint: fingerprint(Object.fromEntries(Object.entries(allRecords)
-      .filter(([category]) => ["cpu", "gpu", "vgpu"].includes(category))
-      .map(([category, record]) => [
-        category, (detailed ? components[category] : componentContext(record, 1, true)).benchmarks,
-      ]))),
-    cpuSupport: cpuSupport && {
-      status: cpuSupport.status,
-      bios: (cpuSupport.minimumBiosVersions ?? []).slice().sort(),
-      revisions: (cpuSupport.revisionRequirements ?? []).map(({ boardRevision, minimumBios }) =>
-        [boardRevision ?? null, minimumBios ?? null]).sort((left, right) =>
-        canonicalJson(left).localeCompare(canonicalJson(right))),
-    },
-  };
   const hardwareContext = {
     contextVersion, schemaVersion: HARDWARE_SCHEMA_VERSION, projection, graphics, components, pricing,
   };
@@ -125,8 +88,42 @@ export async function buildHardwareAnalysisContext(request) {
         .map(([metric]) => category + "." + metric)),
     missingPrices: pricing.missingPriceCategories,
   };
-  const analysisInputs = { preferences, validation, analysis, dataQuality };
-  const freshness = { prices: observations };
+  return { hardwareContext, analysisInputs: { preferences, validation, analysis, dataQuality }, freshness: { prices: observations } };
+}
+
+export async function buildHardwareAnalysisContext(request, { allowResearch = true, ownedBuild, now = Date.now() } = {}) {
+  const session = await getSession();
+  if (!session?.uid) throw new AiError("authentication_required");
+  const projection = validateContextRequest(request);
+  const detailed = projection === "detailed";
+
+  const saved = request.savedBuildId
+    ? ownedBuild ?? await buildRepository.get(session.uid, request.savedBuildId) : null;
+  if (ownedBuild && (ownedBuild.userId !== session.uid || ownedBuild.id !== request.savedBuildId)) {
+    throw new AiError("build_not_found");
+  }
+  if (request.savedBuildId && !saved) throw new AiError("build_not_found");
+
+  const selections = normalizeSelections(saved ? saved.components : request.components);
+  const preferences = normalizePreferences(request.preferences, saved?.analysisOptions);
+  const hardware = await loadHardware(selections, allowResearch).catch(() => { throw new AiError("hardware_unavailable"); });
+  const { records, integratedGraphics, cpuSupport } = hardware;
+  const allRecords = integratedGraphics ? { ...records, vgpu: integratedGraphics } : records;
+  const { hardwareContext, analysisInputs, freshness } = analyzeResolvedHardware({ selections, preferences, hardware, projection, now });
+  const { components } = hardwareContext;
+  const buildInputs = {
+    selections,
+    integratedGraphicsId: integratedGraphics?.id ?? null,
+    specificationFingerprint: fingerprint(Object.fromEntries(Object.entries(allRecords).map(([category, record]) => [
+      category, (detailed ? components[category] : componentContext(record, selections[category]?.quantity ?? 1, true)).specifications,
+    ]))),
+    benchmarkFingerprint: fingerprint(Object.fromEntries(Object.entries(allRecords)
+      .filter(([category]) => ["cpu", "gpu", "vgpu"].includes(category))
+      .map(([category, record]) => [
+        category, (detailed ? components[category] : componentContext(record, 1, true)).benchmarks,
+      ]))),
+    cpuSupport: cpuSupport?.status ?? null,
+  };
   const context = { hardware: hardwareContext, analysis: analysisInputs };
   if (Buffer.byteLength(canonicalJson(context)) > byteLimits[projection]) throw new AiError("context_too_large");
 

@@ -113,17 +113,6 @@ export function checkCompatibility(build, cpuSupport = null, quantities = {}) {
 
             if (cpuSupport?.status === "verified") {
                 pass("CPU_SUPPORTED", "The motherboard manufacturer lists this processor as supported.");
-
-                const revisionRequirements = cpuSupport.revisionRequirements ?? [];
-                const requirements = revisionRequirements.length
-                    ? revisionRequirements
-                        .filter((item) => item.minimumBios)
-                        .map((item) => `${item.boardRevision ?? "Any revision"}: BIOS ${item.minimumBios}`)
-                    : [...new Set(cpuSupport.minimumBiosVersions ?? [])].map((version) => `BIOS ${version}`);
-
-                addIssue("warning", "BIOS_CHECK", requirements.length
-                    ? `Check installed BIOS (${[...new Set(requirements)].join(", ")}).`
-                    : "Verify the required BIOS version before installation.");
             } else {
                 addIssue("unverified", "CPU_SUPPORT_UNKNOWN", "Exact processor support has not been verified for this motherboard.");
             }

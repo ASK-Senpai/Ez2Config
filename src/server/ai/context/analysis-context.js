@@ -7,6 +7,12 @@ import { compactValue } from "./hardware-context";
 
 const priceAgeMs = 30 * 86_400_000;
 
+export function priceFreshness(observedAt, now) {
+  const checkedTime = Date.parse(observedAt ?? "");
+  return !Number.isFinite(checkedTime) || checkedTime > now ? "unknown"
+    : now - checkedTime >= priceAgeMs ? "stale" : "recorded";
+}
+
 function priceObservation(component) {
   if (component.bestOffer) return component.bestOffer;
   if (component.minPrice !== null) return null;
@@ -22,13 +28,11 @@ function priceContext(pricing, records, quantities, now, complete, canRate, deta
     const offer = priceObservation(row);
     const quantity = quantities[row.category];
     const observedAt = compactValue(offer?.checkedAt ?? (!offer ? record.pricing?.lastCheckedAt : null));
-    const checkedTime = Date.parse(observedAt ?? "");
     observations[row.category] = {
       observedAt,
       // V2 provides observation dates. It has no separate retailer price-change timestamp.
       priceUpdatedAt: null,
-      status: !Number.isFinite(checkedTime) || checkedTime > now ? "unknown"
-        : now - checkedTime >= priceAgeMs ? "stale" : "recorded",
+      status: priceFreshness(observedAt, now),
     };
     components[row.category] = {
       quantity,

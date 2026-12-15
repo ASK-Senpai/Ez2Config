@@ -35,10 +35,11 @@ export default function BuildSummary({ build, integratedGraphics }) {
                             <p className="text-secondary">{slot.key === "gpu" && integratedGraphicsActive && !build.gpu ? "Dedicated graphics (optional)" : slot.label}</p>
                             <p className="mt-1 break-words text-xs">
                                 {build[slot.key]?.name ?? (slot.key === "gpu" && integratedGraphicsActive ? "Using integrated graphics" : "Not selected")}
+                                {build[slot.key]?.quantity > 1 ? ` × ${build[slot.key].quantity}` : ""}
                             </p>
                         </div>
                         <span className="shrink-0">
-                            {formatPrice(build[slot.key]?.pricing?.minPrice)}
+                            {formatPrice((build[slot.key]?.pricing?.minPrice ?? 0) * (build[slot.key]?.quantity ?? 1))}
                         </span>
                     </div>
                 ))}

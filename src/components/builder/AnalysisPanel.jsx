@@ -267,7 +267,7 @@ function ApplicationsView({ applications }) {
     );
 }
 
-export default function AnalysisPanel({ build, integratedGraphics, compatibility, resolution = "1080p", preset = "high", onResolutionChange, onPresetChange }) {
+export default function AnalysisPanel({ build, integratedGraphics, compatibility, resolution = "1080p", preset = "high", quantities = {}, onResolutionChange, onPresetChange }) {
     const [tab, setTab] = useState("performance");
     const [localResolution, setLocalResolution] = useState(resolution);
     const [localPreset, setLocalPreset] = useState(preset);
@@ -276,8 +276,8 @@ export default function AnalysisPanel({ build, integratedGraphics, compatibility
     const result = useMemo(() => analyzeBuild(
         build,
         integratedGraphics,
-        { resolution: selectedResolution, preset: selectedPreset, compatibility }
-    ), [build, integratedGraphics, selectedResolution, selectedPreset, compatibility]);
+        { resolution: selectedResolution, preset: selectedPreset, quantities, compatibility }
+    ), [build, integratedGraphics, selectedResolution, selectedPreset, quantities, compatibility]);
     const hasSelection = Object.values(build).some(Boolean);
 
     return (

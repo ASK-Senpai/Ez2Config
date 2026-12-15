@@ -180,7 +180,7 @@ export function ComponentDetails({ item, related }) {
                 : <p className="text-sm text-muted">No exact compatibility links are verified in this catalogue.</p>)}
             <p className="mt-2 text-xs text-secondary">
                 {item.category === "motherboard" || item.category === "cpu"
-                    ? "Check board revision and BIOS before installation. A missing link can mean support is unverified."
+                    ? "Check board revision before installation. A missing link can mean support is unverified."
                     : "Check the listed requirements against the rest of your configuration in the Builder."}
             </p>
         </section>

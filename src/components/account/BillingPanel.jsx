@@ -287,6 +287,7 @@ export default function BillingPanel({ initialStatus, configuration, brandName, 
   return (
     <section id="billing" className="scroll-mt-24 rounded-lg border border-border bg-surface p-5 md:p-6">
       <h2 className="font-medium">Billing and subscription</h2>
+      <p className="mt-2 text-sm text-secondary">Premium adds Future-Proof Rating and Build Optimizer, plus advanced AI reports, prioritized suggestions and AI Build Comparison when AI generation is enabled.</p>
       {testMode && <p className="mt-2 text-sm text-secondary">Test environment — no real money will be charged.</p>}
 
       {billing ? (
@@ -341,7 +342,7 @@ export default function BillingPanel({ initialStatus, configuration, brandName, 
           <p className="text-sm text-secondary">
             <strong>{planName}</strong> · {monthlyPrice} per month ({currency}). Up to {cycles} automatic monthly payments unless cancelled earlier.
           </p>
-          <p className="text-sm text-secondary">Cancel future renewals in Account Settings. AI features are coming soon.</p>
+          <p className="text-sm text-secondary">Cancel future renewals in Account Settings. See the Cancellation and Refund Policy for refund request procedures.</p>
           {testMode && <p className="text-sm text-secondary">Test environment — no real money will be charged.</p>}
           <p className="flex flex-wrap gap-3 text-sm text-accent">
             <Link href="/terms-and-conditions" className="hover:underline">Terms and Conditions</Link>
