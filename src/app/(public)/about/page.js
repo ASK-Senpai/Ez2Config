@@ -51,7 +51,7 @@ export default function AboutPage() {
           <h2 className="text-xl font-medium">Our business model</h2>
           {business.legalName && <p className="text-secondary">{business.name} is operated by {business.legalName}.</p>}
           <p className="leading-relaxed text-secondary">
-            {business.name} provides digital software services. Premium and AI-assisted recommendations are coming soon. We do not sell, stock or ship physical components. Hardware prices shown on the site are for reference. Any hardware purchase you make with an independent retailer is separate from your {business.name} subscription.
+            {business.name} provides digital software services. AI-assisted recommendations are coming soon. We do not sell, stock or ship physical components. Hardware prices shown on the site are for reference. Any hardware purchase you make with an independent retailer is separate from your {business.name} subscription.
           </p>
         </section>
 

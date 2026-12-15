@@ -3,8 +3,8 @@ import "server-only";
 import { randomUUID } from "node:crypto";
 import { adminDb } from "@/server/firebase/admin";
 import { pricing } from "@/lib/config/pricing";
-import { testCheckout, testCredentials } from "./config";
-import { accounts, subscriptions, payments, timestamp, nowSeconds } from "./store";
+import { billingMode, checkout, credentials } from "./config";
+import { billingCollections, timestamp, nowSeconds } from "./store";
 import { BillingError, providerId, razorpay, validSignature } from "./razorpay";
 import { providerState, reconcileSubscription } from "./reconcile";
 import { currentPaidPeriod, getBillingStatus, terminalStatuses } from "./entitlements";
@@ -17,12 +17,13 @@ export async function attachReservation(accountRef, reservation, provider) {
       provider.total_count !== reservation.totalCycles) {
     throw new Error("Subscription does not match the creation reservation.");
   }
+  const { subscriptions } = billingCollections();
   const subscriptionRef = subscriptions.doc(provider.id);
   await adminDb.runTransaction(async (transaction) => {
     const account = (await transaction.get(accountRef)).data();
     const existing = (await transaction.get(subscriptionRef)).data();
     if (existing) {
-      if (existing.uid !== accountRef.id || existing.attemptToken !== reservation.token) {
+      if (existing.uid !== accountRef.id || existing.mode !== billingMode || existing.attemptToken !== reservation.token) {
         throw new Error("Subscription ownership mismatch.");
       }
       return;
@@ -34,7 +35,7 @@ export async function attachReservation(accountRef, reservation, provider) {
       ...providerState(provider),
       uid: accountRef.id,
       subscriptionId: provider.id,
-      mode: "test",
+      mode: billingMode,
       attemptToken: reservation.token,
       planId: reservation.planId,
       planName: reservation.planName,
@@ -76,17 +77,18 @@ async function recoverReservation(client, accountRef, reservation) {
 }
 
 async function checkPlan(client) {
-  const plan = await client.plans.fetch(testCheckout.planId);
+  const plan = await client.plans.fetch(checkout.planId);
   const { amountPaise, currency, period, interval } = pricing.premium;
-  if (plan.id !== testCheckout.planId || plan.item?.amount !== amountPaise ||
+  if (plan.id !== checkout.planId || plan.item?.amount !== amountPaise ||
       plan.item?.currency !== currency || plan.period !== period || plan.interval !== interval) {
-    console.error("Razorpay Test Mode plan does not match the advertised subscription.");
-    throw new BillingError(503, "Test checkout is unavailable because the subscription plan could not be confirmed.");
+    console.error("Razorpay plan does not match the advertised subscription.");
+    throw new BillingError(503, "Checkout is unavailable because the subscription plan could not be confirmed.");
   }
 }
 
 export async function createCheckout(user) {
-  if (!testCheckout.enabled) throw new BillingError(503, "Test checkout is unavailable.");
+  if (!checkout.enabled) throw new BillingError(503, "Checkout is unavailable.");
+  const { accounts, subscriptions, payments } = billingCollections();
   const client = razorpay();
   const accountRef = accounts.doc(user.uid);
   const previous = (await accountRef.get()).data();
@@ -100,10 +102,10 @@ export async function createCheckout(user) {
   const startedAt = nowSeconds();
   const reservation = {
     token: randomUUID(),
-    planId: testCheckout.planId,
+    planId: checkout.planId,
     planName: pricing.premium.name,
     amountPaise: pricing.premium.amountPaise,
-    totalCycles: testCheckout.cycles,
+    totalCycles: checkout.cycles,
     startedAt,
     expiresAt: startedAt + authorizationWindow,
   };
@@ -115,19 +117,19 @@ export async function createCheckout(user) {
     }
     if (currentId) {
       const record = (await transaction.get(subscriptions.doc(currentId))).data();
-      if (record?.uid !== user.uid || record.mode !== "test") throw new Error("Subscription ownership mismatch.");
+      if (record?.uid !== user.uid || record.mode !== billingMode) throw new Error("Subscription ownership mismatch.");
       if (record.providerStatus === "created" && record.expiresAt > nowSeconds() &&
           record.planId === reservation.planId && record.totalCycles === reservation.totalCycles &&
           record.amountPaise === reservation.amountPaise) return currentId;
       if (!terminalStatuses.has(record.providerStatus)) {
-        throw new BillingError(409, "Manage or cancel your existing Test Mode subscription before starting another.");
+        throw new BillingError(409, "Manage or cancel your existing subscription before starting another.");
       }
       const paid = await transaction.get(payments.where("subscriptionId", "==", currentId));
-      if (currentPaidPeriod(paid.docs.map((doc) => doc.data()))) {
-        throw new BillingError(409, "You still have an active Test Premium period.");
+      if (currentPaidPeriod(paid.docs.map((doc) => doc.data()), billingMode)) {
+        throw new BillingError(409, "You still have an active Premium period.");
       }
     }
-    transaction.set(accountRef, { reservation, mode: "test", updatedAt: timestamp() }, { merge: true });
+    transaction.set(accountRef, { reservation, mode: billingMode, updatedAt: timestamp() }, { merge: true });
     return null;
   });
 
@@ -160,20 +162,22 @@ export async function createCheckout(user) {
   }
 
   return {
-    keyId: testCredentials.keyId,
+    keyId: credentials.keyId,
+    mode: billingMode,
     subscriptionId,
     prefill: { name: user.name || "", email: user.email || "" },
   };
 }
 
 export async function verifyCheckout(user, body) {
+  const { accounts } = billingCollections();
   const client = razorpay();
   const account = (await accounts.doc(user.uid).get()).data();
   const id = account?.subscriptionId;
   const paymentId = body?.razorpay_payment_id;
   if (!providerId(paymentId, "pay_") || !id || body.razorpay_subscription_id !== id ||
       typeof body.razorpay_signature !== "string" ||
-      !validSignature(`${paymentId}|${id}`, body.razorpay_signature, testCredentials.keySecret)) {
+      !validSignature(`${paymentId}|${id}`, body.razorpay_signature, credentials.keySecret)) {
     throw new BillingError(400, "The payment confirmation could not be verified.");
   }
   const result = await reconcileSubscription(client, id, { uid: user.uid, paymentId });
@@ -181,14 +185,33 @@ export async function verifyCheckout(user, body) {
 }
 
 export async function refreshSubscription(user) {
-  const account = (await accounts.doc(user.uid).get()).data();
-  if (account?.subscriptionId && testCredentials && process.env.PAYMENTS_ENABLED === "false") {
-    await reconcileSubscription(razorpay(), account.subscriptionId, { uid: user.uid });
+  if (!credentials) return getBillingStatus(user.uid);
+  const { accounts, subscriptions } = billingCollections();
+  const accountRef = accounts.doc(user.uid);
+  let account = (await accountRef.get()).data();
+  const client = razorpay();
+
+  if (account?.reservation) {
+    try {
+      await recoverReservation(client, accountRef, account.reservation);
+      account = (await accountRef.get()).data();
+    } catch (error) {
+      if (!(error instanceof BillingError) || error.status !== 409) throw error;
+    }
+  }
+
+  if (account?.subscriptionId) {
+    const stored = (await subscriptions.doc(account.subscriptionId).get()).data();
+    const lastUpdated = stored?.updatedAt?.seconds ?? 0;
+    if (nowSeconds() - lastUpdated >= 8) {
+      await reconcileSubscription(client, account.subscriptionId, { uid: user.uid });
+    }
   }
   return getBillingStatus(user.uid);
 }
 
 export async function cancelSubscription(user) {
+  const { accounts, subscriptions } = billingCollections();
   const client = razorpay();
   const account = (await accounts.doc(user.uid).get()).data();
   const id = account?.subscriptionId;
@@ -215,10 +238,23 @@ export async function cancelSubscription(user) {
   if (cancelled.id !== id || (!atCycleEnd && cancelled.status !== "cancelled")) {
     throw new BillingError(409, "Razorpay has not yet confirmed cancellation.");
   }
-  await reconcileSubscription(client, id, {
-    uid: user.uid,
-    cancellationAt: atCycleEnd && cancelled.status !== "cancelled"
-      ? cancelled.change_scheduled_at || cancelled.current_end || record.currentEnd : undefined,
-  });
+  if (atCycleEnd && cancelled.status !== "cancelled") {
+    const cancellationAt = cancelled.current_end || record.currentEnd;
+    if (!cancellationAt) throw new BillingError(409, "Razorpay has not yet confirmed the cancellation date.");
+
+    // Persist the confirmed schedule even if payment or invoice lookup is unavailable.
+    const ref = subscriptions.doc(id);
+    await adminDb.runTransaction(async (transaction) => {
+      const latest = (await transaction.get(ref)).data();
+      if (!latest || latest.uid !== user.uid || latest.mode !== billingMode) {
+        throw new BillingError(404, "Subscription not found.");
+      }
+      if (!terminalStatuses.has(latest.providerStatus)) {
+        transaction.update(ref, { cancellationAt, updatedAt: timestamp() });
+      }
+    });
+  } else {
+    await reconcileSubscription(client, id, { uid: user.uid });
+  }
   return getBillingStatus(user.uid);
 }

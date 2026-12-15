@@ -1,8 +1,10 @@
 import "server-only";
 
 import { adminDb } from "@/server/firebase/admin";
+import { billingMode } from "./config";
 import { BillingError, providerId } from "./razorpay";
-import { events, payments, subscriptions, timestamp } from "./store";
+import { fetchProcessedRefunds } from "./refunds";
+import { billingCollections, timestamp } from "./store";
 import { terminalStatuses } from "./entitlements";
 
 export function providerState(subscription) {
@@ -18,7 +20,7 @@ export function providerState(subscription) {
 }
 
 function isPaidInvoice(invoice, record) {
-  return invoice.status === "paid" &&
+  return providerId(invoice.id, "inv_") && invoice.status === "paid" &&
     (!invoice.subscription_id || invoice.subscription_id === record.subscriptionId) &&
     invoice.amount_paid === record.amountPaise && invoice.currency === record.currency &&
     providerId(invoice.payment_id, "pay_") &&
@@ -26,58 +28,76 @@ function isPaidInvoice(invoice, record) {
     Number.isSafeInteger(invoice.billing_end) && invoice.billing_end > invoice.billing_start;
 }
 
-async function loadCharge(client, record, provider, paymentId) {
-  if (!(provider.paid_count > 0)) return null;
-  if (provider.plan_id !== record.planId || provider.quantity !== 1) return null;
-
-  // Invoices returned by this filter belong to the stored subscription. An
-  // authorization-only payment has no matching paid invoice for a billing period.
-  for (let skip = 0; skip < record.totalCycles + 100; skip += 100) {
-    const { items } = await client.invoices.all({ subscription_id: record.subscriptionId, count: 100, skip });
+async function findPaidInvoice(client, record, paymentId) {
+  const count = 100;
+  for (let skip = 0; skip < record.totalCycles + count; skip += count) {
+    const { items } = await client.invoices.all({ subscription_id: record.subscriptionId, count, skip });
     const invoice = items.filter((item) => isPaidInvoice(item, record) && (!paymentId || item.payment_id === paymentId))
       .sort((a, b) => b.billing_end - a.billing_end)[0];
-    if (invoice) {
-      const payment = await client.payments.fetch(invoice.payment_id);
-      const linked = payment.invoice_id === invoice.id ||
-        (!payment.invoice_id && invoice.order_id && invoice.order_id === payment.order_id);
-      if (linked && payment.id === invoice.payment_id && payment.captured === true &&
-          ["captured", "refunded"].includes(payment.status) &&
-          payment.amount === record.amountPaise && payment.currency === record.currency) {
-        return {
-          uid: record.uid,
-          mode: "test",
-          subscriptionId: record.subscriptionId,
-          paymentId: payment.id,
-          invoiceId: invoice.id,
-          amountPaise: payment.amount,
-          amountRefunded: payment.status === "refunded" ? payment.amount : payment.amount_refunded ?? 0,
-          currency: payment.currency,
-          periodStart: invoice.billing_start,
-          periodEnd: invoice.billing_end,
-        };
-      }
-      return null;
-    }
-    if (!paymentId || items.length < 100) break;
+    if (invoice) return invoice;
+    if (!paymentId || items.length < count) break;
   }
   return null;
 }
 
+async function loadCharge(client, record, provider, options, payments) {
+  // A refund may arrive long after the original charge. A previously verified
+  // invoice association lets us reconcile it without scanning old invoice pages.
+  const previous = options.paymentId && (await payments.doc(options.paymentId).get()).data();
+  const known = previous?.subscriptionId === record.subscriptionId && previous.uid === record.uid &&
+    previous.mode === record.mode;
+  if (!known && (provider.plan_id !== record.planId || provider.quantity !== 1)) return null;
+  const invoice = known ? await client.invoices.fetch(previous.invoiceId)
+    : await findPaidInvoice(client, record, options.paymentId);
+  if (!invoice || (!known && !isPaidInvoice(invoice, record))) return null;
+
+  const paymentId = known ? previous.paymentId : invoice.payment_id;
+  const payment = await client.payments.fetch(paymentId);
+  const linked = payment.invoice_id === invoice.id ||
+    (!payment.invoice_id && invoice.order_id && invoice.order_id === payment.order_id);
+  if (!linked || payment.id !== paymentId || (!known && payment.captured !== true) ||
+      !["captured", "refunded"].includes(payment.status) ||
+      payment.amount !== record.amountPaise || payment.currency !== record.currency ||
+      (known && (invoice.id !== previous.invoiceId ||
+        (invoice.subscription_id && invoice.subscription_id !== record.subscriptionId) ||
+        (invoice.payment_id && invoice.payment_id !== paymentId)))) return null;
+
+  const refunds = await fetchProcessedRefunds(client, payment);
+  if (options.refund) refunds.push(options.refund);
+
+  return {
+    uid: record.uid,
+    mode: record.mode,
+    subscriptionId: record.subscriptionId,
+    paymentId,
+    invoiceId: invoice.id,
+    amountPaise: payment.amount,
+    amountRefunded: payment.status === "refunded" ? payment.amount : 0,
+    currency: payment.currency,
+    periodStart: known ? previous.periodStart : invoice.billing_start,
+    periodEnd: known ? previous.periodEnd : invoice.billing_end,
+    refunds,
+  };
+}
+
 export async function reconcileSubscription(client, subscriptionId, options = {}) {
+  const { subscriptions, payments, events } = billingCollections();
   const ref = subscriptions.doc(subscriptionId);
   const eventRef = options.eventId ? events.doc(options.eventId) : null;
-  if (eventRef && (await eventRef.get()).exists) return { handled: true };
+  if (eventRef && (await eventRef.get()).data()?.processedAt) return { handled: true };
 
   for (let attempt = 0; attempt < 3; attempt += 1) {
     const snapshot = await ref.get();
     const record = snapshot.data();
-    if (!record || record.mode !== "test" || (options.uid && options.uid !== record.uid)) {
+    if (!record || record.mode !== billingMode || (options.uid && options.uid !== record.uid)) {
       throw new BillingError(404, "Subscription not found.");
     }
     const provider = await client.subscriptions.fetch(subscriptionId);
     if (provider.id !== subscriptionId) throw new Error("Provider subscription mismatch.");
-    const charge = await loadCharge(client, record, provider, options.paymentId);
     const state = providerState(provider);
+    const charge = provider.paid_count > 0 || options.refund
+      ? await loadCharge(client, record, provider, options, payments)
+      : null;
     const paymentRef = charge ? payments.doc(charge.paymentId) : null;
     const handled = !options.waitForCharge || Boolean(charge);
 
@@ -85,33 +105,62 @@ export async function reconcileSubscription(client, subscriptionId, options = {}
       const current = await transaction.get(ref);
       const event = eventRef && await transaction.get(eventRef);
       const existingPayment = paymentRef && (await transaction.get(paymentRef)).data();
-      if (event?.exists) return { handled: true };
+      const deferred = charge ? await transaction.get(events.where("paymentId", "==", charge.paymentId)) : null;
+      if (event?.data()?.processedAt) return { handled: true };
       if (!current.updateTime?.isEqual(snapshot.updateTime)) return null;
 
-      if (existingPayment && (existingPayment.subscriptionId !== subscriptionId ||
+      if (existingPayment && (existingPayment.subscriptionId !== subscriptionId || existingPayment.mode !== record.mode ||
           existingPayment.uid !== record.uid || existingPayment.invoiceId !== charge.invoiceId)) {
         throw new Error("Payment ownership mismatch.");
       }
+
+      let paymentVerified = false;
       if (charge) {
+        const deferredRefunds = (deferred?.docs ?? []).map((doc) => doc.data())
+          .filter((item) => item.mode === record.mode && item.status === "awaiting_payment" &&
+            providerId(item.refundId, "rfnd_") && item.currency === charge.currency &&
+            Number.isSafeInteger(item.amountPaise) && item.amountPaise > 0 && item.amountPaise <= charge.amountPaise)
+          .map((item) => ({ id: item.refundId, amountPaise: item.amountPaise, currency: item.currency, status: "processed" }));
+        const refunds = [...new Map([...(existingPayment?.refunds ?? []), ...deferredRefunds, ...charge.refunds]
+          .map((refund) => [refund.id, refund])).values()];
+        const confirmedTotal = refunds.reduce((sum, refund) => sum + refund.amountPaise, 0);
+        const amountRefunded = Math.min(charge.amountPaise,
+          Math.max(charge.amountRefunded, existingPayment?.amountRefunded ?? 0, confirmedTotal));
+        paymentVerified = amountRefunded < charge.amountPaise;
         transaction.set(paymentRef, {
           ...charge,
-          // Refund totals cannot decrease when a provider response is delayed.
-          amountRefunded: Math.max(charge.amountRefunded, existingPayment?.amountRefunded ?? 0),
+          refunds,
+          amountRefunded,
+          refundStatus: amountRefunded === charge.amountPaise ? "full" : amountRefunded > 0 ? "partial" : "none",
           createdAt: existingPayment?.createdAt ?? timestamp(),
           updatedAt: timestamp(),
         });
+        const refundIds = new Set(refunds.map(({ id }) => id));
+        for (const doc of deferred?.docs ?? []) {
+          const { refundId, processedAt } = doc.data();
+          if (doc.id !== eventRef?.id && !processedAt && refundIds.has(refundId)) {
+            transaction.update(doc.ref, { subscriptionId, status: "processed", processedAt: timestamp() });
+          }
+        }
       }
       transaction.set(ref, {
         ...state,
         cancellationAt: terminalStatuses.has(provider.status) ? null
-          : options.cancellationAt ?? record.cancellationAt ?? null,
+          : record.cancellationAt ?? null,
         updatedAt: timestamp(),
       }, { merge: true });
 
       if (eventRef && handled) {
-        transaction.create(eventRef, { subscriptionId, type: options.eventType, processedAt: timestamp() });
+        transaction.set(eventRef, {
+          mode: record.mode,
+          subscriptionId,
+          type: options.eventType,
+          status: "processed",
+          ...(options.refund && { refundId: options.refund.id, paymentId: charge.paymentId }),
+          processedAt: timestamp(),
+        }, { merge: true });
       }
-      return { handled, verified: Boolean(charge && charge.amountRefunded < charge.amountPaise) };
+      return { handled, verified: paymentVerified };
     });
 
     if (result) return result;

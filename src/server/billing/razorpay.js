@@ -3,7 +3,7 @@ import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
 import Razorpay from "razorpay";
 
-import { testCredentials } from "./config";
+import { credentials } from "./config";
 
 export class BillingError extends Error {
   constructor(status, message) {
@@ -13,12 +13,12 @@ export class BillingError extends Error {
 }
 
 export function razorpay() {
-  if (!testCredentials || process.env.PAYMENTS_ENABLED !== "false") {
-    throw new BillingError(503, "Razorpay Test Mode is unavailable.");
+  if (!credentials) {
+    throw new BillingError(503, "Razorpay billing is unavailable.");
   }
   return new Razorpay({
-    key_id: testCredentials.keyId,
-    key_secret: testCredentials.keySecret,
+    key_id: credentials.keyId,
+    key_secret: credentials.keySecret,
   });
 }
 

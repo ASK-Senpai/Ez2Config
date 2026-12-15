@@ -65,7 +65,7 @@ export default function Hero() {
               </svg>
             </Link>
             <Link href="/pricing" className="text-sm text-accent hover:underline">
-              {pricing.premium.monthlyPrice ? `Premium coming soon · ${pricing.premium.monthlyPrice}/month` : "See pricing"}
+              {pricing.premium.monthlyPrice ? `Premium pricing · ${pricing.premium.monthlyPrice}/month` : "See pricing"}
             </Link>
           </div>
 

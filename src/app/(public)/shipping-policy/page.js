@@ -5,16 +5,16 @@ import { business, pageMetadata, policies } from "@/lib/config/business";
 
 const path = "/shipping-policy";
 const title = "Shipping and Digital Delivery Policy";
-const description = `How online access will be delivered when ${business.name} Premium launches.`;
+const description = `How ${business.name} delivers Premium access online.`;
 const link = "text-accent hover:underline";
 
 export const metadata = pageMetadata(path, `${business.name} ${title}`, description);
 
 export default function ShippingPolicy() {
   const sections = [
-    ["service", "Digital service", <p key="service">{business.name} provides online software tools. Premium is planned as a digital subscription that you access through your account using a web browser. No physical goods, downloads, courier services, shipping charges or tracking numbers are included.</p>],
+    ["service", "Digital service", <p key="service">{business.name} provides online software tools. Premium is a digital subscription that you access through your account using a web browser. No physical goods, downloads, courier services, shipping charges or tracking numbers are included.</p>],
     ["delivery", "Delivery and activation", <>
-      <p>Paid subscriptions are coming soon. When checkout launches, Premium access will be delivered electronically to the account used to purchase it. Activation is expected after successful payment verification. Where confirmation is delayed, access will remain pending. Your account’s subscription status will show when access is active.</p>
+      <p>Premium access is delivered electronically to the account used to purchase it after the payment for that billing period is verified. Where confirmation is delayed, access will remain pending. Your account’s subscription status will show when access is active.</p>
       <p>To access paid features, you will need a valid {business.name} account, internet access, a supported browser and verified payment.</p>
     </>],
     ["support", "Activation problems", <>
