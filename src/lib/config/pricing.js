@@ -32,7 +32,6 @@ export const pricing = {
     period: "monthly",
     interval: 1,
     description: "Advanced AI-powered analysis",
-    checkoutEnabled: false,
   },
   coreFeatures: [
     "PC Builder",

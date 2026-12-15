@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import Container from "@/components/ui/Container";
 import { business, policies } from "@/lib/config/business";
+import { testCheckout } from "@/server/billing/config";
 import { policyLinks } from "@/lib/config/public-links";
 
 export function PolicyLinks({ currentPath }) {
@@ -33,6 +34,11 @@ export default function LegalPageLayout({ title, description, sections, currentP
         <header className="space-y-4 border-b border-border pb-7">
           <h1 className="text-3xl font-medium tracking-tight md:text-4xl">{title}</h1>
           <p className="leading-relaxed text-secondary">{description}</p>
+          {testCheckout.enabled && (
+            <p className="text-sm text-secondary">
+              Razorpay Test Mode uses simulated subscription payments. No real money is charged, and AI features remain coming soon.
+            </p>
+          )}
           {(policies.effectiveDate || policies.lastUpdatedDate) && (
             <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-secondary">
               <PolicyDate label="Effective" date={policies.effectiveDate} />

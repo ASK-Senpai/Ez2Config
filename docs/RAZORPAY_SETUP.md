@@ -46,16 +46,43 @@ Publish the following pages on the configured HTTPS domain and check that they l
 
 In the Razorpay Dashboard, complete the required KYC, business identity and category, bank verification and website review. Confirm subscription product eligibility and supply any additional materials Razorpay requests. Publishing these pages is one part of merchant onboarding. [Razorpay merchant terms](https://razorpay.com/terms/) · [Razorpay subscription integration guide](https://razorpay.com/docs/payments/subscriptions/integration-guide/)
 
-## Configure Premium for the later billing integration
+## Set up Razorpay Test Mode
 
-The website displays the planned Premium subscription at ₹10/month. The amount is 1000 paise, with currency INR, period `monthly` and interval `1`. The site shows Premium and AI as Coming Soon, with checkout disabled regardless of environment values.
+1. In the Razorpay Dashboard, switch to **Test Mode**. Open the API Keys settings and generate Test Mode credentials. The Key ID begins with `rzp_test_`. Store its matching secret securely.
+2. Open **Subscriptions > Plans** in Test Mode and create **EZ2Config Premium**. Set INR, a monthly interval of 1, and an amount of INR 10 (1000 paise). Copy the generated `plan_...` ID. Use the same plan for all test accounts.
+3. In **Account & Settings > Webhooks**, add a Test Mode webhook for `https://ez2config.vercel.app/api/billing/webhook`, or the equivalent path on the actual public deployment. Set a webhook signing secret. Subscribe to `subscription.authenticated`, `subscription.activated`, `subscription.charged`, `subscription.pending`, `subscription.halted`, `subscription.cancelled`, `subscription.completed`, `subscription.updated`, `subscription.paused`, `subscription.resumed`, and `refund.processed`.
+4. In Vercel, add the settings below to the environment that serves the reviewer. Match `APP_URL` to the exact public HTTPS origin, without a path. Keep `PAYMENTS_ENABLED=false`.
 
-When the merchant account can use subscriptions and the billing integration is ready:
+| Variable | Test deployment value |
+| --- | --- |
+| `APP_URL` | `https://ez2config.vercel.app` if this is the deployed origin |
+| `NEXT_PUBLIC_PREMIUM_PRICE_INR` | `10` |
+| `RAZORPAY_PLAN_NAME` | `EZ2Config Premium` |
+| `RAZORPAY_PLAN_ID` | ID of the matching Test Mode plan |
+| `RAZORPAY_BILLING_CYCLES` | `12` for twelve monthly billing cycles |
+| `RAZORPAY_KEY_ID` | Test Mode Key ID |
+| `RAZORPAY_KEY_SECRET` | Secret matching the Test Mode Key ID |
+| `RAZORPAY_WEBHOOK_SECRET` | Test webhook signing secret |
+| `RAZORPAY_TEST_CHECKOUT_ENABLED` | `true` to enable checkout after configuration |
+| `PAYMENTS_ENABLED` | `false` |
 
-1. Create an **EZ2Config Premium** plan in the Razorpay Dashboard with the amount and interval above. Copy the generated plan ID from the Dashboard.
-2. Add `RAZORPAY_PLAN_ID` and the agreed `RAZORPAY_BILLING_CYCLES` in Vercel. `RAZORPAY_PLAN_NAME` optionally controls the public plan label.
-3. Configure `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET` and `RAZORPAY_WEBHOOK_SECRET` for the future integration. Keep the key secret and webhook secret server-side. Keep `PAYMENTS_ENABLED=false` until the integration is implemented, verified and authorized for live use.
-4. Validate plan amount, currency and interval on the server and confirm cancellation, payment verification, webhook reconciliation and Premium entitlements in test mode before enabling live checkout. Review the public legal and pricing copy against the completed flow. [Razorpay plan configuration](https://razorpay.com/docs/api/payments/subscriptions/create-plan/) · [Razorpay cancellation API](https://razorpay.com/docs/api/payments/subscriptions/cancel-subscription/) · [Razorpay subscription webhooks](https://razorpay.com/docs/payments/subscriptions/subscribe-to-webhooks/)
+The public price is build-time configuration. Keep the API Key Secret and webhook secret server-side in Vercel. The authenticated checkout receives the public Test Mode Key ID only when it opens a subscription.
 
-To change the advertised price, set the public variable `NEXT_PUBLIC_PREMIUM_PRICE_INR` to a positive rupee amount with at most two decimal places, such as `49`, and deploy again. Vercel environment changes require a new deployment for public build-time values. Once billing is implemented, create a matching Razorpay plan and deploy its new plan ID alongside the new price. Existing customers retain their agreed price unless migrated through a supported, authorized process.
+5. Merge the repository's `firestore.rules` fragment into the Firebase project's active rules inside `match /databases/{database}/documents`. Preserve existing rules. Exclude `billing_test` from every overlapping permissive client rule and publish the merged rules. The Admin SDK handles all billing writes.
+6. Deploy to Vercel and confirm the pricing and legal pages load without authentication. Confirm the Test Mode webhook endpoint is reachable without any Vercel preview password or authentication gate.
+7. Use the site's normal registration flow to create a dedicated review account. Share its credentials only through the Razorpay review channel you authorize. A reviewer uses a standard Firebase account with access only to their own billing records.
+8. Sign out, open Pricing, and select **Test Checkout**. Sign in and confirm the app returns to **Account Settings > Billing and subscription**. Start checkout and use Razorpay's documented test payment details. Confirm that verified Test Premium, the paid period, and the captured payment reference appear. Use **Cancel Subscription** and verify an eligible subscription shows scheduled cancellation and keeps its remaining verified paid period. Confirm the Dashboard received the corresponding events. Submit the public site and this review flow through your Razorpay merchant onboarding process.
 
+[Official test subscription guide](https://razorpay.com/docs/payments/subscriptions/test/) | [Subscription integration](https://razorpay.com/docs/payments/subscriptions/integration-guide/) | [Subscription webhooks](https://razorpay.com/docs/payments/subscriptions/subscribe-to-webhooks/) | [Subscription cancellation](https://razorpay.com/docs/payments/subscriptions/cancel-subscription/)
+
+## Recover interrupted checkout
+
+A checkout authorization expires after 30 minutes. A creation request that lost its provider response leaves a durable reservation. Retrying resolves it if Razorpay lists a subscription with the matching `ez2config_attempt` note. A matching webhook can also recover it. If the request remains unresolved, wait for authorization expiry and check the Test Mode Dashboard for that note. Verify the subscription has been recovered or cancelled, or confirm with Razorpay that the request created no subscription, before clearing the matching `reservation` in `billing_test/accounts/records/{uid}`. A retry will otherwise keep the reservation and avoid creating a second subscription.
+
+If checkout reports pending, allow time for capture and webhook delivery, then use **Refresh billing**. A mandate registration, a mismatched invoice, or a fully refunded charge cannot grant Test Premium. Refund requests go through support.
+
+## Change pricing or prepare for live payments
+
+Create a new matching Razorpay plan before changing `NEXT_PUBLIC_PREMIUM_PRICE_INR` and `RAZORPAY_PLAN_ID` together and redeploying. Existing subscriptions retain their agreed amount. Incomplete checkouts under an older plan can be cancelled before starting checkout under the new plan.
+
+Live billing will require separate credentials, signing configuration, data, entitlements, provider verification, merchant approval, and a dedicated implementation. Existing Test Mode records carry no live entitlement.

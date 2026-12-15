@@ -50,7 +50,8 @@ function getErrorMessage(error) {
   }
 }
 
-export default function AuthForm({ mode = "login" }) {
+export default function AuthForm({ mode = "login", next }) {
+  const destination = next === "billing" ? "/settings#billing" : "/dashboard";
   const isRegister = mode === "register";
 
   const [loading, setLoading] = useState(null);
@@ -94,7 +95,7 @@ export default function AuthForm({ mode = "login" }) {
         await loginWithEmail(email, password);
       }
 
-      window.location.replace("/dashboard");
+      window.location.replace(destination);
     } catch (error) {
       setError(getErrorMessage(error));
     } finally {
@@ -111,7 +112,7 @@ export default function AuthForm({ mode = "login" }) {
     try {
       await loginWithGoogle();
 
-      window.location.replace("/dashboard");
+      window.location.replace(destination);
     } catch (error) {
       setError(getErrorMessage(error));
     } finally {
@@ -287,7 +288,7 @@ export default function AuthForm({ mode = "login" }) {
           : "Don't have an account? "}
 
         <Link
-          href={isRegister ? "/login" : "/register"}
+          href={(isRegister ? "/login" : "/register") + (next === "billing" ? "?next=billing" : "")}
           className="text-accent hover:underline"
         >
           {isRegister ? "Log in" : "Sign up"}
