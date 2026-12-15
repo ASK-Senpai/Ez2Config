@@ -5,9 +5,8 @@ import ProfileForm from "@/components/account/ProfileForm";
 import PasswordResetButton from "@/components/account/PasswordResetButton";
 import BillingPanel from "@/components/account/BillingPanel";
 import { getBillingStatus } from "@/server/billing/entitlements";
-import { billingMode, checkout } from "@/server/billing/config";
+import { getCheckoutConfiguration } from "@/server/billing/config";
 import { business } from "@/lib/config/business";
-import { pricing } from "@/lib/config/pricing";
 
 import {
   getUserProfile,
@@ -20,7 +19,10 @@ export const metadata = {
 
 async function SettingsContent() {
   const user = await getUserProfile();
-  const billing = await getBillingStatus(user.uid).catch(() => null);
+  const [billing, configuration] = await Promise.all([
+    getBillingStatus(user.uid).catch(() => null),
+    getCheckoutConfiguration(),
+  ]);
 
   return (
     <div className="max-w-3xl">
@@ -36,12 +38,9 @@ async function SettingsContent() {
 
       <div className="flex flex-col gap-6">
         <BillingPanel
+          key={user.uid + ":" + configuration.mode}
           initialStatus={billing}
-          mode={billingMode}
-          checkoutEnabled={checkout.enabled}
-          cycles={checkout.cycles}
-          price={pricing.premium.monthlyPrice}
-          planName={pricing.premium.name}
+          configuration={configuration}
           brandName={business.name}
         />
 

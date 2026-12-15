@@ -2,12 +2,14 @@ import "server-only";
 
 import { randomUUID } from "node:crypto";
 import { adminDb } from "@/server/firebase/admin";
-import { pricing } from "@/lib/config/pricing";
-import { billingMode, checkout, credentials } from "./config";
+import { billingMode, checkout, credentials, getCheckoutConfiguration } from "./config";
 import { billingCollections, timestamp, nowSeconds } from "./store";
 import { BillingError, providerId, razorpay, validSignature } from "./razorpay";
 import { providerState, reconcileSubscription } from "./reconcile";
-import { currentPaidPeriod, getBillingStatus, terminalStatuses } from "./entitlements";
+import {
+  coversPaidTime, getBillingStatus, matchesAgreement, readBillingRecords,
+  reusableAttempt, terminalStatuses, verifiedPayment,
+} from "./entitlements";
 
 const authorizationWindow = 30 * 60;
 
@@ -76,18 +78,9 @@ async function recoverReservation(client, accountRef, reservation) {
   throw new BillingError(409, "The earlier checkout could not be confirmed. Try again shortly or contact support.");
 }
 
-async function checkPlan(client) {
-  const plan = await client.plans.fetch(checkout.planId);
-  const { amountPaise, currency, period, interval } = pricing.premium;
-  if (plan.id !== checkout.planId || plan.item?.amount !== amountPaise ||
-      plan.item?.currency !== currency || plan.period !== period || plan.interval !== interval) {
-    console.error("Razorpay plan does not match the advertised subscription.");
-    throw new BillingError(503, "Checkout is unavailable because the subscription plan could not be confirmed.");
-  }
-}
-
 export async function createCheckout(user) {
-  if (!checkout.enabled) throw new BillingError(503, "Checkout is unavailable.");
+  const configuration = await getCheckoutConfiguration();
+  if (!configuration.enabled) throw new BillingError(503, "Payment service currently unavailable.");
   const { accounts, subscriptions, payments } = billingCollections();
   const client = razorpay();
   const accountRef = accounts.doc(user.uid);
@@ -97,14 +90,13 @@ export async function createCheckout(user) {
   const account = (await accountRef.get()).data();
   const currentId = account?.subscriptionId;
   if (currentId) await reconcileSubscription(client, currentId, { uid: user.uid });
-  await checkPlan(client);
 
   const startedAt = nowSeconds();
   const reservation = {
     token: randomUUID(),
     planId: checkout.planId,
-    planName: pricing.premium.name,
-    amountPaise: pricing.premium.amountPaise,
+    planName: checkout.name,
+    amountPaise: checkout.amountPaise,
     totalCycles: checkout.cycles,
     startedAt,
     expiresAt: startedAt + authorizationWindow,
@@ -115,18 +107,25 @@ export async function createCheckout(user) {
     if (current?.reservation || currentId !== current?.subscriptionId) {
       throw new BillingError(409, "Another billing request is already in progress.");
     }
+
+    // The latest checkout pointer cannot replace access from an earlier agreement.
+    const agreements = await transaction.get(subscriptions.where("uid", "==", user.uid));
+    const agreementById = new Map(agreements.docs.map((doc) => [doc.id, doc.data()]));
+    const charges = await transaction.get(payments.where("uid", "==", user.uid));
+    if (charges.docs.some((doc) => {
+      const payment = doc.data();
+      return payment.mode === billingMode &&
+        matchesAgreement(payment, agreementById.get(payment.subscriptionId)) && coversPaidTime(payment);
+    })) {
+      throw new BillingError(409, "An existing paid period or payment awaiting verification requires your attention.");
+    }
+
     if (currentId) {
-      const record = (await transaction.get(subscriptions.doc(currentId))).data();
+      const record = agreementById.get(currentId);
       if (record?.uid !== user.uid || record.mode !== billingMode) throw new Error("Subscription ownership mismatch.");
-      if (record.providerStatus === "created" && record.expiresAt > nowSeconds() &&
-          record.planId === reservation.planId && record.totalCycles === reservation.totalCycles &&
-          record.amountPaise === reservation.amountPaise) return currentId;
+      if (reusableAttempt(record)) return currentId;
       if (!terminalStatuses.has(record.providerStatus)) {
-        throw new BillingError(409, "Manage or cancel your existing subscription before starting another.");
-      }
-      const paid = await transaction.get(payments.where("subscriptionId", "==", currentId));
-      if (currentPaidPeriod(paid.docs.map((doc) => doc.data()), billingMode)) {
-        throw new BillingError(409, "You still have an active Premium period.");
+        throw new BillingError(409, "Refresh billing to check the existing checkout or subscription before starting another.");
       }
     }
     transaction.set(accountRef, { reservation, mode: billingMode, updatedAt: timestamp() }, { merge: true });
@@ -166,21 +165,37 @@ export async function createCheckout(user) {
     mode: billingMode,
     subscriptionId,
     prefill: { name: user.name || "", email: user.email || "" },
+    billing: await getBillingStatus(user.uid),
   };
 }
 
 export async function verifyCheckout(user, body) {
-  const { accounts } = billingCollections();
+  const { subscriptions, payments } = billingCollections();
   const client = razorpay();
-  const account = (await accounts.doc(user.uid).get()).data();
-  const id = account?.subscriptionId;
   const paymentId = body?.razorpay_payment_id;
-  if (!providerId(paymentId, "pay_") || !id || body.razorpay_subscription_id !== id ||
-      typeof body.razorpay_signature !== "string" ||
+  const submittedId = body?.razorpay_subscription_id;
+  const agreement = providerId(submittedId, "sub_") && (await subscriptions.doc(submittedId).get()).data();
+  const id = agreement?.subscriptionId;
+  if (!providerId(paymentId, "pay_") || id !== submittedId || agreement?.uid !== user.uid ||
+      agreement?.mode !== billingMode || typeof body.razorpay_signature !== "string" ||
       !validSignature(`${paymentId}|${id}`, body.razorpay_signature, credentials.keySecret)) {
     throw new BillingError(400, "The payment confirmation could not be verified.");
   }
-  const result = await reconcileSubscription(client, id, { uid: user.uid, paymentId });
+  // A valid callback identifies the attempt, even if Razorpay's invoice API
+  // is temporarily unavailable. Recording it blocks retries without granting access.
+  const ref = subscriptions.doc(id);
+  await adminDb.runTransaction(async (transaction) => {
+    const stored = (await transaction.get(ref)).data();
+    const payment = (await transaction.get(payments.doc(paymentId))).data();
+    if (stored?.uid !== user.uid || stored.mode !== billingMode) {
+      throw new BillingError(404, "Subscription not found.");
+    }
+    if (!terminalStatuses.has(stored.providerStatus) &&
+        !(payment && matchesAgreement(payment, stored) && verifiedPayment(payment))) {
+      transaction.update(ref, { confirmationPaymentId: paymentId });
+    }
+  });
+  const result = await reconcileSubscription(client, id, { uid: user.uid, paymentId, fromCheckout: true });
   return { ...(await getBillingStatus(user.uid)), paymentVerified: result.verified };
 }
 
@@ -207,6 +222,12 @@ export async function refreshSubscription(user) {
       await reconcileSubscription(client, account.subscriptionId, { uid: user.uid });
     }
   }
+  // Older payment records are retained. Only re-verify those that could
+  // still affect access, and bound the provider work per request.
+  const { records } = await readBillingRecords(user.uid);
+  for (const payment of records.filter((item) => !verifiedPayment(item) && coversPaidTime(item)).slice(0, 3)) {
+    await reconcileSubscription(client, payment.subscriptionId, { uid: user.uid, paymentId: payment.paymentId });
+  }
   return getBillingStatus(user.uid);
 }
 
@@ -219,6 +240,9 @@ export async function cancelSubscription(user) {
   await reconcileSubscription(client, id, { uid: user.uid });
   const record = (await subscriptions.doc(id).get()).data();
   if (terminalStatuses.has(record.providerStatus) || record.cancellationAt) return getBillingStatus(user.uid);
+  if (!(await getBillingStatus(user.uid)).canCancel) {
+    throw new BillingError(409, "Refresh billing to confirm the payment or let the unpaid checkout expire.");
+  }
 
   // Use cycle-end cancellation for active subscriptions. Any other eligible
   // cancellation leaves verified paid periods intact in our payment records.
@@ -232,7 +256,7 @@ export async function cancelSubscription(user) {
   } catch (error) {
     await reconcileSubscription(client, id, { uid: user.uid });
     const status = await getBillingStatus(user.uid);
-    if (status.providerStatus === "cancelled" || status.subscription?.cancellationAt) return status;
+    if (status.providerStatus === "cancelled" || status.cancellationAt) return status;
     throw error;
   }
   if (cancelled.id !== id || (!atCycleEnd && cancelled.status !== "cancelled")) {

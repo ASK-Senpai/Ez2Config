@@ -91,6 +91,18 @@ RAZORPAY_WEBHOOK_SECRET=
 PAYMENTS_ENABLED=false
 ```
 
+### Diagnosing the configured mode
+
+- The deployed server reads the Razorpay key prefix. Local `.env.local` describes local development only. In Vercel, inspect the variables for the exact environment and deployment you are viewing. A Preview deployment can have a different mode from Production. Restart the local dev process after changing local variables and redeploy after changing Vercel variables. Refresh the page after deploying. Signed-in billing data is read per request and API responses use `no-store`.
+- Billing logs report the mode and a configuration reason, such as missing credentials, rejected credentials, an unavailable or mismatched plan, or a provider lookup failure. Check that the plan, keys and webhook are configured for the same Razorpay mode. The UI shows a generic unavailable message. A disabled checkout switch is intentional and still allows reconciliation with existing credentials.
+
+### Checkout and paid membership
+
+- Razorpay Standard Checkout requires the provider subscription ID before the payment dialog opens. The app creates or reuses a pending attempt with a 30-minute authorization window. The Free plan remains current while the customer opens, closes, or retries the modal. An unpaid attempt becomes replaceable only after Razorpay confirms it has ended. Contact support if authorization or verification stays pending.
+- The app verifies the checkout callback signature and rechecks the subscription, captured payment and paid invoice through Razorpay. A signed callback, mandate authorization, or provider subscription status by itself cannot grant Premium. Webhooks use the same verification path. A confirmed charge establishes the paid period using the provider's invoice dates. Failed charges leave any existing paid period intact.
+- Account Settings shows verified current membership separately from an incomplete attempt and billing history. A cancelled or completed agreement can still provide access for a verified paid period. After it expires, that agreement's price and transactions appear only in history.
+- Existing payment records are retained. Refresh Billing re-verifies older records that could still grant access and adds a verification timestamp only when Razorpay corroborates them. If an old charge remains unconfirmed, keep the Firestore records and check the subscription, payment and invoice in the matching Razorpay Dashboard. Resolve provider or configuration issues, then refresh again. No bulk migration is required.
+
 ### Reviewer and manual verification
 
 - Create a dedicated Firebase reviewer account through ordinary registration. Share its credentials through Razorpay's official review flow. Give the reviewer the public website and Pricing URL. Confirm that the site requires login before opening checkout and returns to Billing after login.

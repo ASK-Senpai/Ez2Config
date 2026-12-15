@@ -7,8 +7,8 @@ import { PolicyLinks } from "@/components/legal/LegalPageLayout";
 import { business, pageMetadata } from "@/lib/config/business";
 import { pricing } from "@/lib/config/pricing";
 import { getSession } from "@/server/auth/session";
-import { billingMode, checkout } from "@/server/billing/config";
-import { billingCollections } from "@/server/billing/store";
+import { getCheckoutConfiguration } from "@/server/billing/config";
+import { getBillingStatus } from "@/server/billing/entitlements";
 
 export const metadata = pageMetadata("/pricing", `${business.name} Pricing`, "Explore the Free PC building tools and see the price and planned features for the upcoming Premium digital subscription.");
 
@@ -34,23 +34,37 @@ function FeatureRow({ feature, planned = false, premiumOnly = false }) {
 }
 
 
-function CheckoutUnavailable() {
-  return <p className="text-sm text-secondary"><strong className="text-foreground">Coming Soon</strong> - Checkout is unavailable.</p>;
-}
-
 async function CheckoutLink() {
   const session = await getSession();
-  const account = session && billingMode && await billingCollections().accounts.doc(session.uid).get().catch(() => null);
-  const manage = Boolean(session && billingMode && (!account || account.exists));
-  if (!checkout.enabled && !manage) return <CheckoutUnavailable />;
+  const [configuration, billing] = await Promise.all([
+    getCheckoutConfiguration(),
+    session ? getBillingStatus(session.uid).catch(() => null) : null,
+  ]);
+
+  let label = configuration.mode === "test" ? "Test Checkout" : "Upgrade to Premium";
+  if (billing?.membership || billing?.canCancel) label = "Manage Subscription";
+  else if (billing?.attempt) {
+    label = billing.attempt.canResume && configuration.enabled ? "Continue Checkout"
+      : billing.attempt.status === "verification_pending" ? "View Pending Verification" : "View Billing Status";
+  } else if (!configuration.enabled || (session && !billing?.canCheckout)) {
+    return <p className="text-sm text-secondary">Payment service currently unavailable.</p>;
+  }
 
   return (
-    <Link
-      href={session ? "/settings#billing" : "/login?next=billing"}
-      className="inline-flex rounded-md bg-accent px-4 py-2.5 text-sm font-medium text-black hover:bg-accent-hover"
-    >
-      {manage ? "Manage Subscription" : billingMode === "test" ? "Test Checkout" : "Upgrade to Premium"}
-    </Link>
+    <>
+      {configuration.enabled && (
+        <p className="text-sm text-secondary">
+          {configuration.mode === "test" && <><strong className="text-foreground">Test Mode.</strong> No real money is charged.{" "}</>}
+          {configuration.monthlyPrice}/month in {configuration.currency} for {configuration.cycles} billing cycles. Authorize recurring charges through Razorpay. You can cancel future renewals in Account Settings.
+        </p>
+      )}
+      <Link
+        href={session ? "/settings#billing" : "/login?next=billing"}
+        className="inline-flex rounded-md bg-accent px-4 py-2.5 text-sm font-medium text-black hover:bg-accent-hover"
+      >
+        {label}
+      </Link>
+    </>
   );
 }
 
@@ -90,13 +104,7 @@ export default function PricingPage() {
             <p className="text-secondary">{premium.description} through a monthly digital subscription.</p>
             <p className="text-secondary">Includes all Free features plus the planned Premium-only AI features below.</p>
             <div className="mt-auto space-y-3 border-t border-border pt-4">
-              {checkout.enabled && (
-                <p className="text-sm text-secondary">
-                  {billingMode === "test" && <><strong className="text-foreground">Test Mode.</strong> No real money is charged.{" "}</>}
-                  {premium.monthlyPrice}/month in INR for {checkout.cycles} billing cycles. Authorize recurring charges through Razorpay. You can cancel future renewals in Account Settings.
-                </p>
-              )}
-              <Suspense fallback={checkout.enabled ? <p className="text-sm text-secondary">Checking checkout availability...</p> : <CheckoutUnavailable />}>
+              <Suspense fallback={<p className="text-sm text-secondary">Checking checkout availability...</p>}>
                 <CheckoutLink />
               </Suspense>
             </div>

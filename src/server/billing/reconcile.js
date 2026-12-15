@@ -4,8 +4,8 @@ import { adminDb } from "@/server/firebase/admin";
 import { billingMode } from "./config";
 import { BillingError, providerId } from "./razorpay";
 import { fetchProcessedRefunds } from "./refunds";
-import { billingCollections, timestamp } from "./store";
-import { terminalStatuses } from "./entitlements";
+import { billingCollections, nowSeconds, timestamp } from "./store";
+import { terminalStatuses, verifiedPayment } from "./entitlements";
 
 export function providerState(subscription) {
   return {
@@ -13,7 +13,7 @@ export function providerState(subscription) {
     currentStart: subscription.current_start || null,
     currentEnd: subscription.current_end || null,
     nextBillingAt: subscription.charge_at || null,
-    paidCycles: subscription.paid_count ?? 0,
+    providerPaidCycles: subscription.paid_count ?? 0,
     remainingCycles: subscription.remaining_count ?? null,
     expiresAt: subscription.expire_by || null,
   };
@@ -45,17 +45,18 @@ async function loadCharge(client, record, provider, options, payments) {
   // invoice association lets us reconcile it without scanning old invoice pages.
   const previous = options.paymentId && (await payments.doc(options.paymentId).get()).data();
   const known = previous?.subscriptionId === record.subscriptionId && previous.uid === record.uid &&
-    previous.mode === record.mode;
+    previous.mode === record.mode && verifiedPayment(previous);
   if (!known && (provider.plan_id !== record.planId || provider.quantity !== 1)) return null;
   const invoice = known ? await client.invoices.fetch(previous.invoiceId)
     : await findPaidInvoice(client, record, options.paymentId);
-  if (!invoice || (!known && !isPaidInvoice(invoice, record))) return null;
+  if (!invoice || !isPaidInvoice(invoice, record)) return null;
 
   const paymentId = known ? previous.paymentId : invoice.payment_id;
   const payment = await client.payments.fetch(paymentId);
   const linked = payment.invoice_id === invoice.id ||
     (!payment.invoice_id && invoice.order_id && invoice.order_id === payment.order_id);
-  if (!linked || payment.id !== paymentId || (!known && payment.captured !== true) ||
+  const captured = payment.captured === true || (known && payment.status === "refunded");
+  if (!linked || payment.id !== paymentId || !captured ||
       !["captured", "refunded"].includes(payment.status) ||
       payment.amount !== record.amountPaise || payment.currency !== record.currency ||
       (known && (invoice.id !== previous.invoiceId ||
@@ -74,8 +75,9 @@ async function loadCharge(client, record, provider, options, payments) {
     amountPaise: payment.amount,
     amountRefunded: payment.status === "refunded" ? payment.amount : 0,
     currency: payment.currency,
-    periodStart: known ? previous.periodStart : invoice.billing_start,
-    periodEnd: known ? previous.periodEnd : invoice.billing_end,
+    periodStart: invoice.billing_start,
+    periodEnd: invoice.billing_end,
+    paidAt: Number.isSafeInteger(invoice.paid_at) && invoice.paid_at > 0 ? invoice.paid_at : null,
     refunds,
   };
 }
@@ -95,11 +97,12 @@ export async function reconcileSubscription(client, subscriptionId, options = {}
     const provider = await client.subscriptions.fetch(subscriptionId);
     if (provider.id !== subscriptionId) throw new Error("Provider subscription mismatch.");
     const state = providerState(provider);
-    const charge = provider.paid_count > 0 || options.refund
+    const charge = provider.paid_count > 0 || options.paymentId || record.confirmationPaymentId
       ? await loadCharge(client, record, provider, options, payments)
       : null;
     const paymentRef = charge ? payments.doc(charge.paymentId) : null;
     const handled = !options.waitForCharge || Boolean(charge);
+    const verifiedTime = nowSeconds();
 
     const result = await adminDb.runTransaction(async (transaction) => {
       const current = await transaction.get(ref);
@@ -132,6 +135,9 @@ export async function reconcileSubscription(client, subscriptionId, options = {}
           refunds,
           amountRefunded,
           refundStatus: amountRefunded === charge.amountPaise ? "full" : amountRefunded > 0 ? "partial" : "none",
+          verifiedAt: verifiedPayment(existingPayment ?? {}) ? existingPayment.verifiedAt : timestamp(),
+          activatedAt: existingPayment?.activatedAt ?? (paymentVerified && verifiedTime < charge.periodEnd
+            ? Math.max(verifiedTime, charge.periodStart) : null),
           createdAt: existingPayment?.createdAt ?? timestamp(),
           updatedAt: timestamp(),
         });
@@ -145,6 +151,8 @@ export async function reconcileSubscription(client, subscriptionId, options = {}
       }
       transaction.set(ref, {
         ...state,
+        confirmationPaymentId: charge || terminalStatuses.has(provider.status) ? null
+          : options.fromCheckout ? options.paymentId : record.confirmationPaymentId ?? null,
         cancellationAt: terminalStatuses.has(provider.status) ? null
           : record.cancellationAt ?? null,
         updatedAt: timestamp(),
