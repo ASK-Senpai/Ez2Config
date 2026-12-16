@@ -215,7 +215,7 @@ export default function BuildComparison({ initialPremiumAccess = "unavailable" }
             ...options, compatibility: report.compatibility
         })
     })), [shown, options]);
-    return <main className="mx-auto max-w-6xl space-y-5">
+    return <div className="mx-auto min-h-full w-full min-w-0 max-w-6xl space-y-5">
         <header><h1 className="text-2xl font-semibold">Compare Builds</h1><p className="mt-1 text-sm text-secondary">Compare current hardware, recorded prices and compatibility under the same analysis settings.</p></header>
         {error && <p role="alert" className="text-error">{error}</p>}
         {!builds && !error && <p role="status" className="text-secondary">Loading saved builds…</p>}
@@ -244,5 +244,5 @@ export default function BuildComparison({ initialPremiumAccess = "unavailable" }
         {shown?.error && <p role="alert" className="text-error">{shown.error}</p>}
         {reports && <ComparisonResults a={reports[0]} b={reports[1]} />}
         <AdvancedAiComparison selectedBuildIds={selectedBuildIds} builds={builds ?? []} resolution={options.resolution} initialAccess={initialPremiumAccess} />
-    </main>;
+    </div>;
 }

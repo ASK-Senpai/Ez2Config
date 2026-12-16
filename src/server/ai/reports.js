@@ -11,7 +11,7 @@ export function reportIdentity(access, featureId, input) {
   const reportFingerprint = fingerprint({ featureId, ...input });
   const jobId = fingerprint([access.uid, featureId, reportFingerprint]);
   const id = fingerprint([jobId, access.tier, access.billingEnvironment]);
-  return { reportFingerprint, jobId, id, ref: aiReport(id) };
+  return { reportFingerprint, jobId, id, featureId, ref: aiReport(id) };
 }
 
 export async function restoreReportHistory(ref) {

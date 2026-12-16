@@ -55,7 +55,21 @@ export async function reserveGeneration({ access, identity, group, provider, val
     const counters = await readCounters(transaction, lease);
     if (provider) {
       const cooldown = (await transaction.get(providerCooldownRef())).data()?.retryAt;
-      if (cooldown > now) throw new AiError("global_capacity_exhausted", { retryAt: cooldown });
+      if (cooldown > now) {
+        console.warn("[ai.capacity] reservation_rejected", {
+          feature: identity.featureId,
+          model: provider.model,
+          reason: "provider_cooldown",
+          scope: "organization",
+          configuredTokenLimit: null,
+          usedTokens: null,
+          reservedTokens: null,
+          remainingTokens: null,
+          premium: access.tier === "premium",
+          providerDispatched: false,
+        });
+        throw new AiError("global_capacity_exhausted", { retryAt: cooldown });
+      }
     }
 
     if (lease.userRef) {
@@ -66,7 +80,8 @@ export async function reserveGeneration({ access, identity, group, provider, val
     }
 
     lease.budgets.forEach((budget, index) => {
-      checkBudget(counters.budgets[index], budget.window, access.tier, lease.tokens, now, budget.resetAt);
+      checkBudget(counters.budgets[index], budget.window, access.tier, lease.tokens, now, budget.resetAt,
+        { scope: budget.scope, model: provider.model, feature: identity.featureId });
     });
 
     transaction.set(jobRef, {
@@ -110,7 +125,21 @@ export async function beginGeneration(lease) {
         (lease.budgets.length && windows.minute !== lease.windows.minute)) {
       throw new AiError("reservation_expired");
     }
-    if (cooldown > now) throw new AiError("global_capacity_exhausted", { retryAt: cooldown });
+    if (cooldown > now) {
+      console.warn("[ai.capacity] reservation_rejected", {
+        feature: lease.identity.featureId,
+        model: lease.budgets.find(({ scope }) => scope === "model")?.key ?? null,
+        reason: "provider_cooldown",
+        scope: "organization",
+        configuredTokenLimit: null,
+        usedTokens: null,
+        reservedTokens: null,
+        remainingTokens: null,
+        premium: lease.access.tier === "premium",
+        providerDispatched: false,
+      });
+      throw new AiError("global_capacity_exhausted", { retryAt: cooldown });
+    }
     if (lease.userRef && (counters.user.attempts ?? 0) >= lease.limit * 2) {
       throw new AiError("daily_quota_exhausted", { retryAt: lease.windows.resetAt });
     }

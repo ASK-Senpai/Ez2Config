@@ -9,6 +9,7 @@ import { AiError } from "./errors";
 const requestTimeout = 15_000;
 const maxCompletionTokens = 2_048;
 const maxRequestBytes = 24_000;
+const estimatedBytesPerToken = 4;
 
 function reasoningOptions(model) {
   return /^openai\/gpt-oss-(?:20b|120b)$/.test(model) ? { reasoning_effort: "low" } : {};
@@ -123,9 +124,11 @@ export function prepareGroqRequest({ tier, systemPrompt, context, schema, schema
     logLevel: "off",
   });
 
-  // Reserve a conservative byte-based input estimate plus completion tokens,
-  // which include any hidden reasoning tokens.
-  return { model, reservedTokens: bytes + 256 + maxCompletionTokens,
+  // JSON, English text, and schema keys average multiple UTF-8 bytes per token.
+  // Use a conservative 4-byte/token estimate, plus message overhead and the
+  // exact completion budget sent below (including any hidden reasoning tokens).
+  const estimatedInputTokens = Math.ceil(bytes / estimatedBytesPerToken);
+  return { model, reservedTokens: estimatedInputTokens + 256 + maxCompletionTokens,
     execute: () => requestJson(client, { model, schemaName, systemPrompt, payload, schemaJson, validate }) };
 }
 
