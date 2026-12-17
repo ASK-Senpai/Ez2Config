@@ -11,25 +11,89 @@ const maxCompletionTokens = 2_048;
 const maxRequestBytes = 24_000;
 const estimatedBytesPerToken = 4;
 
+const providerCodes = new Set([
+  "context_length_exceeded", "invalid_api_key", "invalid_json_schema", "invalid_request_error",
+  "invalid_value", "json_validate_failed", "model_decommissioned", "model_not_found",
+  "rate_limit_exceeded", "tool_use_failed", "unsupported_parameter", "unsupported_value",
+]);
+const providerTypes = new Set([
+  "authentication_error", "invalid_request_error", "permission_error", "rate_limit_error", "server_error",
+]);
+const providerParameters = [
+  "response_format.json_schema.schema", "response_format.json_schema.strict",
+  "response_format.json_schema.name", "response_format.json_schema", "response_format",
+  "messages", "model", "reasoning_effort", "include_reasoning", "reasoning_format",
+  "max_completion_tokens", "max_tokens", "stream", "n", "tools", "tool_choice",
+];
+
 function reasoningOptions(model) {
   return /^openai\/gpt-oss-(?:20b|120b)$/.test(model) ? { reasoning_effort: "low" } : {};
 }
 
-function providerError(error, model) {
+function extractProviderError(error) {
+  // The SDK keeps the full parsed response body on error.error.
+  const outer = error?.error;
+  const body = outer?.error ?? outer;
   const status = Number.isInteger(error?.status) ? error.status
     : Number.isInteger(error?.statusCode) ? error.statusCode : null;
-  const rawCode = error?.error?.code ?? error?.code ?? null;
-  const code = typeof rawCode === "string" && /^[a-zA-Z0-9_.-]{1,80}$/.test(rawCode) ? rawCode : null;
+  const rawCode = body?.code ?? error?.code;
+  const rawType = body?.type ?? error?.type;
+  const rawParameter = body?.param ?? error?.param;
+  const parameter = typeof rawParameter === "string" ? providerParameters.find((name) =>
+    rawParameter === name || rawParameter.startsWith(`${name}.`) || rawParameter.startsWith(`${name}[`)) : null;
+  return {
+    status,
+    code: providerCodes.has(rawCode) ? rawCode : null,
+    type: providerTypes.has(rawType) ? rawType : null,
+    parameter: parameter ?? null,
+    message: typeof body?.message === "string" ? body.message : error?.message,
+  };
+}
+
+function classifyProviderError({ status, code, message }, timeout) {
+  // Match known descriptions and emit fixed text. Groq may append the failed
+  // generation or request values to any error message.
+  const prefix = typeof message === "string" ? message.slice(0, 256).replace(/^\d{3}\s+/, "").trimStart() : "";
+  if (timeout) return "Provider request timed out.";
+  if (status === 429) return "Provider rate limit reached.";
+  if (status === 401 || status === 403) return "Provider authentication or permission rejected.";
+  if (code === "json_validate_failed" || /^(?:failed to generate json|generated json does not match)/i.test(prefix)) {
+    return "Provider could not generate schema-valid JSON.";
+  }
+  if (code === "invalid_json_schema" || /^(?:invalid (?:json )?schema|failed to compile (?:json )?schema)/i.test(prefix)) {
+    return "Provider rejected the response schema.";
+  }
+  if (code === "context_length_exceeded") return "Provider context limit exceeded.";
+  if (code === "unsupported_parameter" || code === "unsupported_value") return "Provider rejected a request parameter.";
+  if (status === 400 || status === 422) return "Provider rejected the completion request.";
+  return "Provider completion request failed.";
+}
+
+function providerError(error, { feature, request, schemaSizeBytes, inputSizeBytes, elapsedMs }) {
+  const details = extractProviderError(error);
+  const { status, code, type, parameter } = details;
   const timeout = error instanceof Groq.APIConnectionTimeoutError || status === 408;
   console.error("[ai.groq] provider_error", {
-    model,
+    feature,
+    model: request.model,
     providerStatus: status,
     providerCode: code,
-    finishReason: null,
-    completionTokens: null,
-    contentExists: false,
+    providerType: type,
+    providerParameter: parameter,
+    safeProviderMessage: classifyProviderError(details, timeout),
     timeout,
     failureStage: timeout ? "timeout" : "provider_request",
+    elapsedMs,
+    reasoningEffort: request.reasoning_effort ?? null,
+    includeReasoning: request.include_reasoning,
+    responseFormat: request.response_format.type,
+    strict: request.response_format.json_schema.strict,
+    schemaName: request.response_format.json_schema.name,
+    messageCount: request.messages.length,
+    maxCompletionTokens: request.max_completion_tokens,
+    stream: request.stream,
+    schemaSizeBytes,
+    inputSizeBytes,
   });
   if (timeout) {
     return new AiError("request_timeout");
@@ -95,7 +159,7 @@ function diagnosticFields(issues) {
 
 // Call only from an authorized feature service with a trusted prompt, schema,
 // validator, and an allowlisted hardware context.
-export function prepareGroqRequest({ tier, systemPrompt, context, schema, schemaName = "feature_result", validate }) {
+export function prepareGroqRequest({ feature = null, tier, systemPrompt, context, schema, schemaName = "feature_result", validate }) {
   const { apiKey, model } = getGroqConfig(tier);
   if (typeof systemPrompt !== "string" || !systemPrompt.trim() ||
       !jsonObject(context) || !jsonObject(schema) || schema.type !== "object" ||
@@ -129,29 +193,37 @@ export function prepareGroqRequest({ tier, systemPrompt, context, schema, schema
   // exact completion budget sent below (including any hidden reasoning tokens).
   const estimatedInputTokens = Math.ceil(bytes / estimatedBytesPerToken);
   return { model, reservedTokens: estimatedInputTokens + 256 + maxCompletionTokens,
-    execute: () => requestJson(client, { model, schemaName, systemPrompt, payload, schemaJson, validate }) };
+    execute: () => requestJson(client, { feature, model, schemaName, systemPrompt, payload, schemaJson, validate }) };
 }
 
-async function requestJson(client, { model, schemaName, systemPrompt, payload, schemaJson, validate }) {
+async function requestJson(client, { feature, model, schemaName, systemPrompt, payload, schemaJson, validate }) {
+  const request = {
+    model,
+    stream: false,
+    messages: [
+      { role: "system", content: systemPrompt },
+      { role: "user", content: payload },
+    ],
+    response_format: {
+      type: "json_schema",
+      json_schema: { name: schemaName, strict: true, schema: JSON.parse(schemaJson) },
+    },
+    include_reasoning: false,
+    ...reasoningOptions(model),
+    max_completion_tokens: maxCompletionTokens,
+  };
+  const startedAt = performance.now();
   let completion;
   try {
-    completion = await client.chat.completions.create({
-      model,
-      stream: false,
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: payload },
-      ],
-      response_format: {
-        type: "json_schema",
-        json_schema: { name: schemaName, strict: true, schema: JSON.parse(schemaJson) },
-      },
-      include_reasoning: false,
-      ...reasoningOptions(model),
-      max_completion_tokens: maxCompletionTokens,
-    });
+    completion = await client.chat.completions.create(request);
   } catch (error) {
-    throw providerError(error, model);
+    throw providerError(error, {
+      feature,
+      request,
+      elapsedMs: Math.round(performance.now() - startedAt),
+      schemaSizeBytes: Buffer.byteLength(schemaJson),
+      inputSizeBytes: Buffer.byteLength(systemPrompt) + Buffer.byteLength(payload),
+    });
   }
 
   const completionTokens = Number.isSafeInteger(completion?.usage?.completion_tokens)

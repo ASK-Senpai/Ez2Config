@@ -75,7 +75,7 @@ export async function getOrGenerateAiReport({
 
   if (!usesGroq && typeof calculate !== "function") throw new AiError("ai_configuration_unavailable");
   const provider = usesGroq ? prepareGroqRequest({
-    tier: modelTier, systemPrompt: groq?.systemPrompt, schema: groq?.schema,
+    feature: featureId, tier: modelTier, systemPrompt: groq?.systemPrompt, schema: groq?.schema,
     schemaName: groq?.schemaName, validate,
     context: { hardware: hardwareContext, analysis: analysisInputs },
   }) : null;
